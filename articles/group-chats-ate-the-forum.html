@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="modern">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,120 +7,88 @@
 <meta name="description" content="The public square of the early internet was a message board with a search box. Now the conversation happens in private rooms with no archive, no strangers, and no way back in.">
 <meta property="og:title" content="Group Chats Ate the Forum | Slow Circuit">
 <meta property="og:description" content="The public square of the early internet was a message board with a search box. Now the conversation happens in private rooms with no archive, no strangers, and no way back in.">
-<meta property="og:type" content="article">
-<meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/group-chats-ate-the-forum.svg">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/issue-14.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#14291f">
+<meta name="theme-color" content="#10291D">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Slow Circuit feed" href="../feed.xml">
-<script>try{var t=localStorage.getItem("slow-circuit-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/mechanics.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<div class="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
-
-<header class="site"><div class="wrap bar">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
-<nav class="main" aria-label="Main">
-<a href="../index.html#contents">Contents</a>
-<a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
-<a href="../index.html#newsletter">Subscribe</a>
-</nav>
-<label class="theme-pick">Skin
-<select data-theme-pick aria-label="Choose a visual skin">
-<option value="modern">Modern editorial</option>
-<option value="swiss">Swiss editorial</option>
-<option value="brutalist">Brutalist</option>
-<option value="y2k">Y2K</option>
-<option value="terminal">Terminal</option>
-</select></label>
-<button class="index-btn" type="button" data-index-open aria-haspopup="true">Index</button>
+<header class="site-head" data-running-head>
+<div class="wrap bar">
+<a class="wordmark" href="../index.html">Slow Circuit</a>
+<span class="head-issue">No. 14 · Winter 2026</span>
+<span class="head-title">Group Chats Ate the Forum</span><span class="head-folio" data-folio>p. 40</span>
+<button class="contents-btn" type="button" data-contents-open aria-haspopup="dialog">Contents</button>
+</div>
+<div class="reading-progress" data-reading-progress data-progress role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-progress-bar data-progress-fill></span></div>
+</header>
+<div class="contents-overlay" data-contents-overlay hidden role="dialog" aria-modal="true" aria-label="Contents, issue 14">
+<div class="wrap">
+<div class="overlay-head"><h2>Contents</h2>
+<button class="contents-btn" type="button" data-contents-close>Close</button></div>
+<ol class="overlay-list">
+<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="pg">p. 4</span><span class="t">The Machines We Refuse to Replace</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/field-guide-to-boring-software.html"><span class="pg">p. 16</span><span class="t">A Field Guide to Boring Software</span><span class="who">Tomas Lindqvist</span></a></li>
+<li><a href="../articles/night-shift-data-centre.html"><span class="pg">p. 22</span><span class="t">The Night Shift at the Data Centre</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../articles/typefaces-are-interfaces.html"><span class="pg">p. 32</span><span class="t">Typefaces Are Interfaces Too</span><span class="who">Ellis Vane</span></a></li>
+<li><a href="../articles/group-chats-ate-the-forum.html"><span class="pg">p. 40</span><span class="t">Group Chats Ate the Forum</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/what-the-model-cannot-taste.html"><span class="pg">p. 48</span><span class="t">What the Model Cannot Taste</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../archive.html"><span class="pg">No. 9–14</span><span class="t">Back issues</span><span class="who">Archive</span></a></li>
+<li><a href="../authors.html"><span class="pg">p. 54</span><span class="t">Contributors</span><span class="who">Colophon</span></a></li>
+</ol>
+</div>
+</div>
+<main id="main" data-article data-folio-start="40" data-folio-end="47" data-page-start="40" data-page-end="47">
+<article>
+<header class="article-opener" data-opener><div class="wrap">
+<h1 data-plate-headline data-vt-headline="group-chats-ate-the-forum" style="view-transition-name:headline-group-chats-ate-the-forum">Group Chats Ate the Forum</h1>
+<p class="dek">We traded the library for the kitchen table.</p>
+<p class="byline-rule"><span class="who"><a href="../authors/june-okafor.html">June Okafor</a></span>
+<span class="beat">Senior writer, hardware and repair, Leeds</span>
+<span class="when">12 December 2026 · 8 min · p. 40</span></p>
+<figure class="plate-slot" data-plate-slot="group-chats-ate-the-forum"><div class="plate-frame" data-aspect="16/9"><img src="../assets/plates/group-chats-ate-the-forum.webp" alt="Phones on a kitchen table, each speech bubble shaped like a little house, a noticeboard in the moonlit square outside" loading="lazy" decoding="async"></div><figcaption class="plate-caption">The kitchen table for conversation; the library, somewhere, for memory. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure>
 </div></header>
-<div class="index-overlay" aria-hidden="true" role="dialog" aria-label="Chapter index">
-<button class="index-btn close" type="button" data-index-close>Close</button>
-<p class="label">Issue 14, The Keeping Issue. Chapter index</p>
-<ol class="index-list">
-<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="n">01</span>The Machines We Refuse to Replace<span class="sub">Hardware, 11 min</span></a></li>
-<li><a href="../articles/field-guide-to-boring-software.html"><span class="n">02</span>A Field Guide to Boring Software<span class="sub">Software, 6 min</span></a></li>
-<li><a href="../articles/night-shift-data-centre.html"><span class="n">03</span>The Night Shift at the Data Centre<span class="sub">Infrastructure, 9 min</span></a></li>
-<li><a href="../articles/typefaces-are-interfaces.html"><span class="n">04</span>Typefaces Are Interfaces Too<span class="sub">Design, 7 min</span></a></li>
-<li><a href="../articles/group-chats-ate-the-forum.html"><span class="n">05</span>Group Chats Ate the Forum<span class="sub">Culture, 8 min</span></a></li>
-<li><a href="../articles/what-the-model-cannot-taste.html"><span class="n">06</span>What the Model Cannot Taste<span class="sub">AI, 6 min</span></a></li>
-
-<li><a href="../archive.html"><span class="n">07</span>Issue archive<span class="sub">No. 9 to 14</span></a></li>
-<li><a href="../specimen.html"><span class="n">08</span>Type specimen<span class="sub">The scale, shown</span></a></li>
-</ol></div>
-<main id="main">
-
-<article data-article-body>
-<div class="wrap article-head">
-<p class="label" style="color:var(--accent)">Culture, Issue 14, Chapter 05</p>
-<h1 class="trim">Group Chats Ate the Forum</h1>
-<p class="dek">The public square of the early internet was a message board with a search box. Now the conversation happens in private rooms with no archive, no strangers, and no way back in.</p>
-<div class="byline">
-<span class="avatar" aria-hidden="true">JO</span>
-<span>By <a href="../authors/june-okafor.html">June Okafor</a><br>
-<span style="color:var(--muted)">Senior writer, hardware and repair, Leeds</span></span>
-<span class="mono" style="margin-left:auto">12 December 2026<br>8 min read</span>
-</div>
-<figure style="margin-top:2.5rem"><img class="cover" src="../assets/covers/group-chats-ate-the-forum.svg" width="1200" height="800" alt="Abstract geometric cover art for Group Chats Ate the Forum">
-<figcaption>Cover art drawn in code for this article. Slow Circuit, issue 14.</figcaption></figure>
-<nav class="article-toc" aria-label="In this article"><span class="label">In this article</span>
-<ol><li><a href="#s1">The room with no door</a></li><li><a href="#s2">What the chat does better</a></li><li><a href="#s3">What we lost</a></li><li><a href="#s4">A note on searching</a></li></ol></nav>
-</div>
-<div class="wrap"><div class="prose"><h2 id="s1">The room with no door</h2>
-<p>Every hobby I have ever had once lived on a forum. Fixing bicycles, growing tomatoes, a brief and intense period of learning to solder: each came with a message board, a cast of regulars, a search box, and a thread from 2009 that answered my exact question better than anything written since. The forum was slow, public, and permanent. You could arrive as a stranger at midnight and read ten years of accumulated sense before asking anything.</p>
-<p>Now the same hobbies live in group chats. The bicycle people are in a chat with forty members and a name that is an in-joke. The tomato growers are in another. The knowledge is still there, arguably more of it, flowing faster than any forum ever managed. But it flows past. Ask how to fix a derailleur and three people answer within the hour, kindly and well, and by next week the answer has scrolled beyond retrieval, and the next newcomer asks again.</p>
-<blockquote class="pullquote">We traded the library for the kitchen table.</blockquote>
-<h2 id="s2">What the chat does better</h2>
-<p>It would be dishonest to pretend the chat is simply worse. Chats are warm in a way forums never were. A forum thread is a performance for an audience of future strangers, and people write accordingly, carefully and a little stiffly. A chat is a kitchen table. People send photos of the actual broken part, admit what they tried, get teased, get helped. The barrier to asking a foolish question is lower because the room is small and the regulars know your name.</p>
-<p>Chats also solved the forum&#x27;s worst problem, which was other people. Public boards attracted spam, feuds, and the particular misery of a thread derailed by someone with a grievance and unlimited evenings. A private room with a door you control is a relief. Nobody misses moderating. The migration to chats was not a conspiracy. It was millions of people choosing the nicer room.</p>
-<h2 id="s3">What we lost</h2>
-<p>What we lost is the archive, and with it, the stranger. The forum&#x27;s great gift was that it could be read by someone who was not there, years later, at the exact moment of need. Search engines indexed it. Beginners learned by lurking. A well-answered thread kept answering, silently, for a decade, which is a kind of generosity no chat can match because the chat&#x27;s answers evaporate by design.</p>
-<p>We also lost a certain kind of encounter. On a forum you met people you would never have chosen, united only by an interest in tomato blight, and the friction of that was occasionally awful and occasionally the best part. The chat is curated by definition. Everyone in it was invited. The room is nicer and narrower at once.</p>
-<p>Some communities are drifting back, rebuilding wikis, pinning answers, keeping a public shelf beside the private room. It is a sensible truce: the kitchen table for conversation, the library for memory. The forum is not coming back in its old form. But the need it served, to ask a question once and have the answer wait patiently for the next person, has not gone anywhere. It is sitting in a chat right now, scrolling away.</p>
-<h2 id="s4">A note on searching</h2>
-<p>There is a practical loss hiding inside the cultural one. When knowledge moves into private rooms, search stops working. The next person with your exact problem, your exact error message, your exact variety of tomato, types it into a search box and finds marketing pages and silence, because the answer exists but lives behind a door. Multiply that by every hobby, trade, and illness support group, and the public web gets thinner in a way nobody decided on.</p>
-<p>The fix is unglamorous and already visible: somebody in the chat takes the good answers and writes them down somewhere public. A wiki page, a pinned document, a simple site. It is the old forum virtue, patience, wearing new clothes. The chat keeps the warmth. The page keeps the memory. We need both rooms, and we are slowly remembering why.</p>
-
-<p class="mono" style="color:var(--faint); font-size:.9rem">End of article. Filed under Culture in issue 14.</p>
+<div class="article-body" data-article-body data-page-start="40" data-page-end="47"><div class="wrap">
+<div class="para-row"><h2>The room with no door</h2></div>
+<div class="para-row"><p class="lede-para">Every hobby I have ever had once lived on a forum. Fixing bicycles, growing tomatoes, a brief and intense period of learning to solder: each came with a message board, a cast of regulars, a search box, and a thread from 2009 that answered my exact question better than anything written since. The forum was slow, public, and permanent. You could arrive as a stranger at midnight and read ten years of accumulated sense before asking anything.<a class="sidenote-ref" data-sidenote-ref href="#note-group-chats-ate-the-forum-1" aria-label="Sidenote 1">1</a></p><aside class="sidenote" id="note-group-chats-ate-the-forum-1" data-sidenote><span class="note-no">1</span>A thread from 2009 that answered the exact question better than anything written since. Strangers could read it at midnight.</aside></div>
+<div class="para-row"><p>Now the same hobbies live in group chats. The bicycle people are in a chat with forty members and a name that is an in-joke. The tomato growers are in another. The knowledge is still there, arguably more of it, flowing faster than any forum ever managed. But it flows past. Ask how to fix a derailleur and three people answer within the hour, kindly and well, and by next week the answer has scrolled beyond retrieval, and the next newcomer asks again.</p></div>
+<div class="para-row"><h2>What the chat does better</h2></div>
+<div class="para-row"><p>It would be dishonest to pretend the chat is simply worse. Chats are warm in a way forums never were. A forum thread is a performance for an audience of future strangers, and people write accordingly, carefully and a little stiffly. A chat is a kitchen table. People send photos of the actual broken part, admit what they tried, get teased, get helped. The barrier to asking a foolish question is lower because the room is small and the regulars know your name.</p></div>
+<div class="para-row"><p>Chats also solved the forum's worst problem, which was other people. Public boards attracted spam, feuds, and the particular misery of a thread derailed by someone with a grievance and unlimited evenings. A private room with a door you control is a relief. Nobody misses moderating. The migration to chats was not a conspiracy. It was millions of people choosing the nicer room.<a class="sidenote-ref" data-sidenote-ref href="#note-group-chats-ate-the-forum-2" aria-label="Sidenote 2">2</a></p><aside class="sidenote" id="note-group-chats-ate-the-forum-2" data-sidenote><span class="note-no">2</span>Nobody misses moderating. The migration was millions of people choosing the nicer room.</aside></div>
+<div class="para-row"><h2>What we lost</h2></div>
+<div class="para-row"><p>What we lost is the archive, and with it, the stranger. The forum's great gift was that it could be read by someone who was not there, years later, at the exact moment of need. Search engines indexed it. Beginners learned by lurking. A well-answered thread kept answering, silently, for a decade, which is a kind of generosity no chat can match because the chat's answers evaporate by design.</p></div>
+<div class="para-row"><p>We also lost a certain kind of encounter. On a forum you met people you would never have chosen, united only by an interest in tomato blight, and the friction of that was occasionally awful and occasionally the best part. The chat is curated by definition. Everyone in it was invited. The room is nicer and narrower at once.</p></div>
+<div class="para-row"><blockquote class="pull-quote"><p>A well-answered thread kept answering, silently, for a decade.</p></blockquote></div>
+<div class="para-row"><p>Some communities are drifting back, rebuilding wikis, pinning answers, keeping a public shelf beside the private room. It is a sensible truce: the kitchen table for conversation, the library for memory. The forum is not coming back in its old form. But the need it served, to ask a question once and have the answer wait patiently for the next person, has not gone anywhere. It is sitting in a chat right now, scrolling away.</p></div>
+<div class="para-row"><h2>A note on searching</h2></div>
+<div class="para-row"><p>There is a practical loss hiding inside the cultural one. When knowledge moves into private rooms, search stops working. The next person with your exact problem, your exact error message, your exact variety of tomato, types it into a search box and finds marketing pages and silence, because the answer exists but lives behind a door. Multiply that by every hobby, trade, and illness support group, and the public web gets thinner in a way nobody decided on.<a class="sidenote-ref" data-sidenote-ref href="#note-group-chats-ate-the-forum-3" aria-label="Sidenote 3">3</a></p><aside class="sidenote" id="note-group-chats-ate-the-forum-3" data-sidenote><span class="note-no">3</span>Search for the exact error message and find marketing pages and silence. The answer exists, behind a door.</aside></div>
+<div class="para-row"><p>The fix is unglamorous and already visible: somebody in the chat takes the good answers and writes them down somewhere public. A wiki page, a pinned document, a simple site. It is the old forum virtue, patience, wearing new clothes. The chat keeps the warmth. The page keeps the memory. We need both rooms, and we are slowly remembering why.<span class="endmark" aria-hidden="true"></span></p></div>
+<p class="author-note">June Okafor is senior writer, hardware and repair at Slow Circuit, based in Leeds. Currently restoring a 2009 ThinkPad with a cracked hinge and strong opinions.</p>
 </div></div>
 </article>
-<div class="wrap next-article">
-<p class="label" style="color:var(--accent)">Next in issue 14</p>
-<a href="what-the-model-cannot-taste.html">What the Model Cannot Taste</a>
-<p style="color:var(--muted)">A language model can describe a soup in flawless detail. It has never been hungry. That gap is not a flaw to patch but a boundary worth understanding, especially as the descriptions get better.</p>
-</div>
-
-<section class="newsletter" id="newsletter"><div class="wrap">
-<p class="label">The Slow Circuit letter</p>
-<h2>One email, <em>once a month.</em></h2>
-<p>The new issue, two older pieces worth your time, and one thing we repaired instead of replacing. No daily noise, unsubscribe in one click.</p>
-<form class="news-form" data-newsletter novalidate>
-<label>Email address
-<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
-</label>
-<button class="btn" type="submit">Subscribe</button>
-</form>
-<p class="form-msg" data-form-msg role="status" aria-live="polite"></p>
-</div></section>
-
+<nav class="next-article wrap" aria-label="Next in issue 14">
+<a href="what-the-model-cannot-taste.html"><span class="next-word">Next</span>
+<span class="pg">p. 48</span><span class="t">What the Model Cannot Taste</span>
+<span class="who">Ruth Calder</span></a>
+</nav>
 </main>
-<footer class="site"><div class="wrap">
+<footer class="site-foot"><div class="wrap">
 <div class="foot-grid">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
+<a class="wordmark" href="../index.html">Slow Circuit</a>
 <nav aria-label="Footer">
+<a href="../index.html#contents">Contents</a>
 <a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
+<a href="../authors.html">Contributors</a>
+<a href="../index.html#subscribe">Subscribe</a>
 <a href="../feed.xml">RSS feed</a>
 </nav></div>
-<p class="fine">Slow Circuit is a fictional magazine built for a design lab. Every article, author, and issue here was invented for this site. The newsletter form is a front-end demo and stores nothing. Set in Newsreader, Archivo, and IBM Plex Mono. Issue 14, December 2026.</p>
+<p class="fine">Slow Circuit is a fictional quarterly built for a design lab. Every article, author and issue here was invented for this site. The subscription form is a front-end demo and stores nothing. Set in Newsreader, with Archivo for the apparatus and IBM Plex Mono for the folios. No. 14, Winter 2026.</p>
 </div></footer>
 <script src="../js/main.js"></script>
 </body>

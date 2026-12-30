@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="modern">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,89 +10,69 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/issue-14.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#14291f">
+<meta name="theme-color" content="#10291D">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Slow Circuit feed" href="../feed.xml">
-<script>try{var t=localStorage.getItem("slow-circuit-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/mechanics.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="site"><div class="wrap bar">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
+<header class="site-head" data-running-head>
+<div class="wrap bar">
+<a class="wordmark" href="../index.html">Slow Circuit</a>
+<span class="head-issue">No. 14 · Winter 2026</span>
 <nav class="main" aria-label="Main">
 <a href="../index.html#contents">Contents</a>
 <a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
-<a href="../index.html#newsletter">Subscribe</a>
+<a href="../authors.html">Contributors</a>
+<a href="../index.html#subscribe">Subscribe</a>
 </nav>
-<label class="theme-pick">Skin
-<select data-theme-pick aria-label="Choose a visual skin">
-<option value="modern">Modern editorial</option>
-<option value="swiss">Swiss editorial</option>
-<option value="brutalist">Brutalist</option>
-<option value="y2k">Y2K</option>
-<option value="terminal">Terminal</option>
-</select></label>
-<button class="index-btn" type="button" data-index-open aria-haspopup="true">Index</button>
-</div></header>
-<div class="index-overlay" aria-hidden="true" role="dialog" aria-label="Chapter index">
-<button class="index-btn close" type="button" data-index-close>Close</button>
-<p class="label">Issue 14, The Keeping Issue. Chapter index</p>
-<ol class="index-list">
-<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="n">01</span>The Machines We Refuse to Replace<span class="sub">Hardware, 11 min</span></a></li>
-<li><a href="../articles/field-guide-to-boring-software.html"><span class="n">02</span>A Field Guide to Boring Software<span class="sub">Software, 6 min</span></a></li>
-<li><a href="../articles/night-shift-data-centre.html"><span class="n">03</span>The Night Shift at the Data Centre<span class="sub">Infrastructure, 9 min</span></a></li>
-<li><a href="../articles/typefaces-are-interfaces.html"><span class="n">04</span>Typefaces Are Interfaces Too<span class="sub">Design, 7 min</span></a></li>
-<li><a href="../articles/group-chats-ate-the-forum.html"><span class="n">05</span>Group Chats Ate the Forum<span class="sub">Culture, 8 min</span></a></li>
-<li><a href="../articles/what-the-model-cannot-taste.html"><span class="n">06</span>What the Model Cannot Taste<span class="sub">AI, 6 min</span></a></li>
-
-<li><a href="../archive.html"><span class="n">07</span>Issue archive<span class="sub">No. 9 to 14</span></a></li>
-<li><a href="../specimen.html"><span class="n">08</span>Type specimen<span class="sub">The scale, shown</span></a></li>
-</ol></div>
+<button class="contents-btn" type="button" data-contents-open aria-haspopup="dialog">Contents</button>
+</div>
+<div class="reading-progress" data-reading-progress data-progress role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-progress-bar data-progress-fill></span></div>
+</header>
+<div class="contents-overlay" data-contents-overlay hidden role="dialog" aria-modal="true" aria-label="Contents, issue 14">
+<div class="wrap">
+<div class="overlay-head"><h2>Contents</h2>
+<button class="contents-btn" type="button" data-contents-close>Close</button></div>
+<ol class="overlay-list">
+<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="pg">p. 4</span><span class="t">The Machines We Refuse to Replace</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/field-guide-to-boring-software.html"><span class="pg">p. 16</span><span class="t">A Field Guide to Boring Software</span><span class="who">Tomas Lindqvist</span></a></li>
+<li><a href="../articles/night-shift-data-centre.html"><span class="pg">p. 22</span><span class="t">The Night Shift at the Data Centre</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../articles/typefaces-are-interfaces.html"><span class="pg">p. 32</span><span class="t">Typefaces Are Interfaces Too</span><span class="who">Ellis Vane</span></a></li>
+<li><a href="../articles/group-chats-ate-the-forum.html"><span class="pg">p. 40</span><span class="t">Group Chats Ate the Forum</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/what-the-model-cannot-taste.html"><span class="pg">p. 48</span><span class="t">What the Model Cannot Taste</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../archive.html"><span class="pg">No. 9–14</span><span class="t">Back issues</span><span class="who">Archive</span></a></li>
+<li><a href="../authors.html"><span class="pg">p. 54</span><span class="t">Contributors</span><span class="who">Colophon</span></a></li>
+</ol>
+</div>
+</div>
 <main id="main">
-
-<section class="block"><div class="wrap">
-<span class="avatar" style="width:72px;height:72px;font-size:1.8rem" aria-hidden="true">EV</span>
-<h2 class="section" style="margin-top:1.5rem">Ellis Vane</h2>
-<p class="label" style="color:var(--accent)">Design critic, Bristol</p>
-<p class="lede" style="margin-top:1.5rem">Ellis writes about interfaces, type, and the visual habits of software. He taught typography for a decade and now reviews everything from banking apps to departure boards with the same unreasonable attention to letter spacing.</p>
-<p class="reading" style="font-style:italic; color:var(--muted)">Owns more specimen books than shelf space, a ratio he calls healthy.</p>
-<h2 class="section" style="font-size:clamp(1.8rem,4vw,3rem); margin-top:3.5rem">In issue 14</h2>
-<ol class="toc">
-<li><a href="../articles/typefaces-are-interfaces.html"><span class="no">04</span>
-<span><span class="t">Typefaces Are Interfaces Too</span><span class="d">Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.</span></span>
-<span class="m">Design<br>7 min</span></a></li></ol>
-<p style="margin-top:2rem"><a href="../authors.html">All authors</a></p>
+<section class="page-opener author-opener"><div class="wrap">
+<h1>Ellis Vane</h1>
+<p class="beat smallcaps" style="color:var(--muted);margin-top:.6rem">Design critic, Bristol</p>
+<p class="standfirst">Ellis writes about interfaces, type, and the visual habits of software. He taught typography for a decade and now reviews everything from banking apps to departure boards with the same unreasonable attention to letter spacing.</p>
+<p class="aside-line">Owns more specimen books than shelf space, a ratio he calls healthy.</p>
+<div class="spread-head" style="margin-top:3.5rem"><h2>In No. 14</h2><span class="pg">p. 54</span></div>
+<ol class="contents-rows">
+<li><a href="../articles/typefaces-are-interfaces.html"><span class="pg">p. 32</span><span><span class="t">Typefaces Are Interfaces Too</span><span class="d">Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.</span></span><span class="meta">Ellis Vane<br><span class="mins">7 min</span></span></a></li>
+</ol>
+<p class="also-line">Also in this issue: <a href="june-okafor.html">June Okafor</a> · <a href="tomas-lindqvist.html">Tomas Lindqvist</a> · <a href="ruth-calder.html">Ruth Calder</a>. <a href="../authors.html">All contributors</a>.</p>
 </div></section>
-
-<section class="newsletter" id="newsletter"><div class="wrap">
-<p class="label">The Slow Circuit letter</p>
-<h2>One email, <em>once a month.</em></h2>
-<p>The new issue, two older pieces worth your time, and one thing we repaired instead of replacing. No daily noise, unsubscribe in one click.</p>
-<form class="news-form" data-newsletter novalidate>
-<label>Email address
-<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
-</label>
-<button class="btn" type="submit">Subscribe</button>
-</form>
-<p class="form-msg" data-form-msg role="status" aria-live="polite"></p>
-</div></section>
-
 </main>
-<footer class="site"><div class="wrap">
+<footer class="site-foot"><div class="wrap">
 <div class="foot-grid">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
+<a class="wordmark" href="../index.html">Slow Circuit</a>
 <nav aria-label="Footer">
+<a href="../index.html#contents">Contents</a>
 <a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
+<a href="../authors.html">Contributors</a>
+<a href="../index.html#subscribe">Subscribe</a>
 <a href="../feed.xml">RSS feed</a>
 </nav></div>
-<p class="fine">Slow Circuit is a fictional magazine built for a design lab. Every article, author, and issue here was invented for this site. The newsletter form is a front-end demo and stores nothing. Set in Newsreader, Archivo, and IBM Plex Mono. Issue 14, December 2026.</p>
+<p class="fine">Slow Circuit is a fictional quarterly built for a design lab. Every article, author and issue here was invented for this site. The subscription form is a front-end demo and stores nothing. Set in Newsreader, with Archivo for the apparatus and IBM Plex Mono for the folios. No. 14, Winter 2026.</p>
 </div></footer>
 <script src="../js/main.js"></script>
 </body>

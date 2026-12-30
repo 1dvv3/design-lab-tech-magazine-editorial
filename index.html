@@ -1,215 +1,145 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="modern">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Issue 14, The Keeping Issue | Slow Circuit</title>
-<meta name="description" content="Slow Circuit is a fictional tech magazine about repair, maintenance, and the people who keep the machines running.">
-<meta property="og:title" content="Issue 14, The Keeping Issue | Slow Circuit">
-<meta property="og:description" content="Slow Circuit is a fictional tech magazine about repair, maintenance, and the people who keep the machines running.">
+<title>No. 14, The Keeping Issue | Slow Circuit</title>
+<meta name="description" content="Slow Circuit is a fictional quarterly about repair, maintenance, and the people who keep the machines running.">
+<meta property="og:title" content="No. 14, The Keeping Issue | Slow Circuit">
+<meta property="og:description" content="Slow Circuit is a fictional quarterly about repair, maintenance, and the people who keep the machines running.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/issue-14.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#14291f">
+<meta name="theme-color" content="#10291D">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Slow Circuit feed" href="feed.xml">
-<script>try{var t=localStorage.getItem("slow-circuit-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mechanics.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="site"><div class="wrap bar">
-<a class="wordmark" href="index.html">Slow <em>Circuit</em></a>
+<header class="site-head" data-running-head>
+<div class="wrap bar">
+<a class="wordmark" href="index.html">Slow Circuit</a>
+<span class="head-issue">No. 14 · Winter 2026</span>
 <nav class="main" aria-label="Main">
 <a href="index.html#contents">Contents</a>
 <a href="archive.html">Archive</a>
-<a href="authors.html">Authors</a>
-<a href="specimen.html">Specimen</a>
-<a href="index.html#newsletter">Subscribe</a>
+<a href="authors.html">Contributors</a>
+<a href="index.html#subscribe">Subscribe</a>
 </nav>
-<label class="theme-pick">Skin
-<select data-theme-pick aria-label="Choose a visual skin">
-<option value="modern">Modern editorial</option>
-<option value="swiss">Swiss editorial</option>
-<option value="brutalist">Brutalist</option>
-<option value="y2k">Y2K</option>
-<option value="terminal">Terminal</option>
-</select></label>
-<button class="index-btn" type="button" data-index-open aria-haspopup="true">Index</button>
-</div></header>
-<div class="index-overlay" aria-hidden="true" role="dialog" aria-label="Chapter index">
-<button class="index-btn close" type="button" data-index-close>Close</button>
-<p class="label">Issue 14, The Keeping Issue. Chapter index</p>
-<ol class="index-list">
-<li><a href="articles/machines-we-refuse-to-replace.html"><span class="n">01</span>The Machines We Refuse to Replace<span class="sub">Hardware, 11 min</span></a></li>
-<li><a href="articles/field-guide-to-boring-software.html"><span class="n">02</span>A Field Guide to Boring Software<span class="sub">Software, 6 min</span></a></li>
-<li><a href="articles/night-shift-data-centre.html"><span class="n">03</span>The Night Shift at the Data Centre<span class="sub">Infrastructure, 9 min</span></a></li>
-<li><a href="articles/typefaces-are-interfaces.html"><span class="n">04</span>Typefaces Are Interfaces Too<span class="sub">Design, 7 min</span></a></li>
-<li><a href="articles/group-chats-ate-the-forum.html"><span class="n">05</span>Group Chats Ate the Forum<span class="sub">Culture, 8 min</span></a></li>
-<li><a href="articles/what-the-model-cannot-taste.html"><span class="n">06</span>What the Model Cannot Taste<span class="sub">AI, 6 min</span></a></li>
-
-<li><a href="archive.html"><span class="n">07</span>Issue archive<span class="sub">No. 9 to 14</span></a></li>
-<li><a href="specimen.html"><span class="n">08</span>Type specimen<span class="sub">The scale, shown</span></a></li>
-</ol></div>
+<button class="contents-btn" type="button" data-contents-open aria-haspopup="dialog">Contents</button>
+</div>
+<div class="reading-progress" data-reading-progress data-progress role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-progress-bar data-progress-fill></span></div>
+</header>
+<div class="contents-overlay" data-contents-overlay hidden role="dialog" aria-modal="true" aria-label="Contents, issue 14">
+<div class="wrap">
+<div class="overlay-head"><h2>Contents</h2>
+<button class="contents-btn" type="button" data-contents-close>Close</button></div>
+<ol class="overlay-list">
+<li><a href="articles/machines-we-refuse-to-replace.html" data-vt-link><span class="pg">p. 4</span><span class="t">The Machines We Refuse to Replace</span><span class="who">June Okafor</span></a></li>
+<li><a href="articles/field-guide-to-boring-software.html" data-vt-link><span class="pg">p. 16</span><span class="t">A Field Guide to Boring Software</span><span class="who">Tomas Lindqvist</span></a></li>
+<li><a href="articles/night-shift-data-centre.html" data-vt-link><span class="pg">p. 22</span><span class="t">The Night Shift at the Data Centre</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="articles/typefaces-are-interfaces.html" data-vt-link><span class="pg">p. 32</span><span class="t">Typefaces Are Interfaces Too</span><span class="who">Ellis Vane</span></a></li>
+<li><a href="articles/group-chats-ate-the-forum.html" data-vt-link><span class="pg">p. 40</span><span class="t">Group Chats Ate the Forum</span><span class="who">June Okafor</span></a></li>
+<li><a href="articles/what-the-model-cannot-taste.html" data-vt-link><span class="pg">p. 48</span><span class="t">What the Model Cannot Taste</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="archive.html"><span class="pg">No. 9–14</span><span class="t">Back issues</span><span class="who">Archive</span></a></li>
+<li><a href="authors.html"><span class="pg">p. 54</span><span class="t">Contributors</span><span class="who">Colophon</span></a></li>
+</ol>
+</div>
+</div>
 <main id="main">
-
-<section class="masthead"><div class="wrap">
-<div class="folio mono"><span>Issue 14</span><span>December 2026</span><span>The Keeping Issue</span></div>
-<h1 class="trim">Slow<br><em>Circuit</em></h1>
-<p class="script-line">a magazine about the machines we keep</p>
-<p class="standfirst"><strong>This month:</strong> repair shops and night shifts, boring software and group chats. Six articles about maintenance as a way of life, written slowly and meant to be read the same way.</p>
-</div></section>
-<div class="chapters">
-<section class="chapter a" id="chapter-1" aria-label="Chapter 1: The Machines We Refuse to Replace">
-<div class="wrap"><div class="ch-grid">
-<div class="ch-cap"><span class="ch-num trim">01</span>
-<span class="label">Chapter 1 of 6, Hardware</span>
-<p>In repair shops from Leeds to Lagos, a quiet economy keeps fifteen-year-old computers at work. The reasons are not nostalgia. They are arithmetic, habit, and trust.</p></div>
-<div>
-<h2 class="ch-title trim"><a href="articles/machines-we-refuse-to-replace.html">The Machines We Refuse to Replace</a></h2>
-<p class="ch-dek">A new laptop is a promise. A repaired one is a record.</p>
-<div class="ch-meta"><span>June Okafor</span><span>11 min read</span><span>12 December 2026</span></div>
-<p class="ch-read"><a class="btn" href="articles/machines-we-refuse-to-replace.html">Read the article</a></p>
-</div></div></div></section>
-
-<section class="chapter b" id="chapter-2" aria-label="Chapter 2: A Field Guide to Boring Software">
-<div class="wrap"><div class="ch-grid">
-<div class="ch-cap"><span class="ch-num trim">02</span>
-<span class="label">Chapter 2 of 6, Software</span>
-<p>The software that runs the world rarely gets a launch event. It gets a maintenance window, a careful changelog, and users who would riot if it changed. That is a compliment.</p></div>
-<div>
-<h2 class="ch-title trim"><a href="articles/field-guide-to-boring-software.html">A Field Guide to Boring Software</a></h2>
-<p class="ch-dek">Boring is what reliability looks like from outside.</p>
-<div class="ch-meta"><span>Tomas Lindqvist</span><span>6 min read</span><span>12 December 2026</span></div>
-<p class="ch-read"><a class="btn" href="articles/field-guide-to-boring-software.html">Read the article</a></p>
-</div></div></div></section>
-
-<section class="chapter c" id="chapter-3" aria-label="Chapter 3: The Night Shift at the Data Centre">
-<div class="wrap"><div class="ch-grid">
-<div class="ch-cap"><span class="ch-num trim">03</span>
-<span class="label">Chapter 3 of 6, Infrastructure</span>
-<p>At 3 a.m. the cloud is a building outside Glasgow, a kettle, a clipboard, and two technicians listening to ten thousand fans for the one that sounds wrong.</p></div>
-<div>
-<h2 class="ch-title trim"><a href="articles/night-shift-data-centre.html">The Night Shift at the Data Centre</a></h2>
-<p class="ch-dek">The cloud has a night shift, and it drinks tea.</p>
-<div class="ch-meta"><span>Ruth Calder</span><span>9 min read</span><span>12 December 2026</span></div>
-<p class="ch-read"><a class="btn" href="articles/night-shift-data-centre.html">Read the article</a></p>
-</div></div></div></section>
-
-<section class="chapter d" id="chapter-4" aria-label="Chapter 4: Typefaces Are Interfaces Too">
-<div class="wrap"><div class="ch-grid">
-<div class="ch-cap"><span class="ch-num trim">04</span>
-<span class="label">Chapter 4 of 6, Design</span>
-<p>Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.</p></div>
-<div>
-<h2 class="ch-title trim"><a href="articles/typefaces-are-interfaces.html">Typefaces Are Interfaces Too</a></h2>
-<p class="ch-dek">Every interface is a reading experience that occasionally accepts input.</p>
-<div class="ch-meta"><span>Ellis Vane</span><span>7 min read</span><span>12 December 2026</span></div>
-<p class="ch-read"><a class="btn" href="articles/typefaces-are-interfaces.html">Read the article</a></p>
-</div></div></div></section>
-
-<section class="chapter a" id="chapter-5" aria-label="Chapter 5: Group Chats Ate the Forum">
-<div class="wrap"><div class="ch-grid">
-<div class="ch-cap"><span class="ch-num trim">05</span>
-<span class="label">Chapter 5 of 6, Culture</span>
-<p>The public square of the early internet was a message board with a search box. Now the conversation happens in private rooms with no archive, no strangers, and no way back in.</p></div>
-<div>
-<h2 class="ch-title trim"><a href="articles/group-chats-ate-the-forum.html">Group Chats Ate the Forum</a></h2>
-<p class="ch-dek">We traded the library for the kitchen table.</p>
-<div class="ch-meta"><span>June Okafor</span><span>8 min read</span><span>12 December 2026</span></div>
-<p class="ch-read"><a class="btn" href="articles/group-chats-ate-the-forum.html">Read the article</a></p>
-</div></div></div></section>
-
-<section class="chapter b" id="chapter-6" aria-label="Chapter 6: What the Model Cannot Taste">
-<div class="wrap"><div class="ch-grid">
-<div class="ch-cap"><span class="ch-num trim">06</span>
-<span class="label">Chapter 6 of 6, AI</span>
-<p>A language model can describe a soup in flawless detail. It has never been hungry. That gap is not a flaw to patch but a boundary worth understanding, especially as the descriptions get better.</p></div>
-<div>
-<h2 class="ch-title trim"><a href="articles/what-the-model-cannot-taste.html">What the Model Cannot Taste</a></h2>
-<p class="ch-dek">Fluency is not the same as having been there.</p>
-<div class="ch-meta"><span>Ruth Calder</span><span>6 min read</span><span>12 December 2026</span></div>
-<p class="ch-read"><a class="btn" href="articles/what-the-model-cannot-taste.html">Read the article</a></p>
-</div></div></div></section>
+<section class="cover" aria-label="Cover, issue 14">
+<div class="wrap">
+<p class="cover-folio"><span>No. 14</span><span>Winter 2026</span><span>Quarterly</span></p>
+<h1 class="masthead">Slow Circuit</h1>
+<p class="cover-issue-line">The <span class="smallcaps">Keeping</span> Issue</p>
+<figure class="plate-slot" data-plate-slot="cover">
+<div class="plate-frame" data-aspect="4/5"><img src="assets/plates/cover-issue-14.webp" alt="Hands repairing an opened laptop on a workbench, parts drawers, a plant and a mug of tea behind" decoding="async"></div>
+<figcaption class="plate-caption">Cover plate, No. 14. <span class="credit">Illustration for Slow Circuit.</span></figcaption>
+</figure>
+<ol class="cover-lines">
+<li><a href="articles/machines-we-refuse-to-replace.html" data-vt-link><span class="t">The Machines We Refuse to Replace</span><span class="who">June Okafor</span></a></li>
+<li><a href="articles/field-guide-to-boring-software.html" data-vt-link><span class="t">A Field Guide to Boring Software</span><span class="who">Tomas Lindqvist</span></a></li>
+<li><a href="articles/night-shift-data-centre.html" data-vt-link><span class="t">The Night Shift at the Data Centre</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="articles/typefaces-are-interfaces.html" data-vt-link><span class="t">Typefaces Are Interfaces Too</span><span class="who">Ellis Vane</span></a></li>
+<li><a href="articles/group-chats-ate-the-forum.html" data-vt-link><span class="t">Group Chats Ate the Forum</span><span class="who">June Okafor</span></a></li>
+<li><a href="articles/what-the-model-cannot-taste.html" data-vt-link><span class="t">What the Model Cannot Taste</span><span class="who">Ruth Calder</span></a></li>
+</ol>
 </div>
-<section class="block" id="contents"><div class="wrap">
-<h2 class="section reveal">Contents, <em>issue 14</em></h2>
-<p class="lede">Filter the issue by topic, author, or how much time you have. Every piece is complete on this site, no paywall, no account.</p>
+</section>
 
-<div class="filters" data-filters>
-<label>Topic <select data-filter-topic><option value="all">All topics</option>
-<option value="AI">AI</option><option value="Culture">Culture</option><option value="Design">Design</option><option value="Hardware">Hardware</option><option value="Infrastructure">Infrastructure</option><option value="Software">Software</option></select></label>
-<label>Author <select data-filter-author><option value="all">All authors</option>
-<option value="june-okafor">June Okafor</option><option value="tomas-lindqvist">Tomas Lindqvist</option><option value="ruth-calder">Ruth Calder</option><option value="ellis-vane">Ellis Vane</option></select></label>
-<label>Length <select data-filter-length><option value="all">Any length</option>
-<option value="short">Short, up to 6 min</option><option value="medium">Medium, 7 to 9 min</option>
-<option value="long">Long, 10 min or more</option></select></label>
-<button class="btn ghost" type="button" data-filter-reset>Reset filters</button>
-<span class="filter-count" data-filter-count aria-live="polite"></span>
+<section class="contents-spread" id="contents" aria-label="Contents">
+<div class="wrap">
+<div class="spread-head"><h2>Contents</h2><span class="pg">p. 2</span></div>
+<p class="editors-note">Technology writing loves the launch. This issue is about everything after it: the fan bearing, the changelog, the night shift, the group chat that swallowed the archive. Maintenance is where most of the value sits, and almost none of the attention.
+<span class="signed smallcaps">The editors</span></p>
+<ol class="contents-rows">
+<li><a href="articles/machines-we-refuse-to-replace.html" data-vt-link><span class="pg">p. 4</span><span><span class="t">The Machines We Refuse to Replace</span><span class="d">In repair shops from Leeds to Lagos, a quiet economy keeps fifteen-year-old computers at work. The reasons are not nostalgia. They are arithmetic, habit, and trust.</span></span><span class="meta">June Okafor<br><span class="mins">11 min</span></span></a></li>
+<li><a href="articles/field-guide-to-boring-software.html" data-vt-link><span class="pg">p. 16</span><span><span class="t">A Field Guide to Boring Software</span><span class="d">The software that runs the world rarely gets a launch event. It gets a maintenance window, a careful changelog, and users who would riot if it changed. That is a compliment.</span></span><span class="meta">Tomas Lindqvist<br><span class="mins">6 min</span></span></a></li>
+<li><a href="articles/night-shift-data-centre.html" data-vt-link><span class="pg">p. 22</span><span><span class="t">The Night Shift at the Data Centre</span><span class="d">At 3 a.m. the cloud is a building outside Glasgow, a kettle, a clipboard, and two technicians listening to ten thousand fans for the one that sounds wrong.</span></span><span class="meta">Ruth Calder<br><span class="mins">9 min</span></span></a></li>
+<li><a href="articles/typefaces-are-interfaces.html" data-vt-link><span class="pg">p. 32</span><span><span class="t">Typefaces Are Interfaces Too</span><span class="d">Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.</span></span><span class="meta">Ellis Vane<br><span class="mins">7 min</span></span></a></li>
+<li><a href="articles/group-chats-ate-the-forum.html" data-vt-link><span class="pg">p. 40</span><span><span class="t">Group Chats Ate the Forum</span><span class="d">The public square of the early internet was a message board with a search box. Now the conversation happens in private rooms with no archive, no strangers, and no way back in.</span></span><span class="meta">June Okafor<br><span class="mins">8 min</span></span></a></li>
+<li><a href="articles/what-the-model-cannot-taste.html" data-vt-link><span class="pg">p. 48</span><span><span class="t">What the Model Cannot Taste</span><span class="d">A language model can describe a soup in flawless detail. It has never been hungry. That gap is not a flaw to patch but a boundary worth understanding, especially as the descriptions get better.</span></span><span class="meta">Ruth Calder<br><span class="mins">6 min</span></span></a></li>
+</ol>
+<p class="contributors-foot"><span class="head">Contributors</span>
+<a href="authors/june-okafor.html">June Okafor</a>
+<a href="authors/tomas-lindqvist.html">Tomas Lindqvist</a>
+<a href="authors/ruth-calder.html">Ruth Calder</a>
+<a href="authors/ellis-vane.html">Ellis Vane</a>
+</p>
 </div>
-<p class="empty" data-filter-empty hidden>No articles match that combination. Try resetting the filters.</p>
+</section>
 
-<ol class="toc">
-<li data-article-item data-topic="Hardware" data-author="june-okafor" data-minutes="11">
-<a href="articles/machines-we-refuse-to-replace.html"><span class="no">01</span>
-<span><span class="t">The Machines We Refuse to Replace</span><span class="d">In repair shops from Leeds to Lagos, a quiet economy keeps fifteen-year-old computers at work. The reasons are not nostalgia. They are arithmetic, habit, and trust.</span></span>
-<span class="m">Hardware<br>June Okafor<br>11 min</span></a></li>
-<li data-article-item data-topic="Software" data-author="tomas-lindqvist" data-minutes="6">
-<a href="articles/field-guide-to-boring-software.html"><span class="no">02</span>
-<span><span class="t">A Field Guide to Boring Software</span><span class="d">The software that runs the world rarely gets a launch event. It gets a maintenance window, a careful changelog, and users who would riot if it changed. That is a compliment.</span></span>
-<span class="m">Software<br>Tomas Lindqvist<br>6 min</span></a></li>
-<li data-article-item data-topic="Infrastructure" data-author="ruth-calder" data-minutes="9">
-<a href="articles/night-shift-data-centre.html"><span class="no">03</span>
-<span><span class="t">The Night Shift at the Data Centre</span><span class="d">At 3 a.m. the cloud is a building outside Glasgow, a kettle, a clipboard, and two technicians listening to ten thousand fans for the one that sounds wrong.</span></span>
-<span class="m">Infrastructure<br>Ruth Calder<br>9 min</span></a></li>
-<li data-article-item data-topic="Design" data-author="ellis-vane" data-minutes="7">
-<a href="articles/typefaces-are-interfaces.html"><span class="no">04</span>
-<span><span class="t">Typefaces Are Interfaces Too</span><span class="d">Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.</span></span>
-<span class="m">Design<br>Ellis Vane<br>7 min</span></a></li>
-<li data-article-item data-topic="Culture" data-author="june-okafor" data-minutes="8">
-<a href="articles/group-chats-ate-the-forum.html"><span class="no">05</span>
-<span><span class="t">Group Chats Ate the Forum</span><span class="d">The public square of the early internet was a message board with a search box. Now the conversation happens in private rooms with no archive, no strangers, and no way back in.</span></span>
-<span class="m">Culture<br>June Okafor<br>8 min</span></a></li>
-<li data-article-item data-topic="AI" data-author="ruth-calder" data-minutes="6">
-<a href="articles/what-the-model-cannot-taste.html"><span class="no">06</span>
-<span><span class="t">What the Model Cannot Taste</span><span class="d">A language model can describe a soup in flawless detail. It has never been hungry. That gap is not a flaw to patch but a boundary worth understanding, especially as the descriptions get better.</span></span>
-<span class="m">AI<br>Ruth Calder<br>6 min</span></a></li></ol>
-</div></section>
-<section class="block" style="padding-top:0"><div class="wrap cover-row">
-<figure class="reveal"><img class="cover" src="assets/covers/machines-we-refuse-to-replace.svg" width="1200" height="800" alt="Abstract cover art: concentric rings on deep green, for The Machines We Refuse to Replace">
-<figcaption>Cover art for the lead story. Each article in this issue carries its own geometric cover, drawn in code.</figcaption></figure>
-<div class="reveal">
-<h2 class="section">Why <em>keeping?</em></h2>
-<p class="lede">Technology writing loves the launch. This issue is about everything after the launch: the fan bearing, the changelog, the night shift, the group chat that swallowed the archive. Maintenance is where most of the value sits, and almost none of the attention.</p>
-<a class="btn" href="archive.html">Browse past issues</a>
-</div></div></section>
+<div class="plates">
+<section class="plate plate--lead" data-plate="machines-we-refuse-to-replace" data-plate-scale="lead" aria-label="The Machines We Refuse to Replace, page 4"><p class="plate-folio">Slow Circuit · No. 14 · p. 4</p><div class="wrap"><div class="plate-grid"><div><h2 data-plate-headline data-vt-headline="machines-we-refuse-to-replace" style="view-transition-name:headline-machines-we-refuse-to-replace"><a href="articles/machines-we-refuse-to-replace.html">The Machines We Refuse to Replace</a></h2><p class="dek">A new laptop is a promise. A repaired one is a record.</p><p class="byline-line"><a href="authors/june-okafor.html">June Okafor</a><span class="beat">Senior writer, hardware and repair</span><span class="when">12 December 2026 · 11 min</span></p><p class="opening">The most honest room in any computer shop is the bench at the back. Out front there are posters and price cards and a display of machines so thin they look like they were designed by someone who had only heard computers described. At the back there is a mat, a screwdriver set with two bits missing, a tub of screws sorted by hope, and a queue of machines that their owners have refused, sometimes for the third time, to replace.</p><p class="continue"><a data-vt-link href="articles/machines-we-refuse-to-replace.html">Continue reading on p. 4</a></p></div><figure class="plate-slot" data-plate-slot="machines-we-refuse-to-replace"><div class="plate-frame" data-aspect="4/3"><img src="assets/plates/machines-we-refuse-to-replace.webp" alt="A repair shop counter: a technician opening a laptop, parts drawers behind, a customer waiting" loading="lazy" decoding="async"></div><figcaption class="plate-caption">The bench at the back of Dot's shop in Leeds, where the queue is three weeks long. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure></div></div></section>
+<section class="plate plate--plain" data-plate="field-guide-to-boring-software" data-plate-scale="plain" aria-label="A Field Guide to Boring Software, page 16"><p class="plate-folio">Slow Circuit · No. 14 · p. 16</p><div class="wrap"><div class="plate-inner"><h2 data-plate-headline data-vt-headline="field-guide-to-boring-software" style="view-transition-name:headline-field-guide-to-boring-software"><a href="articles/field-guide-to-boring-software.html">A Field Guide to Boring Software</a></h2><p class="dek">Boring is what reliability looks like from outside.</p><p class="byline-line"><a href="authors/tomas-lindqvist.html">Tomas Lindqvist</a><span class="beat">Software columnist</span><span class="when">12 December 2026 · 6 min</span></p><p class="opening">Nobody has ever taken a screenshot of the software that schedules ferries and felt moved to share it. It is grey. Its buttons say things like Confirm Berth and Print Manifest. Its newest feature, added in March, was the ability to export a list it could already display. And yet when it stops, an island stops, which concentrates the mind of everyone who maintains it.</p><p class="continue"><a data-vt-link href="articles/field-guide-to-boring-software.html">Continue reading on p. 16</a></p></div></div></section>
+<section class="plate plate--dark" data-plate="night-shift-data-centre" data-plate-scale="dark" aria-label="The Night Shift at the Data Centre, page 22"><p class="plate-folio">Slow Circuit · No. 14 · p. 22</p><div class="wrap"><h2 data-plate-headline data-vt-headline="night-shift-data-centre" style="view-transition-name:headline-night-shift-data-centre"><a href="articles/night-shift-data-centre.html">The Night Shift at the Data Centre</a></h2><p class="dek">The cloud has a night shift, and it drinks tea.</p><p class="byline-line"><a href="authors/ruth-calder.html">Ruth Calder</a><span class="beat">Infrastructure correspondent</span><span class="when">12 December 2026 · 9 min</span></p><p class="opening">The data centre does not look like the future. It looks like a warehouse that has been told a secret. No windows, one door with a keypad, a car park with four cars in it at 3 a.m., and inside, a sound you feel in your teeth: ten thousand fans moving air across ten thousand machines, each one doing work for somebody who will never know this building exists.</p><figure class="plate-slot" data-plate-slot="night-shift-data-centre"><div class="plate-frame" data-aspect="16/9"><img src="assets/plates/night-shift-data-centre.webp" alt="A lone technician with a clipboard and a kettle in a dark data hall, rows of racks receding" loading="lazy" decoding="async"></div><figcaption class="plate-caption">Ten thousand fans, one wrong note. The aisle outside Glasgow at 3 a.m. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure><p class="continue"><a data-vt-link href="articles/night-shift-data-centre.html">Continue reading on p. 22</a></p></div></section>
+<section class="plate plate--specimen" data-plate="typefaces-are-interfaces" data-plate-scale="specimen" aria-label="Typefaces Are Interfaces Too, page 32"><p class="plate-folio">Slow Circuit · No. 14 · p. 32</p><div class="wrap"><div class="plate-grid"><div><h2 data-plate-headline data-vt-headline="typefaces-are-interfaces" style="view-transition-name:headline-typefaces-are-interfaces"><a href="articles/typefaces-are-interfaces.html">Typefaces Are Interfaces Too</a></h2><p class="dek">Every interface is a reading experience that occasionally accepts input.</p><p class="byline-line"><a href="authors/ellis-vane.html">Ellis Vane</a><span class="beat">Design critic</span><span class="when">12 December 2026 · 7 min</span></p><p class="glyph-line" aria-hidden="true">Aa Rr Gg<br><span class="alt">Qq &amp; ?</span> 1234567890</p><p class="continue"><a data-vt-link href="articles/typefaces-are-interfaces.html">Continue reading on p. 32</a></p></div><div><figure class="plate-slot" data-plate-slot="typefaces-are-interfaces"><div class="plate-frame" data-aspect="3/2"><img src="assets/plates/typefaces-are-interfaces.webp" alt="A giant forest-green ampersand and letter S, a small figure with a phone climbing steps through the letterforms" loading="lazy" decoding="async"></div><figcaption class="plate-caption">Letterforms at architectural scale: you read the interface before you touch it. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure><p class="opening">Open any app and count what you do. You read a label, you read a number, you read a warning, and occasionally, in between the reading, you tap something. We call these things interfaces and picture buttons, but the honest description is a reading experience that occasionally accepts input. Which means the typeface is not decoration on the interface. Most of the time, the typeface is the interface.</p></div></div></div></section>
+<section class="plate plate--standard plate--offset-right" data-plate="group-chats-ate-the-forum" data-plate-scale="offset" aria-label="Group Chats Ate the Forum, page 40"><p class="plate-folio">Slow Circuit · No. 14 · p. 40</p><div class="wrap"><div class="plate-grid"><figure class="plate-slot" data-plate-slot="group-chats-ate-the-forum"><div class="plate-frame" data-aspect="4/3"><img src="assets/plates/group-chats-ate-the-forum.webp" alt="Phones on a kitchen table, each speech bubble shaped like a little house, a noticeboard in the moonlit square outside" loading="lazy" decoding="async"></div><figcaption class="plate-caption">The kitchen table for conversation; the library, somewhere, for memory. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure><div><h2 data-plate-headline data-vt-headline="group-chats-ate-the-forum" style="view-transition-name:headline-group-chats-ate-the-forum"><a href="articles/group-chats-ate-the-forum.html">Group Chats Ate the Forum</a></h2><p class="dek">We traded the library for the kitchen table.</p><p class="byline-line"><a href="authors/june-okafor.html">June Okafor</a><span class="beat">Senior writer, hardware and repair</span><span class="when">12 December 2026 · 8 min</span></p><p class="opening">Every hobby I have ever had once lived on a forum. Fixing bicycles, growing tomatoes, a brief and intense period of learning to solder: each came with a message board, a cast of regulars, a search box, and a thread from 2009 that answered my exact question better than anything written since. The forum was slow, public, and permanent. You could arrive as a stranger at midnight and read ten years of accumulated sense before asking anything.</p><p class="continue"><a data-vt-link href="articles/group-chats-ate-the-forum.html">Continue reading on p. 40</a></p></div></div></div></section>
+<section class="plate plate--standard plate--centred" data-plate="what-the-model-cannot-taste" data-plate-scale="centred" aria-label="What the Model Cannot Taste, page 48"><p class="plate-folio">Slow Circuit · No. 14 · p. 48</p><div class="wrap"><div class="plate-inner"><h2 data-plate-headline data-vt-headline="what-the-model-cannot-taste" style="view-transition-name:headline-what-the-model-cannot-taste"><a href="articles/what-the-model-cannot-taste.html">What the Model Cannot Taste</a></h2><p class="dek">Fluency is not the same as having been there.</p><p class="byline-line"><a href="authors/ruth-calder.html">Ruth Calder</a><span class="beat">Infrastructure correspondent</span><span class="when">12 December 2026 · 6 min</span></p><figure class="plate-slot" data-plate-slot="what-the-model-cannot-taste"><div class="plate-frame" data-aspect="4/3"><img src="assets/plates/what-the-model-cannot-taste.webp" alt="A steaming bowl of soup beside a blank-faced desktop device that cannot taste it" loading="lazy" decoding="async"></div><figcaption class="plate-caption">Steam, described perfectly. A description is not lunch. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure><p class="opening">Ask a language model about tomato soup and it will tell you about acidity, about the way a grilled cheese sandwich should be dunked, about basil added late so it does not darken. The description will be accurate, well organised, and faintly moving. It will also be written by a system that has never tasted anything, never been cold, never come in from the rain to a bowl of something hot. The words are all correct. The experience behind them is absent.</p><p class="continue"><a data-vt-link href="articles/what-the-model-cannot-taste.html">Continue reading on p. 48</a></p></div></div></section>
+</div>
 
-<section class="newsletter" id="newsletter"><div class="wrap">
-<p class="label">The Slow Circuit letter</p>
-<h2>One email, <em>once a month.</em></h2>
-<p>The new issue, two older pieces worth your time, and one thing we repaired instead of replacing. No daily noise, unsubscribe in one click.</p>
-<form class="news-form" data-newsletter novalidate>
+<section class="back-of-issue" data-back-matter aria-label="Back of the issue">
+<div class="wrap">
+<div class="spread-head"><h2>Back issues</h2><span class="pg">No. 9–13</span></div>
+<ol class="back-issues">
+<li><div class="row"><span class="no">No. 13</span><span><span class="t">Small Screens, Long Days</span><br><span class="d">Phones at work, attention at home, and the return of the dumbphone drawer.</span></span><span class="when">September 2026</span></div></li>
+<li><div class="row"><span class="no">No. 12</span><span><span class="t">The Cable Issue</span><br><span class="d">Undersea routes, landing stations, and who owns the pipes.</span></span><span class="when">June 2026</span></div></li>
+<li><div class="row"><span class="no">No. 11</span><span><span class="t">Forms and Other Fictions</span><br><span class="d">Bureaucracy as interface design, from tax portals to ticket machines.</span></span><span class="when">March 2026</span></div></li>
+<li><div class="row"><span class="no">No. 10</span><span><span class="t">The Night Issue</span><br><span class="d">Night shifts, dark mode, and the internet after midnight.</span></span><span class="when">December 2025</span></div></li>
+<li><div class="row"><span class="no">No. 9</span><span><span class="t">First Computers</span><br><span class="d">The machines that started it all, remembered by the people who shared them.</span></span><span class="when">September 2025</span></div></li>
+</ol>
+<p><a href="archive.html">The full archive, spine-out</a></p>
+
+<div class="subscription-card" id="subscribe">
+<h2>Subscribe</h2>
+<p>Slow Circuit publishes four times a year. Leave an email address and each new issue will be announced when it lands, with two older pieces worth your time. This is a demonstration form; it stores nothing.</p>
+<form class="subscribe-form" data-newsletter novalidate>
 <label>Email address
 <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
 </label>
-<button class="btn" type="submit">Subscribe</button>
+<button type="submit">Subscribe</button>
 </form>
 <p class="form-msg" data-form-msg role="status" aria-live="polite"></p>
-</div></section>
+</div>
 
+<p class="colophon">Colophon. Slow Circuit No. 14, Winter 2026, The Keeping Issue. Edited and set in Newsreader; Archivo keeps the apparatus in order and IBM Plex Mono minds the folios. Contributors and credits on <a href="authors.html">p. 54</a>. A fictional quarterly: every article, author and issue was invented for this site.</p>
+</div>
+</section>
 </main>
-<footer class="site"><div class="wrap">
+<footer class="site-foot"><div class="wrap">
 <div class="foot-grid">
-<a class="wordmark" href="index.html">Slow <em>Circuit</em></a>
+<a class="wordmark" href="index.html">Slow Circuit</a>
 <nav aria-label="Footer">
+<a href="index.html#contents">Contents</a>
 <a href="archive.html">Archive</a>
-<a href="authors.html">Authors</a>
-<a href="specimen.html">Specimen</a>
+<a href="authors.html">Contributors</a>
+<a href="index.html#subscribe">Subscribe</a>
 <a href="feed.xml">RSS feed</a>
 </nav></div>
-<p class="fine">Slow Circuit is a fictional magazine built for a design lab. Every article, author, and issue here was invented for this site. The newsletter form is a front-end demo and stores nothing. Set in Newsreader, Archivo, and IBM Plex Mono. Issue 14, December 2026.</p>
+<p class="fine">Slow Circuit is a fictional quarterly built for a design lab. Every article, author and issue here was invented for this site. The subscription form is a front-end demo and stores nothing. Set in Newsreader, with Archivo for the apparatus and IBM Plex Mono for the folios. No. 14, Winter 2026.</p>
 </div></footer>
 <script src="js/main.js"></script>
 </body>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="modern">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,120 +7,88 @@
 <meta name="description" content="At 3 a.m. the cloud is a building outside Glasgow, a kettle, a clipboard, and two technicians listening to ten thousand fans for the one that sounds wrong.">
 <meta property="og:title" content="The Night Shift at the Data Centre | Slow Circuit">
 <meta property="og:description" content="At 3 a.m. the cloud is a building outside Glasgow, a kettle, a clipboard, and two technicians listening to ten thousand fans for the one that sounds wrong.">
-<meta property="og:type" content="article">
-<meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/night-shift-data-centre.svg">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/issue-14.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#14291f">
+<meta name="theme-color" content="#10291D">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Slow Circuit feed" href="../feed.xml">
-<script>try{var t=localStorage.getItem("slow-circuit-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/mechanics.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<div class="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
-
-<header class="site"><div class="wrap bar">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
-<nav class="main" aria-label="Main">
-<a href="../index.html#contents">Contents</a>
-<a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
-<a href="../index.html#newsletter">Subscribe</a>
-</nav>
-<label class="theme-pick">Skin
-<select data-theme-pick aria-label="Choose a visual skin">
-<option value="modern">Modern editorial</option>
-<option value="swiss">Swiss editorial</option>
-<option value="brutalist">Brutalist</option>
-<option value="y2k">Y2K</option>
-<option value="terminal">Terminal</option>
-</select></label>
-<button class="index-btn" type="button" data-index-open aria-haspopup="true">Index</button>
+<header class="site-head" data-running-head>
+<div class="wrap bar">
+<a class="wordmark" href="../index.html">Slow Circuit</a>
+<span class="head-issue">No. 14 · Winter 2026</span>
+<span class="head-title">The Night Shift at the Data Centre</span><span class="head-folio" data-folio>p. 22</span>
+<button class="contents-btn" type="button" data-contents-open aria-haspopup="dialog">Contents</button>
+</div>
+<div class="reading-progress" data-reading-progress data-progress role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-progress-bar data-progress-fill></span></div>
+</header>
+<div class="contents-overlay" data-contents-overlay hidden role="dialog" aria-modal="true" aria-label="Contents, issue 14">
+<div class="wrap">
+<div class="overlay-head"><h2>Contents</h2>
+<button class="contents-btn" type="button" data-contents-close>Close</button></div>
+<ol class="overlay-list">
+<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="pg">p. 4</span><span class="t">The Machines We Refuse to Replace</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/field-guide-to-boring-software.html"><span class="pg">p. 16</span><span class="t">A Field Guide to Boring Software</span><span class="who">Tomas Lindqvist</span></a></li>
+<li><a href="../articles/night-shift-data-centre.html"><span class="pg">p. 22</span><span class="t">The Night Shift at the Data Centre</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../articles/typefaces-are-interfaces.html"><span class="pg">p. 32</span><span class="t">Typefaces Are Interfaces Too</span><span class="who">Ellis Vane</span></a></li>
+<li><a href="../articles/group-chats-ate-the-forum.html"><span class="pg">p. 40</span><span class="t">Group Chats Ate the Forum</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/what-the-model-cannot-taste.html"><span class="pg">p. 48</span><span class="t">What the Model Cannot Taste</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../archive.html"><span class="pg">No. 9–14</span><span class="t">Back issues</span><span class="who">Archive</span></a></li>
+<li><a href="../authors.html"><span class="pg">p. 54</span><span class="t">Contributors</span><span class="who">Colophon</span></a></li>
+</ol>
+</div>
+</div>
+<main id="main" data-article data-folio-start="22" data-folio-end="31" data-page-start="22" data-page-end="31">
+<article>
+<header class="article-opener" data-opener><div class="wrap">
+<h1 data-plate-headline data-vt-headline="night-shift-data-centre" style="view-transition-name:headline-night-shift-data-centre">The Night Shift at the Data Centre</h1>
+<p class="dek">The cloud has a night shift, and it drinks tea.</p>
+<p class="byline-rule"><span class="who"><a href="../authors/ruth-calder.html">Ruth Calder</a></span>
+<span class="beat">Infrastructure correspondent, Glasgow</span>
+<span class="when">12 December 2026 · 9 min · p. 22</span></p>
+<figure class="plate-slot" data-plate-slot="night-shift-data-centre"><div class="plate-frame" data-aspect="16/9"><img src="../assets/plates/night-shift-data-centre.webp" alt="A lone technician with a clipboard and a kettle in a dark data hall, rows of racks receding" loading="lazy" decoding="async"></div><figcaption class="plate-caption">Ten thousand fans, one wrong note. The aisle outside Glasgow at 3 a.m. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure>
 </div></header>
-<div class="index-overlay" aria-hidden="true" role="dialog" aria-label="Chapter index">
-<button class="index-btn close" type="button" data-index-close>Close</button>
-<p class="label">Issue 14, The Keeping Issue. Chapter index</p>
-<ol class="index-list">
-<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="n">01</span>The Machines We Refuse to Replace<span class="sub">Hardware, 11 min</span></a></li>
-<li><a href="../articles/field-guide-to-boring-software.html"><span class="n">02</span>A Field Guide to Boring Software<span class="sub">Software, 6 min</span></a></li>
-<li><a href="../articles/night-shift-data-centre.html"><span class="n">03</span>The Night Shift at the Data Centre<span class="sub">Infrastructure, 9 min</span></a></li>
-<li><a href="../articles/typefaces-are-interfaces.html"><span class="n">04</span>Typefaces Are Interfaces Too<span class="sub">Design, 7 min</span></a></li>
-<li><a href="../articles/group-chats-ate-the-forum.html"><span class="n">05</span>Group Chats Ate the Forum<span class="sub">Culture, 8 min</span></a></li>
-<li><a href="../articles/what-the-model-cannot-taste.html"><span class="n">06</span>What the Model Cannot Taste<span class="sub">AI, 6 min</span></a></li>
-
-<li><a href="../archive.html"><span class="n">07</span>Issue archive<span class="sub">No. 9 to 14</span></a></li>
-<li><a href="../specimen.html"><span class="n">08</span>Type specimen<span class="sub">The scale, shown</span></a></li>
-</ol></div>
-<main id="main">
-
-<article data-article-body>
-<div class="wrap article-head">
-<p class="label" style="color:var(--accent)">Infrastructure, Issue 14, Chapter 03</p>
-<h1 class="trim">The Night Shift at the Data Centre</h1>
-<p class="dek">At 3 a.m. the cloud is a building outside Glasgow, a kettle, a clipboard, and two technicians listening to ten thousand fans for the one that sounds wrong.</p>
-<div class="byline">
-<span class="avatar" aria-hidden="true">RC</span>
-<span>By <a href="../authors/ruth-calder.html">Ruth Calder</a><br>
-<span style="color:var(--muted)">Infrastructure correspondent, Glasgow</span></span>
-<span class="mono" style="margin-left:auto">12 December 2026<br>9 min read</span>
-</div>
-<figure style="margin-top:2.5rem"><img class="cover" src="../assets/covers/night-shift-data-centre.svg" width="1200" height="800" alt="Abstract geometric cover art for The Night Shift at the Data Centre">
-<figcaption>Cover art drawn in code for this article. Slow Circuit, issue 14.</figcaption></figure>
-<nav class="article-toc" aria-label="In this article"><span class="label">In this article</span>
-<ol><li><a href="#s1">A building that hums</a></li><li><a href="#s2">Listening as a skill</a></li><li><a href="#s3">What the cloud weighs</a></li><li><a href="#s4">The town outside the fence</a></li></ol></nav>
-</div>
-<div class="wrap"><div class="prose"><h2 id="s1">A building that hums</h2>
-<p>The data centre does not look like the future. It looks like a warehouse that has been told a secret. No windows, one door with a keypad, a car park with four cars in it at 3 a.m., and inside, a sound you feel in your teeth: ten thousand fans moving air across ten thousand machines, each one doing work for somebody who will never know this building exists.</p>
-<p>I am here with Priya and Callum, the night shift, who between them are responsible for a slice of the internet roughly the size of a small town. Their job, as Callum puts it, is to be bored professionally. Boredom is the product. Every quiet hour is an hour the building did what it promised, and the clipboard of checks, temperatures, and generator readings is how boredom gets documented.</p>
-<blockquote class="pullquote">The cloud has a night shift, and it drinks tea.</blockquote>
-<h2 id="s2">Listening as a skill</h2>
-<p>The first thing they teach you is to listen. A healthy hall has a pitch, steady as a held note. A failing fan adds a wobble, a bearing going dry adds a whine, and a human ear that has walked the same aisle for two years can pick the wrong note before any sensor flags it. Priya walks the rows slowly, not looking at much, and twice stops at a rack, tilts her head, and makes a note. Both times she is right. The machines confess to people who pay attention.</p>
-<p>The sensors are not useless. They are, if anything, too talkative, reporting every wobble in temperature as the building breathes with the weather outside. The skill is knowing which alarms are the building clearing its throat and which are the start of a story. That judgement lives in people, and it is why the night shift exists at all, in a building designed to run itself.</p>
-<p>At 4 a.m. a delivery arrives: a pallet of replacement drives, signed for in a corridor lit like an aquarium. At 5, the generator test, a diesel engine the size of a bus clearing its throat in the yard, because the promise this building makes is not that power never fails but that failure is boring too. Callum watches the gauges with the expression of a man who has seen this film and approves of the ending.</p>
-<h2 id="s3">What the cloud weighs</h2>
-<p>We talk about the cloud as if it were weather, weightless and everywhere. Spend a night here and the metaphor collapses. The cloud is diesel and chilled water, copper and concrete, a kettle in a staff room and a rota pinned beside it. It is maintained by people whose names appear nowhere in the services it carries, working hours most of us sleep through, so that a photo loads instantly and a payment clears and nobody thinks about it at all.</p>
-<p>That invisibility is the achievement, and also the risk. Buildings like this one ask for land, power, and water, and the towns around them deserve a say in the bargain. But the first step is seeing the building at all. The internet is not a cloud. It is a warehouse outside Glasgow, humming at 3 a.m., with two people walking the aisles, listening for the wrong note.</p>
-<h2 id="s4">The town outside the fence</h2>
-<p>Outside the fence, the town has opinions. The building employs fewer people than the warehouse it replaced, drinks power like a small suburb, and gives back a warm plume of air and a rates bill. The company funds a coding club at the school and sponsors the football team, and the arrangement is neither the scandal critics describe nor the gift the brochure claims. It is a bargain, struck between a place and an industry that would rather be invisible.</p>
-<p>Priya, who grew up two streets away, has the clearest view of it. The building is a neighbour, she says. A strange, humming neighbour that never sleeps and never complains. The least the rest of us can do is know it is there, and who keeps it running while we sleep.</p>
-
-<p class="mono" style="color:var(--faint); font-size:.9rem">End of article. Filed under Infrastructure in issue 14.</p>
+<div class="article-body" data-article-body data-page-start="22" data-page-end="31"><div class="wrap">
+<div class="para-row"><h2>A building that hums</h2></div>
+<div class="para-row"><p class="lede-para">The data centre does not look like the future. It looks like a warehouse that has been told a secret. No windows, one door with a keypad, a car park with four cars in it at 3 a.m., and inside, a sound you feel in your teeth: ten thousand fans moving air across ten thousand machines, each one doing work for somebody who will never know this building exists.</p></div>
+<div class="para-row"><p>I am here with Priya and Callum, the night shift, who between them are responsible for a slice of the internet roughly the size of a small town. Their job, as Callum puts it, is to be bored professionally. Boredom is the product. Every quiet hour is an hour the building did what it promised, and the clipboard of checks, temperatures, and generator readings is how boredom gets documented.<a class="sidenote-ref" data-sidenote-ref href="#note-night-shift-data-centre-1" aria-label="Sidenote 1">1</a></p><aside class="sidenote" id="note-night-shift-data-centre-1" data-sidenote><span class="note-no">1</span>To be bored professionally: every quiet hour documented on a clipboard of temperatures and generator readings.</aside></div>
+<div class="para-row"><h2>Listening as a skill</h2></div>
+<div class="para-row"><p>The first thing they teach you is to listen. A healthy hall has a pitch, steady as a held note. A failing fan adds a wobble, a bearing going dry adds a whine, and a human ear that has walked the same aisle for two years can pick the wrong note before any sensor flags it. Priya walks the rows slowly, not looking at much, and twice stops at a rack, tilts her head, and makes a note. Both times she is right. The machines confess to people who pay attention.<a class="sidenote-ref" data-sidenote-ref href="#note-night-shift-data-centre-2" aria-label="Sidenote 2">2</a></p><aside class="sidenote" id="note-night-shift-data-centre-2" data-sidenote><span class="note-no">2</span>A failing fan adds a wobble, a dry bearing a whine. The ear that has walked the aisle for two years hears it first.</aside></div>
+<div class="para-row"><p>The sensors are not useless. They are, if anything, too talkative, reporting every wobble in temperature as the building breathes with the weather outside. The skill is knowing which alarms are the building clearing its throat and which are the start of a story. That judgement lives in people, and it is why the night shift exists at all, in a building designed to run itself.</p></div>
+<div class="para-row"><blockquote class="pull-quote"><p>The machines confess to people who pay attention.</p></blockquote></div>
+<div class="para-row"><p>At 4 a.m. a delivery arrives: a pallet of replacement drives, signed for in a corridor lit like an aquarium. At 5, the generator test, a diesel engine the size of a bus clearing its throat in the yard, because the promise this building makes is not that power never fails but that failure is boring too. Callum watches the gauges with the expression of a man who has seen this film and approves of the ending.</p></div>
+<div class="para-row"><h2>What the cloud weighs</h2></div>
+<div class="para-row"><p>We talk about the cloud as if it were weather, weightless and everywhere. Spend a night here and the metaphor collapses. The cloud is diesel and chilled water, copper and concrete, a kettle in a staff room and a rota pinned beside it. It is maintained by people whose names appear nowhere in the services it carries, working hours most of us sleep through, so that a photo loads instantly and a payment clears and nobody thinks about it at all.<a class="sidenote-ref" data-sidenote-ref href="#note-night-shift-data-centre-3" aria-label="Sidenote 3">3</a></p><aside class="sidenote" id="note-night-shift-data-centre-3" data-sidenote><span class="note-no">3</span>Diesel and chilled water, copper and concrete, a kettle and a rota. That is what the cloud weighs.</aside></div>
+<div class="para-row"><p>That invisibility is the achievement, and also the risk. Buildings like this one ask for land, power, and water, and the towns around them deserve a say in the bargain. But the first step is seeing the building at all. The internet is not a cloud. It is a warehouse outside Glasgow, humming at 3 a.m., with two people walking the aisles, listening for the wrong note.</p></div>
+<div class="para-row"><h2>The town outside the fence</h2></div>
+<div class="para-row"><p>Outside the fence, the town has opinions. The building employs fewer people than the warehouse it replaced, drinks power like a small suburb, and gives back a warm plume of air and a rates bill. The company funds a coding club at the school and sponsors the football team, and the arrangement is neither the scandal critics describe nor the gift the brochure claims. It is a bargain, struck between a place and an industry that would rather be invisible.</p></div>
+<div class="para-row"><p>Priya, who grew up two streets away, has the clearest view of it. The building is a neighbour, she says. A strange, humming neighbour that never sleeps and never complains. The least the rest of us can do is know it is there, and who keeps it running while we sleep.<span class="endmark" aria-hidden="true"></span></p></div>
+<p class="author-note">Ruth Calder is infrastructure correspondent at Slow Circuit, based in Glasgow. Ask her about diesel generators and clear your afternoon.</p>
 </div></div>
 </article>
-<div class="wrap next-article">
-<p class="label" style="color:var(--accent)">Next in issue 14</p>
-<a href="typefaces-are-interfaces.html">Typefaces Are Interfaces Too</a>
-<p style="color:var(--muted)">Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.</p>
-</div>
-
-<section class="newsletter" id="newsletter"><div class="wrap">
-<p class="label">The Slow Circuit letter</p>
-<h2>One email, <em>once a month.</em></h2>
-<p>The new issue, two older pieces worth your time, and one thing we repaired instead of replacing. No daily noise, unsubscribe in one click.</p>
-<form class="news-form" data-newsletter novalidate>
-<label>Email address
-<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
-</label>
-<button class="btn" type="submit">Subscribe</button>
-</form>
-<p class="form-msg" data-form-msg role="status" aria-live="polite"></p>
-</div></section>
-
+<nav class="next-article wrap" aria-label="Next in issue 14">
+<a href="typefaces-are-interfaces.html"><span class="next-word">Next</span>
+<span class="pg">p. 32</span><span class="t">Typefaces Are Interfaces Too</span>
+<span class="who">Ellis Vane</span></a>
+</nav>
 </main>
-<footer class="site"><div class="wrap">
+<footer class="site-foot"><div class="wrap">
 <div class="foot-grid">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
+<a class="wordmark" href="../index.html">Slow Circuit</a>
 <nav aria-label="Footer">
+<a href="../index.html#contents">Contents</a>
 <a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
+<a href="../authors.html">Contributors</a>
+<a href="../index.html#subscribe">Subscribe</a>
 <a href="../feed.xml">RSS feed</a>
 </nav></div>
-<p class="fine">Slow Circuit is a fictional magazine built for a design lab. Every article, author, and issue here was invented for this site. The newsletter form is a front-end demo and stores nothing. Set in Newsreader, Archivo, and IBM Plex Mono. Issue 14, December 2026.</p>
+<p class="fine">Slow Circuit is a fictional quarterly built for a design lab. Every article, author and issue here was invented for this site. The subscription form is a front-end demo and stores nothing. Set in Newsreader, with Archivo for the apparatus and IBM Plex Mono for the folios. No. 14, Winter 2026.</p>
 </div></footer>
 <script src="../js/main.js"></script>
 </body>

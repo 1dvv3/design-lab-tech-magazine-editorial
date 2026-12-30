@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="modern">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,121 +7,89 @@
 <meta name="description" content="Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.">
 <meta property="og:title" content="Typefaces Are Interfaces Too | Slow Circuit">
 <meta property="og:description" content="Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.">
-<meta property="og:type" content="article">
-<meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/typefaces-are-interfaces.svg">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/issue-14.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#14291f">
+<meta name="theme-color" content="#10291D">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Slow Circuit feed" href="../feed.xml">
-<script>try{var t=localStorage.getItem("slow-circuit-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/mechanics.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<div class="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
-
-<header class="site"><div class="wrap bar">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
-<nav class="main" aria-label="Main">
-<a href="../index.html#contents">Contents</a>
-<a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
-<a href="../index.html#newsletter">Subscribe</a>
-</nav>
-<label class="theme-pick">Skin
-<select data-theme-pick aria-label="Choose a visual skin">
-<option value="modern">Modern editorial</option>
-<option value="swiss">Swiss editorial</option>
-<option value="brutalist">Brutalist</option>
-<option value="y2k">Y2K</option>
-<option value="terminal">Terminal</option>
-</select></label>
-<button class="index-btn" type="button" data-index-open aria-haspopup="true">Index</button>
+<header class="site-head" data-running-head>
+<div class="wrap bar">
+<a class="wordmark" href="../index.html">Slow Circuit</a>
+<span class="head-issue">No. 14 · Winter 2026</span>
+<span class="head-title">Typefaces Are Interfaces Too</span><span class="head-folio" data-folio>p. 32</span>
+<button class="contents-btn" type="button" data-contents-open aria-haspopup="dialog">Contents</button>
+</div>
+<div class="reading-progress" data-reading-progress data-progress role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-progress-bar data-progress-fill></span></div>
+</header>
+<div class="contents-overlay" data-contents-overlay hidden role="dialog" aria-modal="true" aria-label="Contents, issue 14">
+<div class="wrap">
+<div class="overlay-head"><h2>Contents</h2>
+<button class="contents-btn" type="button" data-contents-close>Close</button></div>
+<ol class="overlay-list">
+<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="pg">p. 4</span><span class="t">The Machines We Refuse to Replace</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/field-guide-to-boring-software.html"><span class="pg">p. 16</span><span class="t">A Field Guide to Boring Software</span><span class="who">Tomas Lindqvist</span></a></li>
+<li><a href="../articles/night-shift-data-centre.html"><span class="pg">p. 22</span><span class="t">The Night Shift at the Data Centre</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../articles/typefaces-are-interfaces.html"><span class="pg">p. 32</span><span class="t">Typefaces Are Interfaces Too</span><span class="who">Ellis Vane</span></a></li>
+<li><a href="../articles/group-chats-ate-the-forum.html"><span class="pg">p. 40</span><span class="t">Group Chats Ate the Forum</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/what-the-model-cannot-taste.html"><span class="pg">p. 48</span><span class="t">What the Model Cannot Taste</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../archive.html"><span class="pg">No. 9–14</span><span class="t">Back issues</span><span class="who">Archive</span></a></li>
+<li><a href="../authors.html"><span class="pg">p. 54</span><span class="t">Contributors</span><span class="who">Colophon</span></a></li>
+</ol>
+</div>
+</div>
+<main id="main" data-article data-folio-start="32" data-folio-end="39" data-page-start="32" data-page-end="39">
+<article>
+<header class="article-opener" data-opener><div class="wrap">
+<h1 data-plate-headline data-vt-headline="typefaces-are-interfaces" style="view-transition-name:headline-typefaces-are-interfaces">Typefaces Are Interfaces Too</h1>
+<p class="dek">Every interface is a reading experience that occasionally accepts input.</p>
+<p class="byline-rule"><span class="who"><a href="../authors/ellis-vane.html">Ellis Vane</a></span>
+<span class="beat">Design critic, Bristol</span>
+<span class="when">12 December 2026 · 7 min · p. 32</span></p>
+<figure class="plate-slot" data-plate-slot="typefaces-are-interfaces"><div class="plate-frame" data-aspect="16/9"><img src="../assets/plates/typefaces-are-interfaces.webp" alt="A giant forest-green ampersand and letter S, a small figure with a phone climbing steps through the letterforms" loading="lazy" decoding="async"></div><figcaption class="plate-caption">Letterforms at architectural scale: you read the interface before you touch it. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure>
 </div></header>
-<div class="index-overlay" aria-hidden="true" role="dialog" aria-label="Chapter index">
-<button class="index-btn close" type="button" data-index-close>Close</button>
-<p class="label">Issue 14, The Keeping Issue. Chapter index</p>
-<ol class="index-list">
-<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="n">01</span>The Machines We Refuse to Replace<span class="sub">Hardware, 11 min</span></a></li>
-<li><a href="../articles/field-guide-to-boring-software.html"><span class="n">02</span>A Field Guide to Boring Software<span class="sub">Software, 6 min</span></a></li>
-<li><a href="../articles/night-shift-data-centre.html"><span class="n">03</span>The Night Shift at the Data Centre<span class="sub">Infrastructure, 9 min</span></a></li>
-<li><a href="../articles/typefaces-are-interfaces.html"><span class="n">04</span>Typefaces Are Interfaces Too<span class="sub">Design, 7 min</span></a></li>
-<li><a href="../articles/group-chats-ate-the-forum.html"><span class="n">05</span>Group Chats Ate the Forum<span class="sub">Culture, 8 min</span></a></li>
-<li><a href="../articles/what-the-model-cannot-taste.html"><span class="n">06</span>What the Model Cannot Taste<span class="sub">AI, 6 min</span></a></li>
-
-<li><a href="../archive.html"><span class="n">07</span>Issue archive<span class="sub">No. 9 to 14</span></a></li>
-<li><a href="../specimen.html"><span class="n">08</span>Type specimen<span class="sub">The scale, shown</span></a></li>
-</ol></div>
-<main id="main">
-
-<article data-article-body>
-<div class="wrap article-head">
-<p class="label" style="color:var(--accent)">Design, Issue 14, Chapter 04</p>
-<h1 class="trim">Typefaces Are Interfaces Too</h1>
-<p class="dek">Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.</p>
-<div class="byline">
-<span class="avatar" aria-hidden="true">EV</span>
-<span>By <a href="../authors/ellis-vane.html">Ellis Vane</a><br>
-<span style="color:var(--muted)">Design critic, Bristol</span></span>
-<span class="mono" style="margin-left:auto">12 December 2026<br>7 min read</span>
-</div>
-<figure style="margin-top:2.5rem"><img class="cover" src="../assets/covers/typefaces-are-interfaces.svg" width="1200" height="800" alt="Abstract geometric cover art for Typefaces Are Interfaces Too">
-<figcaption>Cover art drawn in code for this article. Slow Circuit, issue 14.</figcaption></figure>
-<nav class="article-toc" aria-label="In this article"><span class="label">In this article</span>
-<ol><li><a href="#s1">Reading first</a></li><li><a href="#s2">The quiet decisions</a></li><li><a href="#s3">What to demand</a></li><li><a href="#s4">The departure board test</a></li></ol></nav>
-</div>
-<div class="wrap"><div class="prose"><h2 id="s1">Reading first</h2>
-<p>Open any app and count what you do. You read a label, you read a number, you read a warning, and occasionally, in between the reading, you tap something. We call these things interfaces and picture buttons, but the honest description is a reading experience that occasionally accepts input. Which means the typeface is not decoration on the interface. Most of the time, the typeface is the interface.</p>
-<p>This is easy to forget because good type hides. A well-set banking app feels calm and competent, and we credit the layout, the colours, the little illustration of a person holding an oversized coin. But swap the typeface for a novelty display face, the kind with dripping letters, and the same screen becomes a ransom note. Nothing moved. The trust evaporated anyway. Letterforms carry tone the way a voice carries it, and we hear the tone before we process the words.</p>
-<blockquote class="pullquote">Every interface is a reading experience that occasionally accepts input.</blockquote>
-<h2 id="s2">The quiet decisions</h2>
-<p>Consider the humble numeral. In a timetable, digits that line up in columns let your eye compare times at a glance; digits that dance around in width force you to read each one like a word. In a price, a currency symbol set slightly smaller and raised feels considered, while one at full size shouts. These are not flourishes. They are the difference between information you absorb and information you excavate.</p>
-<p>Or consider line length, the most neglected setting in software. Text stretched across a wide monitor in a single line is not a paragraph, it is a tightrope. Your eye reaches the end and has to find its way back to the start of the next line, and somewhere around the third line it gives up and skims. Print designers settled this centuries ago: roughly sixty characters, give or take. Software, with infinite width and no paper bill, keeps forgetting.</p>
-<p>Weight is another quiet lever. A screen where everything is bold is a screen where nothing is. Hierarchy is mostly a matter of restraint, of letting one thing be large and dark and everything else step back. The interfaces that feel expensive are usually just the ones where somebody said no to the fourth font size.</p>
-<h2 id="s3">What to demand</h2>
-<p>None of this requires taste, exactly. It requires treating text as the main event rather than the filler between icons. Read your own product on a phone in bright sunlight. Check whether the numbers line up. Check whether the warning looks different from the welcome. If the words are doing their job, the buttons mostly take care of themselves.</p>
-<p>Typefaces are interfaces too, and they are the part your users spend the most time with. Set them like you mean it.</p>
-<h2 id="s4">The departure board test</h2>
-<p>My favourite test is the departure board. Stand in a station, tired, in a hurry, possibly in a language you half know, and see whether the board gives up its information in one glance. The good ones share the same virtues: generous spacing, unambiguous digits, a hierarchy so clear it feels like politeness. The bad ones are screens full of text competing at the same volume, and the train leaves while you are still reading.</p>
-<p>Software rarely faces a test that honest, which is a shame, because the conditions are the same. Your users are tired. They are in a hurry. They are reading in sunlight, one handed, with a child asking questions. Type set for those conditions is not a luxury. It is the interface, doing its job in the only circumstances that count.</p>
-<p>So the next time a screen feels trustworthy, look closer at the letters before you credit anything else. Somebody chose that spacing, that weight, that measure, and the calm you feel is their work arriving exactly as intended, one line at a time.</p>
-
-<p class="mono" style="color:var(--faint); font-size:.9rem">End of article. Filed under Design in issue 14.</p>
+<div class="article-body" data-article-body data-page-start="32" data-page-end="39"><div class="wrap">
+<div class="para-row"><h2>Reading first</h2></div>
+<div class="para-row"><p class="lede-para">Open any app and count what you do. You read a label, you read a number, you read a warning, and occasionally, in between the reading, you tap something. We call these things interfaces and picture buttons, but the honest description is a reading experience that occasionally accepts input. Which means the typeface is not decoration on the interface. Most of the time, the typeface is the interface.</p></div>
+<div class="para-row"><p>This is easy to forget because good type hides. A well-set banking app feels calm and competent, and we credit the layout, the colours, the little illustration of a person holding an oversized coin. But swap the typeface for a novelty display face, the kind with dripping letters, and the same screen becomes a ransom note. Nothing moved. The trust evaporated anyway. Letterforms carry tone the way a voice carries it, and we hear the tone before we process the words.<a class="sidenote-ref" data-sidenote-ref href="#note-typefaces-are-interfaces-1" aria-label="Sidenote 1">1</a></p><aside class="sidenote" id="note-typefaces-are-interfaces-1" data-sidenote><span class="note-no">1</span>Swap the typeface for dripping novelty letters and the same screen becomes a ransom note. Nothing moved; the trust evaporated.</aside></div>
+<div class="para-row"><h2>The quiet decisions</h2></div>
+<div class="para-row"><p>Consider the humble numeral. In a timetable, digits that line up in columns let your eye compare times at a glance; digits that dance around in width force you to read each one like a word. In a price, a currency symbol set slightly smaller and raised feels considered, while one at full size shouts. These are not flourishes. They are the difference between information you absorb and information you excavate.</p></div>
+<div class="para-row"><p>Or consider line length, the most neglected setting in software. Text stretched across a wide monitor in a single line is not a paragraph, it is a tightrope. Your eye reaches the end and has to find its way back to the start of the next line, and somewhere around the third line it gives up and skims. Print designers settled this centuries ago: roughly sixty characters, give or take. Software, with infinite width and no paper bill, keeps forgetting.<a class="sidenote-ref" data-sidenote-ref href="#note-typefaces-are-interfaces-2" aria-label="Sidenote 2">2</a></p><aside class="sidenote" id="note-typefaces-are-interfaces-2" data-sidenote><span class="note-no">2</span>Roughly sixty characters, give or take, settled by print centuries ago. This page is set at sixty-four.</aside></div>
+<div class="para-row"><p>Weight is another quiet lever. A screen where everything is bold is a screen where nothing is. Hierarchy is mostly a matter of restraint, of letting one thing be large and dark and everything else step back. The interfaces that feel expensive are usually just the ones where somebody said no to the fourth font size.</p></div>
+<div class="para-row"><h2>What to demand</h2></div>
+<div class="para-row"><p>None of this requires taste, exactly. It requires treating text as the main event rather than the filler between icons. Read your own product on a phone in bright sunlight. Check whether the numbers line up. Check whether the warning looks different from the welcome. If the words are doing their job, the buttons mostly take care of themselves.</p></div>
+<div class="para-row"><blockquote class="pull-quote"><p>A screen where everything is bold is a screen where nothing is.</p></blockquote></div>
+<div class="para-row"><p>Typefaces are interfaces too, and they are the part your users spend the most time with. Set them like you mean it.<a class="sidenote-ref" data-sidenote-ref href="#note-typefaces-are-interfaces-3" aria-label="Sidenote 3">3</a></p><aside class="sidenote" id="note-typefaces-are-interfaces-3" data-sidenote><span class="note-no">3</span>Generous spacing, unambiguous digits, hierarchy as politeness. The train does not wait for the other kind.</aside></div>
+<div class="para-row"><h2>The departure board test</h2></div>
+<div class="para-row"><p>My favourite test is the departure board. Stand in a station, tired, in a hurry, possibly in a language you half know, and see whether the board gives up its information in one glance. The good ones share the same virtues: generous spacing, unambiguous digits, a hierarchy so clear it feels like politeness. The bad ones are screens full of text competing at the same volume, and the train leaves while you are still reading.</p></div>
+<div class="para-row"><p>Software rarely faces a test that honest, which is a shame, because the conditions are the same. Your users are tired. They are in a hurry. They are reading in sunlight, one handed, with a child asking questions. Type set for those conditions is not a luxury. It is the interface, doing its job in the only circumstances that count.</p></div>
+<div class="para-row"><p>So the next time a screen feels trustworthy, look closer at the letters before you credit anything else. Somebody chose that spacing, that weight, that measure, and the calm you feel is their work arriving exactly as intended, one line at a time.<span class="endmark" aria-hidden="true"></span></p></div>
+<p class="author-note">Ellis Vane is design critic at Slow Circuit, based in Bristol. Owns more specimen books than shelf space, a ratio he calls healthy.</p>
 </div></div>
 </article>
-<div class="wrap next-article">
-<p class="label" style="color:var(--accent)">Next in issue 14</p>
-<a href="group-chats-ate-the-forum.html">Group Chats Ate the Forum</a>
-<p style="color:var(--muted)">The public square of the early internet was a message board with a search box. Now the conversation happens in private rooms with no archive, no strangers, and no way back in.</p>
-</div>
-
-<section class="newsletter" id="newsletter"><div class="wrap">
-<p class="label">The Slow Circuit letter</p>
-<h2>One email, <em>once a month.</em></h2>
-<p>The new issue, two older pieces worth your time, and one thing we repaired instead of replacing. No daily noise, unsubscribe in one click.</p>
-<form class="news-form" data-newsletter novalidate>
-<label>Email address
-<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
-</label>
-<button class="btn" type="submit">Subscribe</button>
-</form>
-<p class="form-msg" data-form-msg role="status" aria-live="polite"></p>
-</div></section>
-
+<nav class="next-article wrap" aria-label="Next in issue 14">
+<a href="group-chats-ate-the-forum.html"><span class="next-word">Next</span>
+<span class="pg">p. 40</span><span class="t">Group Chats Ate the Forum</span>
+<span class="who">June Okafor</span></a>
+</nav>
 </main>
-<footer class="site"><div class="wrap">
+<footer class="site-foot"><div class="wrap">
 <div class="foot-grid">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
+<a class="wordmark" href="../index.html">Slow Circuit</a>
 <nav aria-label="Footer">
+<a href="../index.html#contents">Contents</a>
 <a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
+<a href="../authors.html">Contributors</a>
+<a href="../index.html#subscribe">Subscribe</a>
 <a href="../feed.xml">RSS feed</a>
 </nav></div>
-<p class="fine">Slow Circuit is a fictional magazine built for a design lab. Every article, author, and issue here was invented for this site. The newsletter form is a front-end demo and stores nothing. Set in Newsreader, Archivo, and IBM Plex Mono. Issue 14, December 2026.</p>
+<p class="fine">Slow Circuit is a fictional quarterly built for a design lab. Every article, author and issue here was invented for this site. The subscription form is a front-end demo and stores nothing. Set in Newsreader, with Archivo for the apparatus and IBM Plex Mono for the folios. No. 14, Winter 2026.</p>
 </div></footer>
 <script src="../js/main.js"></script>
 </body>

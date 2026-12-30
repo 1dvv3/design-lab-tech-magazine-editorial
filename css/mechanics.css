@@ -1,0 +1,117 @@
+/* Slow Circuit v2 — mechanics.css (hard-stuff builder)
+   Optional enhancement layer: link AFTER css/style.css. js/main.js is
+   self-sufficient on the real pages (inline settle/toggle/folio), so this
+   file only adds what CSS does better — varied plate heights, overlay fade,
+   sidenote lit state, view-transition timing — and must never fight
+   layout's style.css. Rules that would duplicate layout surfaces are
+   scoped away from layout's classes (.site-head, .sidenote, .plate).
+   Contract: v2-plans/tech-magazine-editorial-hard-contract.md */
+
+:root {
+  --sc-paper: var(--paper, #faf8f2);
+  --sc-ink: var(--ink, #1b201c);
+  --sc-forest: var(--forest, #1a4430);
+  --sc-muted: var(--muted, #4e564f);
+  --sc-hairline: var(--hairline, rgb(27 32 28 / .16));
+  --sc-ease: var(--ease-house, cubic-bezier(.22, .61, .21, 1));
+}
+
+/* ---------- Plate stack: deliberately unequal scales ----------
+   Layout makes plates sticky ≥900px; here the scales diverge so the stack
+   is an issue, not six identical chapters. Shorter plates stick and are
+   covered by the next; content taller than the minimum simply grows. */
+@media (min-width: 900px) {
+  [data-plate] { position: sticky; top: 0; }
+  [data-plate][data-plate-scale="lead"],
+  [data-plate][data-plate-scale="dark"],
+  [data-plate][data-scale="lead"],
+  [data-plate][data-scale="dark"] { min-height: 100svh; }
+  [data-plate][data-plate-scale="offset"],
+  [data-plate][data-scale="standard"] { min-height: 92svh; }
+  [data-plate][data-plate-scale="specimen"],
+  [data-plate][data-scale="specimen"] { min-height: 88svh; }
+  [data-plate][data-plate-scale="centred"] { min-height: 84svh; }
+  [data-plate][data-plate-scale="plain"],
+  [data-plate][data-scale="plain"] { min-height: 72svh; }
+  [data-back-matter] { position: relative; z-index: 20; background: var(--sc-paper); }
+}
+/* Covered-plate settle: JS drives --cover and the inner transform inline;
+   this is the resting/no-JS state. */
+[data-plate] { --cover: 0; }
+[data-plate-inner] { will-change: transform, opacity; }
+
+/* ---------- Running head / folio / progress ----------
+   Layout's .site-head is a sticky running head and stays visible; the
+   fixed hide-until-opener variant applies only to non-layout markup. */
+[data-running-head]:not(.site-head) {
+  position: fixed; inset: 0 0 auto 0; z-index: 60;
+  background: var(--sc-paper); color: var(--sc-ink);
+  border-bottom: 1px solid var(--sc-hairline);
+  transform: translateY(-102%);
+  transition: transform .38s var(--sc-ease);
+}
+[data-running-head]:not(.site-head).is-visible { transform: translateY(0); }
+[data-folio] { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* ---------- Sidenotes ----------
+   Layout's .sidenote sits in the para-row margin grid (desktop) and flows
+   inline (mobile, JS-collapsed to a toggle). Generic rules below cover
+   non-layout markup; .sn-lit is shared. */
+[data-sidenote]:not(.sidenote) {
+  font-size: .875rem; line-height: 1.5; color: var(--sc-muted);
+  border-left: 2px solid var(--sc-forest);
+  padding-left: .75rem; margin: 1rem 0 1.25rem; max-width: 34rem;
+}
+[data-sidenote]:not(.sidenote)::before {
+  content: attr(data-n) "  ";
+  font-family: "IBM Plex Mono", monospace; font-size: .72rem; color: var(--sc-forest);
+}
+[data-sidenote].sn-placed {
+  position: absolute; width: 13rem; max-width: 13rem;
+  border-left: 0; border-top: 1px solid var(--sc-hairline);
+  padding: .5rem 0 0; margin: 0;
+}
+[data-sidenote] { transition: color .25s var(--sc-ease); }
+[data-sidenote].sn-lit { color: var(--sc-ink); }
+@media (max-width: 760px) {
+  html.js [data-sidenote]:not(.open) { display: none; }
+  html.js [data-sidenote].open { display: block; }
+}
+
+/* ---------- Contents overlay fade (layout owns its layout) ---------- */
+[data-contents-overlay] {
+  opacity: 0; visibility: hidden;
+  transition: opacity .3s var(--sc-ease), visibility 0s linear .3s;
+}
+[data-contents-overlay].open {
+  opacity: 1; visibility: visible;
+  transition: opacity .3s var(--sc-ease);
+}
+[data-contents-overlay][hidden] { display: none; }
+html.overlay-open { overflow: hidden; }
+
+/* ---------- Spine shelf (non-layout markup; layout .spine has its own) ---------- */
+[data-spine] { transition: transform .32s var(--sc-ease); }
+[data-spine]:hover, [data-spine]:focus-within { transform: translateY(-10px); }
+
+/* ---------- Archive filters ---------- */
+[data-article-item][hidden], [data-filter-empty][hidden] { display: none; }
+
+/* ---------- View transitions ----------
+   Headline names are per-article (headline-<slug>), set inline by layout;
+   JS stamps the same scheme only where layout left it unset. */
+@view-transition { navigation: auto; }
+::view-transition-group(*) {
+  animation-duration: .42s;
+  animation-timing-function: var(--sc-ease, ease);
+}
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .3s; }
+
+/* ---------- Reduced motion: plates unstick, nothing parallaxes ---------- */
+@media (prefers-reduced-motion: reduce) {
+  [data-plate] { position: relative; min-height: 0; }
+  [data-running-head]:not(.site-head), [data-contents-overlay],
+  [data-spine], [data-sidenote] { transition: none; }
+  [data-spine]:hover, [data-spine]:focus-within { transform: none; }
+  @view-transition { navigation: none; }
+}

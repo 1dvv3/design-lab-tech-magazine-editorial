@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="modern">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,121 +7,89 @@
 <meta name="description" content="A language model can describe a soup in flawless detail. It has never been hungry. That gap is not a flaw to patch but a boundary worth understanding, especially as the descriptions get better.">
 <meta property="og:title" content="What the Model Cannot Taste | Slow Circuit">
 <meta property="og:description" content="A language model can describe a soup in flawless detail. It has never been hungry. That gap is not a flaw to patch but a boundary worth understanding, especially as the descriptions get better.">
-<meta property="og:type" content="article">
-<meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/what-the-model-cannot-taste.svg">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/issue-14.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#14291f">
+<meta name="theme-color" content="#10291D">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Slow Circuit feed" href="../feed.xml">
-<script>try{var t=localStorage.getItem("slow-circuit-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/mechanics.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<div class="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
-
-<header class="site"><div class="wrap bar">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
-<nav class="main" aria-label="Main">
-<a href="../index.html#contents">Contents</a>
-<a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
-<a href="../index.html#newsletter">Subscribe</a>
-</nav>
-<label class="theme-pick">Skin
-<select data-theme-pick aria-label="Choose a visual skin">
-<option value="modern">Modern editorial</option>
-<option value="swiss">Swiss editorial</option>
-<option value="brutalist">Brutalist</option>
-<option value="y2k">Y2K</option>
-<option value="terminal">Terminal</option>
-</select></label>
-<button class="index-btn" type="button" data-index-open aria-haspopup="true">Index</button>
+<header class="site-head" data-running-head>
+<div class="wrap bar">
+<a class="wordmark" href="../index.html">Slow Circuit</a>
+<span class="head-issue">No. 14 · Winter 2026</span>
+<span class="head-title">What the Model Cannot Taste</span><span class="head-folio" data-folio>p. 48</span>
+<button class="contents-btn" type="button" data-contents-open aria-haspopup="dialog">Contents</button>
+</div>
+<div class="reading-progress" data-reading-progress data-progress role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-progress-bar data-progress-fill></span></div>
+</header>
+<div class="contents-overlay" data-contents-overlay hidden role="dialog" aria-modal="true" aria-label="Contents, issue 14">
+<div class="wrap">
+<div class="overlay-head"><h2>Contents</h2>
+<button class="contents-btn" type="button" data-contents-close>Close</button></div>
+<ol class="overlay-list">
+<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="pg">p. 4</span><span class="t">The Machines We Refuse to Replace</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/field-guide-to-boring-software.html"><span class="pg">p. 16</span><span class="t">A Field Guide to Boring Software</span><span class="who">Tomas Lindqvist</span></a></li>
+<li><a href="../articles/night-shift-data-centre.html"><span class="pg">p. 22</span><span class="t">The Night Shift at the Data Centre</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../articles/typefaces-are-interfaces.html"><span class="pg">p. 32</span><span class="t">Typefaces Are Interfaces Too</span><span class="who">Ellis Vane</span></a></li>
+<li><a href="../articles/group-chats-ate-the-forum.html"><span class="pg">p. 40</span><span class="t">Group Chats Ate the Forum</span><span class="who">June Okafor</span></a></li>
+<li><a href="../articles/what-the-model-cannot-taste.html"><span class="pg">p. 48</span><span class="t">What the Model Cannot Taste</span><span class="who">Ruth Calder</span></a></li>
+<li><a href="../archive.html"><span class="pg">No. 9–14</span><span class="t">Back issues</span><span class="who">Archive</span></a></li>
+<li><a href="../authors.html"><span class="pg">p. 54</span><span class="t">Contributors</span><span class="who">Colophon</span></a></li>
+</ol>
+</div>
+</div>
+<main id="main" data-article data-folio-start="48" data-folio-end="53" data-page-start="48" data-page-end="53">
+<article>
+<header class="article-opener" data-opener><div class="wrap">
+<h1 data-plate-headline data-vt-headline="what-the-model-cannot-taste" style="view-transition-name:headline-what-the-model-cannot-taste">What the Model Cannot Taste</h1>
+<p class="dek">Fluency is not the same as having been there.</p>
+<p class="byline-rule"><span class="who"><a href="../authors/ruth-calder.html">Ruth Calder</a></span>
+<span class="beat">Infrastructure correspondent, Glasgow</span>
+<span class="when">12 December 2026 · 6 min · p. 48</span></p>
+<figure class="plate-slot" data-plate-slot="what-the-model-cannot-taste"><div class="plate-frame" data-aspect="3/2"><img src="../assets/plates/what-the-model-cannot-taste.webp" alt="A steaming bowl of soup beside a blank-faced desktop device that cannot taste it" loading="lazy" decoding="async"></div><figcaption class="plate-caption">Steam, described perfectly. A description is not lunch. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure>
 </div></header>
-<div class="index-overlay" aria-hidden="true" role="dialog" aria-label="Chapter index">
-<button class="index-btn close" type="button" data-index-close>Close</button>
-<p class="label">Issue 14, The Keeping Issue. Chapter index</p>
-<ol class="index-list">
-<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="n">01</span>The Machines We Refuse to Replace<span class="sub">Hardware, 11 min</span></a></li>
-<li><a href="../articles/field-guide-to-boring-software.html"><span class="n">02</span>A Field Guide to Boring Software<span class="sub">Software, 6 min</span></a></li>
-<li><a href="../articles/night-shift-data-centre.html"><span class="n">03</span>The Night Shift at the Data Centre<span class="sub">Infrastructure, 9 min</span></a></li>
-<li><a href="../articles/typefaces-are-interfaces.html"><span class="n">04</span>Typefaces Are Interfaces Too<span class="sub">Design, 7 min</span></a></li>
-<li><a href="../articles/group-chats-ate-the-forum.html"><span class="n">05</span>Group Chats Ate the Forum<span class="sub">Culture, 8 min</span></a></li>
-<li><a href="../articles/what-the-model-cannot-taste.html"><span class="n">06</span>What the Model Cannot Taste<span class="sub">AI, 6 min</span></a></li>
-
-<li><a href="../archive.html"><span class="n">07</span>Issue archive<span class="sub">No. 9 to 14</span></a></li>
-<li><a href="../specimen.html"><span class="n">08</span>Type specimen<span class="sub">The scale, shown</span></a></li>
-</ol></div>
-<main id="main">
-
-<article data-article-body>
-<div class="wrap article-head">
-<p class="label" style="color:var(--accent)">AI, Issue 14, Chapter 06</p>
-<h1 class="trim">What the Model Cannot Taste</h1>
-<p class="dek">A language model can describe a soup in flawless detail. It has never been hungry. That gap is not a flaw to patch but a boundary worth understanding, especially as the descriptions get better.</p>
-<div class="byline">
-<span class="avatar" aria-hidden="true">RC</span>
-<span>By <a href="../authors/ruth-calder.html">Ruth Calder</a><br>
-<span style="color:var(--muted)">Infrastructure correspondent, Glasgow</span></span>
-<span class="mono" style="margin-left:auto">12 December 2026<br>6 min read</span>
-</div>
-<figure style="margin-top:2.5rem"><img class="cover" src="../assets/covers/what-the-model-cannot-taste.svg" width="1200" height="800" alt="Abstract geometric cover art for What the Model Cannot Taste">
-<figcaption>Cover art drawn in code for this article. Slow Circuit, issue 14.</figcaption></figure>
-<nav class="article-toc" aria-label="In this article"><span class="label">In this article</span>
-<ol><li><a href="#s1">A perfect description of soup</a></li><li><a href="#s2">Why fluency misleads</a></li><li><a href="#s3">Keeping the boundary in view</a></li><li><a href="#s4">The soup test</a></li></ol></nav>
-</div>
-<div class="wrap"><div class="prose"><h2 id="s1">A perfect description of soup</h2>
-<p>Ask a language model about tomato soup and it will tell you about acidity, about the way a grilled cheese sandwich should be dunked, about basil added late so it does not darken. The description will be accurate, well organised, and faintly moving. It will also be written by a system that has never tasted anything, never been cold, never come in from the rain to a bowl of something hot. The words are all correct. The experience behind them is absent.</p>
-<p>This is not a trick or a gotcha. It is the basic shape of the technology. A model learns from text, and text is what people wrote down about the world, which is a map of the territory drawn by everyone who ever bothered. The map is astonishingly good. But a map of a coastline is not wet, and a description of soup is not lunch.</p>
-<blockquote class="pullquote">Fluency is not the same as having been there.</blockquote>
-<h2 id="s2">Why fluency misleads</h2>
-<p>The trouble is that fluency feels like understanding from the outside. When a person describes soup that well, we reasonably infer a life behind the words: kitchens, winters, a grandmother with opinions about basil. The inference is automatic and usually safe. With a model it misfires, because the words were assembled from patterns in other people&#x27;s sentences, not retrieved from a life.</p>
-<p>That misfire matters most where the stakes are personal. A model can write a condolence message with perfect tact. It can summarise a medical study, draft a resignation letter, talk someone through a bad night in language indistinguishable from care. The words may genuinely help. But help that arrives without anyone behind it is a new category of thing, and we do not yet have good instincts for it. We keep thanking the map for the journey.</p>
-<p>None of this makes the tools useless. A calculator does not understand arithmetic either, in any deep sense, and we trust it with bridges. The difference is that nobody confides in a calculator. Language is the medium of trust between people, and a system fluent in that medium borrows trust it has not earned in the usual way.</p>
-<h2 id="s3">Keeping the boundary in view</h2>
-<p>The practical response is not refusal but calibration. Use the model for the map work: drafting, summarising, sorting, the thousand tasks where a good description is exactly what you need. Be slower to hand it the territory work: judgement about a person, comfort in a crisis, the final call on something that matters, where having been there is the qualification.</p>
-<p>The descriptions will keep getting better. The soup will sound more and more like soup. That is precisely why the boundary is worth naming now, while we can still see it: fluency is not the same as having been there, and a perfect description of lunch has never fed anyone.</p>
-<h2 id="s4">The soup test</h2>
-<p>I keep a small test for new systems. I ask about something ordinary and physical, a soup, a bus ride in the rain, the sound of a house at night, and I read the answer twice: once for accuracy, once for the feeling of a life behind it. The accuracy improves every year. The second reading is the one that matters, because it reminds me what kind of thing I am talking to.</p>
-<p>That reminder is not nostalgia for a world before these tools. It is how we stay the authors of our own judgement. The model can describe the soup. Deciding whether it needs salt is still, stubbornly and happily, our job.</p>
-<p>And if the description makes you hungry, that is the oldest proof of all: the words worked on a body that remembers. The model supplied the map. You supplied the territory, the appetite, and the memory of every bowl that came before.</p>
-
-<p class="mono" style="color:var(--faint); font-size:.9rem">End of article. Filed under AI in issue 14.</p>
+<div class="article-body" data-article-body data-page-start="48" data-page-end="53"><div class="wrap">
+<div class="para-row"><h2>A perfect description of soup</h2></div>
+<div class="para-row"><p class="lede-para">Ask a language model about tomato soup and it will tell you about acidity, about the way a grilled cheese sandwich should be dunked, about basil added late so it does not darken. The description will be accurate, well organised, and faintly moving. It will also be written by a system that has never tasted anything, never been cold, never come in from the rain to a bowl of something hot. The words are all correct. The experience behind them is absent.<a class="sidenote-ref" data-sidenote-ref href="#note-what-the-model-cannot-taste-1" aria-label="Sidenote 1">1</a></p><aside class="sidenote" id="note-what-the-model-cannot-taste-1" data-sidenote><span class="note-no">1</span>Acidity, the dunked sandwich, basil late so it does not darken: accurate, organised, and never once tasted.</aside></div>
+<div class="para-row"><p>This is not a trick or a gotcha. It is the basic shape of the technology. A model learns from text, and text is what people wrote down about the world, which is a map of the territory drawn by everyone who ever bothered. The map is astonishingly good. But a map of a coastline is not wet, and a description of soup is not lunch.</p></div>
+<div class="para-row"><h2>Why fluency misleads</h2></div>
+<div class="para-row"><p>The trouble is that fluency feels like understanding from the outside. When a person describes soup that well, we reasonably infer a life behind the words: kitchens, winters, a grandmother with opinions about basil. The inference is automatic and usually safe. With a model it misfires, because the words were assembled from patterns in other people's sentences, not retrieved from a life.</p></div>
+<div class="para-row"><blockquote class="pull-quote"><p>A map of a coastline is not wet, and a description of soup is not lunch.</p></blockquote></div>
+<div class="para-row"><p>That misfire matters most where the stakes are personal. A model can write a condolence message with perfect tact. It can summarise a medical study, draft a resignation letter, talk someone through a bad night in language indistinguishable from care. The words may genuinely help. But help that arrives without anyone behind it is a new category of thing, and we do not yet have good instincts for it. We keep thanking the map for the journey.</p></div>
+<div class="para-row"><p>None of this makes the tools useless. A calculator does not understand arithmetic either, in any deep sense, and we trust it with bridges. The difference is that nobody confides in a calculator. Language is the medium of trust between people, and a system fluent in that medium borrows trust it has not earned in the usual way.<a class="sidenote-ref" data-sidenote-ref href="#note-what-the-model-cannot-taste-2" aria-label="Sidenote 2">2</a></p><aside class="sidenote" id="note-what-the-model-cannot-taste-2" data-sidenote><span class="note-no">2</span>A calculator does not understand arithmetic and we trust it with bridges. Nobody confides in a calculator.</aside></div>
+<div class="para-row"><h2>Keeping the boundary in view</h2></div>
+<div class="para-row"><p>The practical response is not refusal but calibration. Use the model for the map work: drafting, summarising, sorting, the thousand tasks where a good description is exactly what you need. Be slower to hand it the territory work: judgement about a person, comfort in a crisis, the final call on something that matters, where having been there is the qualification.<a class="sidenote-ref" data-sidenote-ref href="#note-what-the-model-cannot-taste-3" aria-label="Sidenote 3">3</a></p><aside class="sidenote" id="note-what-the-model-cannot-taste-3" data-sidenote><span class="note-no">3</span>Map work for the model; territory work, where having been there is the qualification, stays with people.</aside></div>
+<div class="para-row"><p>The descriptions will keep getting better. The soup will sound more and more like soup. That is precisely why the boundary is worth naming now, while we can still see it: fluency is not the same as having been there, and a perfect description of lunch has never fed anyone.</p></div>
+<div class="para-row"><h2>The soup test</h2></div>
+<div class="para-row"><p>I keep a small test for new systems. I ask about something ordinary and physical, a soup, a bus ride in the rain, the sound of a house at night, and I read the answer twice: once for accuracy, once for the feeling of a life behind it. The accuracy improves every year. The second reading is the one that matters, because it reminds me what kind of thing I am talking to.</p></div>
+<div class="para-row"><p>That reminder is not nostalgia for a world before these tools. It is how we stay the authors of our own judgement. The model can describe the soup. Deciding whether it needs salt is still, stubbornly and happily, our job.</p></div>
+<div class="para-row"><p>And if the description makes you hungry, that is the oldest proof of all: the words worked on a body that remembers. The model supplied the map. You supplied the territory, the appetite, and the memory of every bowl that came before.<span class="endmark" aria-hidden="true"></span></p></div>
+<p class="author-note">Ruth Calder is infrastructure correspondent at Slow Circuit, based in Glasgow. Ask her about diesel generators and clear your afternoon.</p>
 </div></div>
 </article>
-<div class="wrap next-article">
-<p class="label" style="color:var(--accent)">Next in issue 14</p>
-<a href="machines-we-refuse-to-replace.html">The Machines We Refuse to Replace</a>
-<p style="color:var(--muted)">In repair shops from Leeds to Lagos, a quiet economy keeps fifteen-year-old computers at work. The reasons are not nostalgia. They are arithmetic, habit, and trust.</p>
-</div>
-
-<section class="newsletter" id="newsletter"><div class="wrap">
-<p class="label">The Slow Circuit letter</p>
-<h2>One email, <em>once a month.</em></h2>
-<p>The new issue, two older pieces worth your time, and one thing we repaired instead of replacing. No daily noise, unsubscribe in one click.</p>
-<form class="news-form" data-newsletter novalidate>
-<label>Email address
-<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
-</label>
-<button class="btn" type="submit">Subscribe</button>
-</form>
-<p class="form-msg" data-form-msg role="status" aria-live="polite"></p>
-</div></section>
-
+<nav class="next-article wrap" aria-label="Next in issue 14">
+<a href="machines-we-refuse-to-replace.html"><span class="next-word">Next</span>
+<span class="pg">p. 4</span><span class="t">The Machines We Refuse to Replace</span>
+<span class="who">June Okafor</span></a>
+</nav>
 </main>
-<footer class="site"><div class="wrap">
+<footer class="site-foot"><div class="wrap">
 <div class="foot-grid">
-<a class="wordmark" href="../index.html">Slow <em>Circuit</em></a>
+<a class="wordmark" href="../index.html">Slow Circuit</a>
 <nav aria-label="Footer">
+<a href="../index.html#contents">Contents</a>
 <a href="../archive.html">Archive</a>
-<a href="../authors.html">Authors</a>
-<a href="../specimen.html">Specimen</a>
+<a href="../authors.html">Contributors</a>
+<a href="../index.html#subscribe">Subscribe</a>
 <a href="../feed.xml">RSS feed</a>
 </nav></div>
-<p class="fine">Slow Circuit is a fictional magazine built for a design lab. Every article, author, and issue here was invented for this site. The newsletter form is a front-end demo and stores nothing. Set in Newsreader, Archivo, and IBM Plex Mono. Issue 14, December 2026.</p>
+<p class="fine">Slow Circuit is a fictional quarterly built for a design lab. Every article, author and issue here was invented for this site. The subscription form is a front-end demo and stores nothing. Set in Newsreader, with Archivo for the apparatus and IBM Plex Mono for the folios. No. 14, Winter 2026.</p>
 </div></footer>
 <script src="../js/main.js"></script>
 </body>
