@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Slow Circuit</title>
+<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/</link>
+<description>A fictional tech magazine about repair, maintenance, and the people who keep the machines running.</description>
+<language>en</language>
+<atom:link href="https://1dvv3.github.io/design-lab-tech-magazine-editorial/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>The Machines We Refuse to Replace</title>
+<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/machines-we-refuse-to-replace.html</link>
+<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/machines-we-refuse-to-replace.html</guid>
+<description>In repair shops from Leeds to Lagos, a quiet economy keeps fifteen-year-old computers at work. The reasons are not nostalgia. They are arithmetic, habit, and trust.</description>
+<category>Hardware</category>
+<author>June Okafor</author>
+<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+</item>
+<item>
+<title>A Field Guide to Boring Software</title>
+<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/field-guide-to-boring-software.html</link>
+<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/field-guide-to-boring-software.html</guid>
+<description>The software that runs the world rarely gets a launch event. It gets a maintenance window, a careful changelog, and users who would riot if it changed. That is a compliment.</description>
+<category>Software</category>
+<author>Tomas Lindqvist</author>
+<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+</item>
+<item>
+<title>The Night Shift at the Data Centre</title>
+<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/night-shift-data-centre.html</link>
+<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/night-shift-data-centre.html</guid>
+<description>At 3 a.m. the cloud is a building outside Glasgow, a kettle, a clipboard, and two technicians listening to ten thousand fans for the one that sounds wrong.</description>
+<category>Infrastructure</category>
+<author>Ruth Calder</author>
+<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Typefaces Are Interfaces Too</title>
+<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/typefaces-are-interfaces.html</link>
+<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/typefaces-are-interfaces.html</guid>
+<description>Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.</description>
+<category>Design</category>
+<author>Ellis Vane</author>
+<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Group Chats Ate the Forum</title>
+<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/group-chats-ate-the-forum.html</link>
+<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/group-chats-ate-the-forum.html</guid>
+<description>The public square of the early internet was a message board with a search box. Now the conversation happens in private rooms with no archive, no strangers, and no way back in.</description>
+<category>Culture</category>
+<author>June Okafor</author>
+<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+</item>
+<item>
+<title>What the Model Cannot Taste</title>
+<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/what-the-model-cannot-taste.html</link>
+<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/what-the-model-cannot-taste.html</guid>
+<description>A language model can describe a soup in flawless detail. It has never been hungry. That gap is not a flaw to patch but a boundary worth understanding, especially as the descriptions get better.</description>
+<category>AI</category>
+<author>Ruth Calder</author>
+<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+</item>
+</channel>
+</rss>
