@@ -1,117 +1,250 @@
-/* Slow Circuit v2 — mechanics.css (hard-stuff builder)
-   Optional enhancement layer: link AFTER css/style.css. js/main.js is
-   self-sufficient on the real pages (inline settle/toggle/folio), so this
-   file only adds what CSS does better — varied plate heights, overlay fade,
-   sidenote lit state, view-transition timing — and must never fight
-   layout's style.css. Rules that would duplicate layout surfaces are
-   scoped away from layout's classes (.site-head, .sidenote, .plate).
-   Contract: v2-plans/tech-magazine-editorial-hard-contract.md */
+/* Slow Circuit v3 — mechanics.css (hard-stuff builder B)
+   Linked AFTER css/style.css. Owns: plate catch/edge physics surfaces,
+   blur-up art, scroll-driven parallax + specimen scrub + soup drift,
+   sidenote/filter/subscribe motion states, view-transition page turn.
+   Layout/type/chrome live in style.css (builder C). No-JS and
+   reduced-motion states are complete: nothing here hides content
+   unless JS has already taken responsibility for revealing it. */
 
-:root {
-  --sc-paper: var(--paper, #faf8f2);
-  --sc-ink: var(--ink, #1b201c);
-  --sc-forest: var(--forest, #1a4430);
-  --sc-muted: var(--muted, #4e564f);
-  --sc-hairline: var(--hairline, rgb(27 32 28 / .16));
-  --sc-ease: var(--ease-house, cubic-bezier(.22, .61, .21, 1));
+:root{
+  --sc-paper:var(--paper,#faf8f2);
+  --sc-ink:var(--ink,#1b201c);
+  --sc-forest:var(--forest,#1a4430);
+  --sc-deep:var(--forest-deep,#10291d);
+  --sc-muted:var(--muted,#4e564f);
+  --sc-hairline:var(--hairline,rgb(27 32 28/.16));
+  --sc-ease:var(--ease-house,cubic-bezier(.25,.74,.22,.99));
+  --head-h:62px;
 }
+@property --spec-wght{syntax:"<number>";inherits:true;initial-value:540}
+@property --spec-soft{syntax:"<number>";inherits:true;initial-value:30}
 
-/* ---------- Plate stack: deliberately unequal scales ----------
-   Layout makes plates sticky ≥900px; here the scales diverge so the stack
-   is an issue, not six identical chapters. Shorter plates stick and are
-   covered by the next; content taller than the minimum simply grows. */
-@media (min-width: 900px) {
-  [data-plate] { position: sticky; top: 0; }
-  [data-plate][data-plate-scale="lead"],
-  [data-plate][data-plate-scale="dark"],
-  [data-plate][data-scale="lead"],
-  [data-plate][data-scale="dark"] { min-height: 100svh; }
-  [data-plate][data-plate-scale="offset"],
-  [data-plate][data-scale="standard"] { min-height: 92svh; }
-  [data-plate][data-plate-scale="specimen"],
-  [data-plate][data-scale="specimen"] { min-height: 88svh; }
-  [data-plate][data-plate-scale="centred"] { min-height: 84svh; }
-  [data-plate][data-plate-scale="plain"],
-  [data-plate][data-scale="plain"] { min-height: 72svh; }
-  [data-back-matter] { position: relative; z-index: 20; background: var(--sc-paper); }
+/* ---------- plate stack: flush catch, page-thickness edge ----------
+   Plates stick exactly under the running head (--head-h, JS-measured).
+   The incoming plate's top shadow deepens with --edge (0→1, JS spring)
+   so mid-cover reads as a page sliding over a page, not a guillotine.
+   Shorter plates keep a designed bottom hairline so their peek reads
+   as a shorter page on purpose. */
+@media (min-width:900px){
+  [data-plate]{position:sticky;top:var(--head-h)}
+  body .plates .plate{
+    box-shadow:0 calc(-18px*var(--edge,.55)) calc(42px*var(--edge,.55))
+      rgb(16 41 29/calc(.17*var(--edge,.55)));
+  }
+  body .plates .plate:not(.plate--lead):not(.plate--dark){
+    border-bottom:1px solid var(--sc-hairline);
+  }
+  [data-back-matter]{position:relative;z-index:20;background:var(--sc-paper);
+    box-shadow:0 -18px 42px rgb(16 41 29/.14)}
 }
-/* Covered-plate settle: JS drives --cover and the inner transform inline;
-   this is the resting/no-JS state. */
-[data-plate] { --cover: 0; }
-[data-plate-inner] { will-change: transform, opacity; }
+[data-plate]{--cover:0;--edge:.55}
+[data-plate].is-settling>[data-plate-inner],
+[data-plate].is-settling>.wrap{will-change:transform,opacity,filter}
 
-/* ---------- Running head / folio / progress ----------
-   Layout's .site-head is a sticky running head and stays visible; the
-   fixed hide-until-opener variant applies only to non-layout markup. */
-[data-running-head]:not(.site-head) {
-  position: fixed; inset: 0 0 auto 0; z-index: 60;
-  background: var(--sc-paper); color: var(--sc-ink);
-  border-bottom: 1px solid var(--sc-hairline);
-  transform: translateY(-102%);
-  transition: transform .38s var(--sc-ease);
+/* ---------- blur-up art ----------
+   JS stamps data-blur + an LQIP background on the frame only while the
+   real image is still loading; the frame is never a blank box. */
+.plate-frame,.portrait-slot{background-size:cover;background-position:center}
+html.js img[data-blur]{
+  opacity:0;filter:blur(14px) saturate(1.05);transform:scale(1.045);
 }
-[data-running-head]:not(.site-head).is-visible { transform: translateY(0); }
-[data-folio] { font-variant-numeric: tabular-nums; white-space: nowrap; }
-
-/* ---------- Sidenotes ----------
-   Layout's .sidenote sits in the para-row margin grid (desktop) and flows
-   inline (mobile, JS-collapsed to a toggle). Generic rules below cover
-   non-layout markup; .sn-lit is shared. */
-[data-sidenote]:not(.sidenote) {
-  font-size: .875rem; line-height: 1.5; color: var(--sc-muted);
-  border-left: 2px solid var(--sc-forest);
-  padding-left: .75rem; margin: 1rem 0 1.25rem; max-width: 34rem;
+html.js img[data-blur].is-loaded{
+  opacity:1;filter:blur(0);transform:none;
+  transition:opacity .45s var(--sc-ease),filter .45s var(--sc-ease),
+    transform .6s var(--sc-ease);
 }
-[data-sidenote]:not(.sidenote)::before {
-  content: attr(data-n) "  ";
-  font-family: "IBM Plex Mono", monospace; font-size: .72rem; color: var(--sc-forest);
+html.js .cutout img[data-blur],html.js .cutout-figure img[data-blur]{
+  filter:blur(10px) drop-shadow(0 18px 22px rgb(16 41 29/.18));
+  transform:translateY(8px);
 }
-[data-sidenote].sn-placed {
-  position: absolute; width: 13rem; max-width: 13rem;
-  border-left: 0; border-top: 1px solid var(--sc-hairline);
-  padding: .5rem 0 0; margin: 0;
-}
-[data-sidenote] { transition: color .25s var(--sc-ease); }
-[data-sidenote].sn-lit { color: var(--sc-ink); }
-@media (max-width: 760px) {
-  html.js [data-sidenote]:not(.open) { display: none; }
-  html.js [data-sidenote].open { display: block; }
+html.js .cutout img[data-blur].is-loaded,
+html.js .cutout-figure img[data-blur].is-loaded{
+  filter:drop-shadow(0 18px 22px rgb(16 41 29/.18));transform:none;
 }
 
-/* ---------- Contents overlay fade (layout owns its layout) ---------- */
-[data-contents-overlay] {
-  opacity: 0; visibility: hidden;
-  transition: opacity .3s var(--sc-ease), visibility 0s linear .3s;
+/* ---------- scroll-driven motion (off-main-thread, guarded) ----------
+   Cover art drifts as the cover leaves; dark-plate art lags inside its
+   frame; the soup cut-out's steam rises as its plate arrives; the
+   specimen glyphs scrub weight on touch devices (pointer does it on
+   fine pointers, via JS). All transform/opacity/custom-property. */
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .cover-art .plate-frame img{
+      animation:sc-cover-drift linear both;
+      animation-timeline:view();
+      animation-range:exit 0% exit 100%;
+    }
+    .plate--dark .plate-frame img{
+      animation:sc-art-lag linear both;
+      animation-timeline:view();
+      animation-range:entry 0% exit 100%;
+    }
+    [data-cutout="soup"] img{
+      animation:sc-steam-drift linear both;
+      animation-timeline:view();
+      animation-range:entry 10% entry 95%;
+    }
+    @media (hover:none){
+      [data-specimen]{
+        animation:sc-spec-scrub linear both;
+        animation-timeline:view();
+        animation-range:entry 15% exit 85%;
+      }
+    }
+  }
 }
-[data-contents-overlay].open {
-  opacity: 1; visibility: visible;
-  transition: opacity .3s var(--sc-ease);
+@keyframes sc-cover-drift{
+  from{transform:translateY(-10px) scale(1.05)}
+  to{transform:translateY(14px) scale(1.05)}
 }
-[data-contents-overlay][hidden] { display: none; }
-html.overlay-open { overflow: hidden; }
-
-/* ---------- Spine shelf (non-layout markup; layout .spine has its own) ---------- */
-[data-spine] { transition: transform .32s var(--sc-ease); }
-[data-spine]:hover, [data-spine]:focus-within { transform: translateY(-10px); }
-
-/* ---------- Archive filters ---------- */
-[data-article-item][hidden], [data-filter-empty][hidden] { display: none; }
-
-/* ---------- View transitions ----------
-   Headline names are per-article (headline-<slug>), set inline by layout;
-   JS stamps the same scheme only where layout left it unset. */
-@view-transition { navigation: auto; }
-::view-transition-group(*) {
-  animation-duration: .42s;
-  animation-timing-function: var(--sc-ease, ease);
+@keyframes sc-art-lag{
+  from{transform:translateY(-12px) scale(1.06)}
+  to{transform:translateY(12px) scale(1.06)}
 }
-::view-transition-old(root), ::view-transition-new(root) { animation-duration: .3s; }
+@keyframes sc-steam-drift{
+  from{transform:translateY(10px)}
+  to{transform:translateY(-8px)}
+}
+@keyframes sc-spec-scrub{
+  0%{--spec-wght:320;--spec-soft:0}
+  50%{--spec-wght:800;--spec-soft:100}
+  100%{--spec-wght:420;--spec-soft:20}
+}
+/* dark plate glow breathing is in style.css (.plate--dark::before);
+   mechanics only guarantees it stills under reduced motion (below). */
 
-/* ---------- Reduced motion: plates unstick, nothing parallaxes ---------- */
-@media (prefers-reduced-motion: reduce) {
-  [data-plate] { position: relative; min-height: 0; }
-  [data-running-head]:not(.site-head), [data-contents-overlay],
-  [data-spine], [data-sidenote] { transition: none; }
-  [data-spine]:hover, [data-spine]:focus-within { transform: none; }
-  @view-transition { navigation: none; }
+/* ---------- specimen + masthead variable play ---------- */
+[data-specimen]{cursor:ew-resize}
+.glyph-line{transition:none}
+.masthead{transition:none}
+
+/* ---------- running head / folio / progress ---------- */
+[data-folio-now],[data-folio]{font-variant-numeric:tabular-nums;white-space:nowrap}
+[data-folio-now].folio-tick,[data-folio].folio-tick{
+  animation:sc-folio-tick .24s var(--sc-ease);
+}
+@keyframes sc-folio-tick{
+  0%{transform:translateY(4px);opacity:.25}
+  100%{transform:none;opacity:1}
+}
+.reading-progress [data-progress-bar],
+.reading-progress [data-progress-fill]{transform-origin:0 50%;will-change:transform}
+[data-running-head]:not(.site-head){
+  position:fixed;inset:0 0 auto 0;z-index:60;
+  background:var(--sc-paper);color:var(--sc-ink);
+  border-bottom:1px solid var(--sc-hairline);
+  transform:translateY(-102%);transition:transform .38s var(--sc-ease);
+}
+[data-running-head]:not(.site-head).is-visible{transform:none}
+
+/* ---------- sidenotes: lit state carries a tick ---------- */
+[data-sidenote]{transition:color .25s var(--sc-ease)}
+[data-sidenote].sn-lit{color:var(--sc-ink)}
+[data-sidenote].sn-lit::before{width:22px !important;background:var(--sc-forest)}
+.sidenote::before{transition:width .3s var(--sc-ease)}
+.sidenote-ref.sn-lit{
+  background:rgb(26 68 48/.14);border-radius:2px;color:var(--sc-forest);
+}
+[data-sidenote]:not(.sidenote){
+  font-size:.875rem;line-height:1.5;color:var(--sc-muted);
+  border-left:2px solid var(--sc-forest);
+  padding-left:.75rem;margin:1rem 0 1.25rem;max-width:34rem;
+}
+[data-sidenote].sn-placed{
+  position:absolute;width:13rem;max-width:13rem;
+  border-left:0;border-top:1px solid var(--sc-hairline);
+  padding:.5rem 0 0;margin:0;
+}
+@media (max-width:760px){
+  html.js [data-sidenote]:not(.open){display:none}
+  html.js [data-sidenote].open{display:block;overflow:hidden}
+}
+
+/* ---------- contents overlay: rows settle in ---------- */
+[data-contents-overlay]{
+  opacity:0;visibility:hidden;
+  transition:opacity .3s var(--sc-ease),visibility 0s linear .3s;
+}
+[data-contents-overlay].open{
+  opacity:1;visibility:visible;transition:opacity .3s var(--sc-ease);
+}
+[data-contents-overlay][hidden]{display:none}
+html.overlay-open{overflow:hidden}
+@media (prefers-reduced-motion:no-preference){
+  [data-contents-overlay].open .overlay-list li{
+    animation:sc-overlay-row .42s var(--sc-ease) both;
+  }
+  [data-contents-overlay].open .overlay-list li:nth-child(2){animation-delay:.04s}
+  [data-contents-overlay].open .overlay-list li:nth-child(3){animation-delay:.08s}
+  [data-contents-overlay].open .overlay-list li:nth-child(4){animation-delay:.12s}
+  [data-contents-overlay].open .overlay-list li:nth-child(5){animation-delay:.16s}
+  [data-contents-overlay].open .overlay-list li:nth-child(6){animation-delay:.2s}
+}
+@keyframes sc-overlay-row{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:none}
+}
+
+/* ---------- archive filter FLIP ---------- */
+[data-article-item][hidden],[data-filter-empty][hidden]{display:none}
+[data-article-item]{will-change:auto}
+[data-article-item].flip-playing{
+  transition:transform .34s var(--sc-ease),opacity .34s var(--sc-ease);
+}
+[data-article-item].is-entering{animation:sc-filter-in .34s var(--sc-ease) both}
+@keyframes sc-filter-in{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:none}
+}
+
+/* ---------- subscription card motion ----------
+   Error: a 4px shake, message in reserved space (no layout push).
+   Success: the bound-in card is torn out — it settles straight, the
+   stamp lands. Layout/rotation rest state lives in style.css. */
+.subscription-card.is-shaking{animation:sc-card-shake .34s var(--sc-ease)}
+@keyframes sc-card-shake{
+  0%,100%{transform:rotate(-.4deg) translateX(0)}
+  25%{transform:rotate(-.4deg) translateX(-4px)}
+  55%{transform:rotate(-.4deg) translateX(3px)}
+  80%{transform:rotate(-.4deg) translateX(-1px)}
+}
+.subscription-card.is-torn{transform:rotate(0) translateY(-2px)}
+.card-stamp.is-landed{animation:sc-stamp-land .38s cubic-bezier(.2,1.5,.3,1) both}
+@keyframes sc-stamp-land{
+  0%{opacity:0;transform:rotate(-7deg) scale(1.5)}
+  100%{opacity:1;transform:rotate(-2deg) scale(1)}
+}
+
+/* ---------- spine shelf (non-layout fallback) ---------- */
+[data-spine]{transition:transform .32s var(--sc-ease)}
+[data-spine]:hover,[data-spine]:focus-within{transform:translateY(-10px)}
+
+/* ---------- view transitions: the page turn ----------
+   Headline + art + portrait morph (names stamped by JS / inline);
+   the root cross-fades with a small rise, like a leaf turning.
+   Header holds still under its own name (style.css). */
+@view-transition{navigation:auto}
+::view-transition-group(*){
+  animation-duration:.45s;
+  animation-timing-function:cubic-bezier(.25,.74,.22,.99);
+}
+::view-transition-old(root){animation:sc-page-out .3s ease both}
+::view-transition-new(root){animation:sc-page-in .38s cubic-bezier(.25,.74,.22,.99) both}
+@keyframes sc-page-out{to{opacity:0;transform:translateY(-8px)}}
+@keyframes sc-page-in{from{opacity:0;transform:translateY(12px)}}
+
+/* ---------- reduced motion: instant, designed, complete ---------- */
+@media (prefers-reduced-motion:reduce){
+  [data-plate]{position:relative !important;top:auto;min-height:0}
+  .cover-art .plate-frame img,.plate--dark .plate-frame img,
+  [data-cutout="soup"] img,[data-specimen],
+  [data-contents-overlay].open .overlay-list li,
+  .subscription-card.is-shaking,.card-stamp.is-landed,
+  [data-article-item].is-entering,
+  [data-folio-now].folio-tick,[data-folio].folio-tick{animation:none !important}
+  html.js img[data-blur]{opacity:1;filter:none;transform:none}
+  [data-running-head]:not(.site-head),[data-contents-overlay],
+  [data-spine],[data-sidenote]{transition:none}
+  [data-spine]:hover,[data-spine]:focus-within{transform:none}
+  @view-transition{navigation:none}
 }

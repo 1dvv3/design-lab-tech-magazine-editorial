@@ -5,6 +5,15 @@ complete articles (610 to 710 words each) about repair, maintenance, boring
 software, data centres, type, group chats, and AI. Built as one of ten
 design-lab sites. All people, articles, and issues are invented for this site.
 
+## V3: the physical quarterly
+
+Cover fits one screen with a Fraunces poster masthead and ranked cover
+lines; contents use leader dots with a margin pull line and portrait
+contributors; plates catch flush under the running head with spring
+settle and edge shadow; portraits, cut-outs, bleed art and per-page OG
+PNGs replace boxed placeholders; the archive shelf pulls out and the
+duplicated issue rows are gone. V2 state is preserved in the `v2` tag.
+
 ## V2: one style, committed
 
 Independent literary quarterly. The home page is the issue, front to back:
@@ -51,7 +60,7 @@ python3 -m http.server 8000
 
 ## Dependencies
 
-Google Fonts only (Newsreader, Archivo, IBM Plex Mono), pinned weights,
+Google Fonts only (Fraunces, Newsreader, Archivo, IBM Plex Mono), pinned weights,
 `display=swap`. No JavaScript libraries. Content is complete without JS;
 `css/mechanics.css` (linked after `style.css`) and `js/main.js` add the contents overlay, plate stack behaviour, folio
 progress, archive filters and subscription-form validation.
