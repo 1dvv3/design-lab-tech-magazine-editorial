@@ -135,7 +135,7 @@ class Art:
              anchor="la", tracking=0, mode="max"):
         f = font(fname, size, wght)
         w = self.text_width(s, size, wght, fname, tracking)
-        bbox = (xy[0]-4, xy[1]-size*0.35, xy[0]+w+8, xy[1]+size*1.45)
+        bbox = (xy[0]-8, xy[1]-size*1.05, xy[0]+w+12, xy[1]+size*1.5)
         def fn(dr, ox, oy):
             x, y = xy[0]*SS-ox, xy[1]*SS-oy
             if not tracking:
@@ -278,7 +278,7 @@ def spot_machines():
 
 def spot_night_shift():
     a = Art(1200, 900, seed=32)
-    a.rect("g", [0, 0, 1200, 900], d=0.10)
+    a.rect("g", [0, 0, 1200, 900], d=0.07)
     a.rect("g", [330, 60, 870, 840], d=0, mode="erase")
     a.rect("g", [330, 60, 870, 840], width=10)
     for i in range(8):
@@ -397,8 +397,11 @@ def spot_specimen():
     a = Art(1200, 900, seed=76)
     size, baseline, x0 = 660, 700, 350
     f = font(VOLL, size, 700)
-    bbox = f.getbbox("a")                      # (l, t, r, b) rel. to anchor point
-    xh = (bbox[3] - bbox[1]) / SS              # glyph height in final px
+    probe = Image.new("L", (size * SS, size * SS), 0)
+    ImageDraw.Draw(probe).text((0, size * SS * 0.8), "a", font=f, fill=255, anchor="ls")
+    ib = probe.getbbox()
+    xh = (ib[3] - ib[1]) / SS                 # true ink height = x-height
+    ink_w = (ib[2] - ib[0]) / SS
     desc = baseline + 104
     a.text("g", (x0, baseline), "a", size=size, wght=700, fname=VOLL, anchor="ls")
     for y, label in [(baseline - xh, "x-height"), (baseline, "baseline"),
@@ -408,11 +411,11 @@ def spot_specimen():
             a.line("o", [(x, y), (min(x + 34, 1080), y)], width=5)
             x += 54
         a.text("o", (112, y - 48), label, size=30, wght=700, tracking=1)
-    stem_x = x0 + (bbox[2] / SS) + 130
+    stem_x = x0 + ink_w + 150
     a.line("o", [(stem_x, baseline - xh), (stem_x, baseline)], width=5)
     a.line("o", [(stem_x - 20, baseline - xh), (stem_x + 20, baseline - xh)], width=5)
     a.line("o", [(stem_x - 20, baseline), (stem_x + 20, baseline)], width=5)
-    a.circle("o", x0 + (bbox[2] / SS) * 0.52, baseline - xh * 0.42, xh * 0.30, width=6)
+    a.circle("o", x0 + ink_w * 0.50, baseline - xh * 0.44, xh * 0.30, width=6)
     return a
 
 def spot_kettle():
@@ -423,7 +426,13 @@ def spot_kettle():
     a.poly("g", body, width=10)
     a.poly("g", [(300, 380), (168, 300), (150, 372), (272, 478)], width=10)   # spout
     a.poly("g", [(300, 380), (168, 300), (150, 372), (272, 478)], d=0.28)
-    a.arc("g", [498, 196, 812, 586], -72, 104, width=17)               # handle
+    pts = []
+    for i in range(41):
+        t = i / 40
+        x = (1-t)**3*588 + 3*(1-t)**2*t*806 + 3*(1-t)*t*t*836 + t**3*646
+        y = (1-t)**3*348 + 3*(1-t)**2*t*300 + 3*(1-t)*t*t*566 + t**3*612
+        pts.append((x, y))
+    a.line("g", pts, width=17)                                        # handle
     a.rect("g", [330, 292, 570, 332], radius=10)                      # lid
     a.circle("o", 450, 268, 30)                                       # knob
     a.rect("g", [225, 720, 675, 756])                                 # base
@@ -455,6 +464,7 @@ def spot_envelope():
     a.rect("g", [130, 150, 1070, 680], d=0.06)
     a.rect("g", [130, 150, 1070, 680], width=9)
     a.line("g", [(130, 150), (600, 470), (1070, 150)], width=7)       # flap
+    a.rect("g", [878, 190, 1030, 362], d=0, mode="erase")
     a.rect("o", [884, 196, 1024, 356], d=0.85)                        # stamp
     for x in range(884, 1025, 20):
         a.circle("o", x, 196, 7, mode="erase"); a.circle("o", x, 356, 7, mode="erase")
@@ -550,13 +560,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--fonts", default=None)
     ap.add_argument("--sheet", default=None, help="write contact sheet PNG here")
+    ap.add_argument("--only", default=None, help="comma-separated art names to rebuild")
     args = ap.parse_args()
     FONTS_DIR = args.fonts
     os.makedirs(os.path.join(ROOT, "assets", "riso"), exist_ok=True)
     os.makedirs(os.path.join(ROOT, "og"), exist_ok=True)
     print("riso passes:")
     imgs = {}
+    only = set(args.only.split(",")) if args.only else None
     for name, fn in ART:
+        if only and name not in only:
+            imgs[name] = Image.open(os.path.join(ROOT, "assets", "riso", name))
+            continue
         imgs[name] = save(fn(), name)
     print("og cards:")
     og_card("issue-14.png", "No. 14 · Winter 2026",

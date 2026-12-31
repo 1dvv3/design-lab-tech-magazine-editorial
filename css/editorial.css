@@ -177,8 +177,10 @@ html:not(.js) .specimen-controls{ display:none; }
 }
 .anno-ref{
   font-family:var(--font-display); font-weight:800; font-size:.68em;
-  color:var(--ink-orange); background:none; border:0; padding:0 .12em;
-  cursor:pointer; vertical-align:super; line-height:0;
+  color:var(--ink-orange); background:none; border:0;
+  /* generous tap target without disturbing the text line */
+  padding:.55em .45em; margin:-.55em -.2em;
+  cursor:pointer; position:relative; top:-.5em; line-height:1;
 }
 .anno-ref:focus-visible{ outline:2px solid var(--ink-orange); outline-offset:2px; }
 .anno-note{
