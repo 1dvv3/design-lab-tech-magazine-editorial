@@ -1,0 +1,274 @@
+/* ==========================================================================
+   Slow Circuit v4 — editorial interactions (hard-stuff builder)
+   Self-contained hooks for: page turn, contents first-line reveal,
+   type specimen scrub, annotation sidenotes, Index numerals,
+   Letters postmark, Mentions verdict stamp.
+
+   Token contract (polish builder may override on :root):
+     --paper #F2F0E9 · --ink #181C19 · --ink-green #1F5C46 · --ink-orange #FF6B1A
+   Fonts are inherited; specimen uses --font-display (Libre Franklin).
+   Everything degrades: no-JS = complete static page, reduced-motion = still.
+   ========================================================================== */
+
+:root{
+  --paper:#F2F0E9;
+  --ink:#181C19;
+  --ink-green:#1F5C46;
+  --ink-orange:#FF6B1A;
+  --font-display:"Libre Franklin",system-ui,sans-serif;
+  --font-text:"Vollkorn",Georgia,serif;
+  --ease-settle:cubic-bezier(.22,1.36,.36,1);   /* soft overshoot, paper-like */
+  --ease-turn:cubic-bezier(.32,.72,.24,1);
+}
+
+/* ---------------------------------------------------------------- page turn
+   Cross-document view transition: the contents title travels to the article
+   headline; the page itself turns a few degrees like paper, not a slide deck.
+   JS (editorial.js) stamps view-transition-name on the clicked title only.
+   Article pages put data-turn-title on their <h1>.                        */
+@view-transition{ navigation:auto; }
+
+[data-turn-title]{ view-transition-name:sc-title; }
+::view-transition-old(sc-title),
+::view-transition-new(sc-title){
+  animation-duration:.55s;
+  animation-timing-function:var(--ease-turn);
+  mix-blend-mode:normal;
+}
+::view-transition-old(root){
+  animation:sc-turn-out .5s var(--ease-turn) both;
+  transform-origin:left center;
+}
+::view-transition-new(root){
+  animation:sc-turn-in .5s var(--ease-turn) both;
+  transform-origin:right center;
+}
+@keyframes sc-turn-out{
+  to{ opacity:0; transform:perspective(1600px) rotateY(-7deg) translateX(-3.5%); }
+}
+@keyframes sc-turn-in{
+  from{ opacity:0; transform:perspective(1600px) rotateY(5deg) translateX(2.5%); }
+}
+
+/* ------------------------------------------------- contents first-line reveal
+   Markup:
+     <a class="contents-entry" data-turn-link href="articles/x.html">
+       <span class="contents-title">Title</span>
+       <span class="contents-who">Author</span>
+       <span class="first-line" aria-hidden="true">First line of the piece…</span>
+     </a>
+   Hover/focus opens the first line under the title; an orange tick inks in
+   at the left. Touch just navigates. No-JS: first line stays hidden (it is
+   a teaser, never information the reader needs).                          */
+.contents-entry{ position:relative; }
+.contents-entry .first-line{
+  display:block;
+  max-height:0;
+  opacity:0;
+  overflow:hidden;
+  transform:translateY(-4px);
+  font-family:var(--font-text);
+  font-style:italic;
+  color:var(--ink-green);
+  transition:max-height .45s var(--ease-settle),
+             opacity .3s ease,
+             transform .45s var(--ease-settle),
+             margin .45s var(--ease-settle);
+}
+.contents-entry::before{
+  content:"";
+  position:absolute;
+  left:-1.1rem; top:.35em;
+  width:.55rem; height:.55rem;
+  background:var(--ink-orange);
+  transform:scale(0) rotate(-8deg);
+  transition:transform .35s var(--ease-settle);
+}
+.contents-entry:hover .first-line,
+.contents-entry:focus-visible .first-line{
+  max-height:3.2em;
+  opacity:1;
+  transform:none;
+  margin-top:.3rem;
+}
+.contents-entry:hover::before,
+.contents-entry:focus-visible::before{ transform:scale(1) rotate(-8deg); }
+
+/* ------------------------------------------------------------ type specimen
+   Markup:
+     <figure class="specimen" data-specimen>
+       <div class="specimen-glyph" data-specimen-glyph aria-hidden="true">a</div>
+       <div class="specimen-line" data-specimen-line aria-hidden="true">agR…</div>
+       <div class="specimen-controls" data-specimen-controls>
+         <label>Weight <input type="range" min="100" max="900" step="1"
+                value="400" data-specimen-range></label>
+         <output data-specimen-readout>400 · Regular</output>
+       </div>
+       <figcaption>…</figcaption>
+     </figure>
+   Scrub horizontally across the glyph or use the slider (keyboard/touch).
+   JS springs the weight toward the target — the lag is the point.         */
+.specimen{ margin:0; }
+.specimen-glyph{
+  font-family:var(--font-display);
+  font-variation-settings:"wght" var(--spec-wght,400);
+  font-size:clamp(9rem,34vw,19rem);
+  line-height:.95;
+  color:var(--ink-green);
+  cursor:ew-resize;
+  touch-action:pan-y;
+  user-select:none;
+  -webkit-user-select:none;
+}
+.specimen-line{
+  font-family:var(--font-display);
+  font-variation-settings:"wght" var(--spec-wght,400);
+  font-size:clamp(1.4rem,4.5vw,2.4rem);
+  letter-spacing:.01em;
+  color:var(--ink);
+  border-top:2px solid var(--ink-orange);
+  padding-top:.6rem;
+  margin-top:.8rem;
+  overflow-wrap:anywhere;
+}
+.specimen-controls{
+  display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap;
+  margin-top:1rem;
+  font-family:var(--font-display); font-size:.85rem; font-weight:600;
+  letter-spacing:.04em; text-transform:uppercase;
+}
+.specimen-controls input[type="range"]{
+  -webkit-appearance:none; appearance:none;
+  width:min(320px,60vw); height:2px; background:var(--ink-green);
+  outline-offset:6px; cursor:ew-resize;
+}
+.specimen-controls input[type="range"]::-webkit-slider-thumb{
+  -webkit-appearance:none; appearance:none;
+  width:20px; height:20px; border-radius:50%;
+  background:var(--ink-orange); border:3px solid var(--paper);
+  box-shadow:0 0 0 2px var(--ink-green);
+}
+.specimen-controls input[type="range"]::-moz-range-thumb{
+  width:14px; height:14px; border-radius:50%;
+  background:var(--ink-orange); border:3px solid var(--paper);
+  box-shadow:0 0 0 2px var(--ink-green);
+}
+.specimen-controls output{
+  font-variant-numeric:tabular-nums; color:var(--ink-green);
+  text-transform:none; letter-spacing:0; font-size:1rem;
+}
+html:not(.js) .specimen-controls{ display:none; }
+
+/* ------------------------------------------------------- annotation sidenotes
+   Markup (inside .annotation-body):
+     <p>… <span class="anno"><span class="anno-anchor">the ferry
+     timetable</span><span class="anno-note">Note text…</span></span> …</p>
+   Desktop: notes sit in the right margin, JS aligns each to its anchor and
+   stacks collisions downward. Hover/focus lights anchor + note together.
+   Mobile (<900px): note becomes a tap-to-open block under the paragraph.
+   No-JS: notes render as indented blocks after the anchor phrase.         */
+.annotation-body{ position:relative; }
+.anno-anchor{
+  background-image:linear-gradient(var(--ink-orange),var(--ink-orange));
+  background-repeat:no-repeat;
+  background-size:100% 2px;
+  background-position:0 100%;
+  transition:background-size .3s var(--ease-settle);
+}
+.anno-ref{
+  font-family:var(--font-display); font-weight:800; font-size:.68em;
+  color:var(--ink-orange); background:none; border:0; padding:0 .12em;
+  cursor:pointer; vertical-align:super; line-height:0;
+}
+.anno-ref:focus-visible{ outline:2px solid var(--ink-orange); outline-offset:2px; }
+.anno-note{
+  display:block;
+  font-family:var(--font-text); font-size:.92rem; line-height:1.45;
+  color:var(--ink-green);
+  border-left:3px solid var(--ink-orange);
+  padding:.15rem 0 .15rem .8rem;
+  margin:.7rem 0 .7rem 1.2rem;
+  transition:background-color .25s ease,border-color .25s ease;
+}
+.anno.is-lit .anno-anchor{ background-size:100% 42%; }
+.anno-note.is-lit{ background-color:color-mix(in srgb,var(--ink-orange) 12%,transparent); }
+
+@media (min-width:900px){
+  .annotation-body{ max-width:38rem; margin-right:15rem; }
+  html.js .anno-note{
+    position:absolute;
+    left:calc(100% + 2.6rem);
+    width:12.4rem;
+    margin:0;
+    /* top set by JS to the anchor's offset; transition = settle */
+    transition:top .5s var(--ease-settle),background-color .25s ease;
+  }
+}
+@media (max-width:899px){
+  html.js .anno-note{ display:none; }
+  html.js .anno-note.is-open{
+    display:block;
+    animation:sc-note-open .4s var(--ease-settle) both;
+    transform-origin:top left;
+  }
+}
+@keyframes sc-note-open{
+  from{ opacity:0; transform:translateY(-6px) rotate(-.6deg); }
+  to{ opacity:1; transform:none; }
+}
+
+/* ---------------------------------------------------------------- The Index
+   Markup: <span class="index-num" data-index-num>20</span> (final value in
+   HTML; JS counts up on entry and settles). Suffixes live outside the span. */
+.index-num{
+  font-family:var(--font-display); font-weight:850;
+  font-variant-numeric:tabular-nums;
+  color:var(--ink-orange);
+  display:inline-block;
+}
+.index-num.is-settling{ animation:sc-num-settle .5s var(--ease-settle) both; }
+@keyframes sc-num-settle{
+  0%{ transform:translateY(0) rotate(0); }
+  40%{ transform:translateY(-3px) rotate(-1.2deg); }
+  100%{ transform:none; }
+}
+
+/* ------------------------------------------------------- Letters / Mentions
+   Letters:  <span class="postmark" data-stamp>14 · WINTER</span>
+   Mentions: <span class="verdict" data-stamp>Keep</span>
+   The stamp inks in once when it enters the viewport: scale + rotation
+   settle with a slight misregistered orange shadow. No-JS/reduced-motion:
+   stamp is simply there. JS adds .is-armed (hidden) only when it can
+   guarantee the reveal, so nothing ever stays invisible.                  */
+.postmark,.verdict{
+  display:inline-block;
+  font-family:var(--font-display); font-weight:800;
+  letter-spacing:.12em; text-transform:uppercase;
+  color:var(--ink-orange);
+  border:3px solid var(--ink-orange);
+  padding:.28em .7em;
+  transform:rotate(-4deg);
+  box-shadow:2px 2px 0 color-mix(in srgb,var(--ink-green) 55%,transparent);
+  /* ink texture: uneven edge via mask gradient */
+  -webkit-mask-image:radial-gradient(120% 140% at 30% 20%,#000 82%,rgba(0,0,0,.72));
+          mask-image:radial-gradient(120% 140% at 30% 20%,#000 82%,rgba(0,0,0,.72));
+}
+.postmark{ border-radius:50%; padding:.9em .7em; font-size:.72rem; text-align:center; }
+.verdict{ border-radius:4px; font-size:.8rem; }
+[data-stamp].is-armed{ opacity:0; transform:rotate(3deg) scale(1.7); }
+[data-stamp].is-stamped{
+  opacity:1;
+  transition:opacity .18s ease,transform .55s var(--ease-settle);
+  transform:rotate(-4deg) scale(1);
+}
+
+/* ------------------------------------------------------------ reduced motion */
+@media (prefers-reduced-motion:reduce){
+  @view-transition{ navigation:none; }
+  .contents-entry .first-line,
+  .contents-entry::before,
+  .anno-note,html.js .anno-note,
+  [data-stamp].is-stamped{ transition:none; animation:none; }
+  .index-num.is-settling,html.js .anno-note.is-open{ animation:none; }
+  [data-stamp].is-armed{ opacity:1; transform:rotate(-4deg); }
+}

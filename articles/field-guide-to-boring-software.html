@@ -1,96 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Field Guide to Boring Software | Slow Circuit</title>
-<meta name="description" content="The software that runs the world rarely gets a launch event. It gets a maintenance window, a careful changelog, and users who would riot if it changed. That is a compliment.">
-<meta property="og:title" content="A Field Guide to Boring Software | Slow Circuit">
-<meta property="og:description" content="The software that runs the world rarely gets a launch event. It gets a maintenance window, a careful changelog, and users who would riot if it changed. That is a compliment.">
-<meta property="og:type" content="website">
+<title>A Field Guide to Boring Software — Slow Circuit</title>
+<meta name="description" content="The complete 2026 changelog of ferry-scheduling software, annotated: eight entries, one clarified error message, and an island that got where it was going.">
+<meta property="og:title" content="A Field Guide to Boring Software — Slow Circuit">
+<meta property="og:description" content="The complete 2026 changelog of ferry-scheduling software, annotated: eight entries, one clarified error message, and an island that got where it was going.">
 <meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/field-guide-to-boring-software.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/field-guide-to-boring-software.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#10291D">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="Slow Circuit feed" href="../feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="Slow Circuit" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400..900;1,400..900&family=Vollkorn:ital,wght@0,400..800;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/editorial.css">
 <link rel="stylesheet" href="../css/style.css">
-<link rel="stylesheet" href="../css/mechanics.css">
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head" data-running-head>
-<div class="wrap bar">
-<a class="wordmark" href="../index.html">Slow Circuit</a>
-<span class="head-issue">No. 14 · Winter 2026</span>
-<span class="head-title">A Field Guide to Boring Software</span><span class="head-folio" data-folio data-folio-now>p. 16</span>
-<a class="head-archive" href="../archive.html">Archive</a>
-<button class="contents-btn" type="button" data-contents-open aria-haspopup="dialog">Contents <span class="folio-glyph">p. 2</span></button>
-</div>
-<div class="reading-progress" data-reading-progress data-progress role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-progress-bar data-progress-fill></span></div>
+<body class="">
+<header class="topbar">
+  <a class="wordmark" href="../index.html">Slow Circuit</a>
+  <span class="issue-line">No. 14 · Winter 2026</span>
+  <nav aria-label="Site">
+    <a href="../archive.html">Archive</a>
+    <a href="../authors.html">Contributors</a>
+  </nav>
 </header>
-<div class="contents-overlay" data-contents-overlay hidden role="dialog" aria-modal="true" aria-label="Contents, issue 14">
-<div class="wrap">
-<div class="overlay-head"><h2>Contents</h2>
-<button class="contents-btn" type="button" data-contents-close>Close</button></div>
-<ol class="overlay-list">
-<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="pg">p. 4</span><span class="t">The Machines We Refuse to Replace</span><span class="leader" aria-hidden="true"></span><span class="who">June Okafor</span></a></li>
-<li><a href="../articles/field-guide-to-boring-software.html"><span class="pg">p. 16</span><span class="t">A Field Guide to Boring Software</span><span class="leader" aria-hidden="true"></span><span class="who">Tomas Lindqvist</span></a></li>
-<li><a href="../articles/night-shift-data-centre.html"><span class="pg">p. 22</span><span class="t">The Night Shift at the Data Centre</span><span class="leader" aria-hidden="true"></span><span class="who">Ruth Calder</span></a></li>
-<li><a href="../articles/typefaces-are-interfaces.html"><span class="pg">p. 32</span><span class="t">Typefaces Are Interfaces Too</span><span class="leader" aria-hidden="true"></span><span class="who">Ellis Vane</span></a></li>
-<li><a href="../articles/group-chats-ate-the-forum.html"><span class="pg">p. 40</span><span class="t">Group Chats Ate the Forum</span><span class="leader" aria-hidden="true"></span><span class="who">June Okafor</span></a></li>
-<li><a href="../articles/what-the-model-cannot-taste.html"><span class="pg">p. 48</span><span class="t">What the Model Cannot Taste</span><span class="leader" aria-hidden="true"></span><span class="who">Ruth Calder</span></a></li>
-<li><a href="../archive.html"><span class="pg">No. 9–14</span><span class="t">Back issues</span><span class="leader" aria-hidden="true"></span><span class="who">Archive</span></a></li>
-<li><a href="../authors.html"><span class="pg">p. 54</span><span class="t">Contributors</span><span class="leader" aria-hidden="true"></span><span class="who">Colophon</span></a></li>
-</ol>
+<main class="article annotation-page">
+<p class="dept">Annotation</p>
+<h1 data-turn-title>A Field Guide to Boring Software</h1>
+
+<p class="byline">Tomas Lindqvist</p>
+<div class="text">
+<p>Below is the complete 2026 changelog of the software that schedules the ferries to an island of 4,100 people. I worked on systems like this one for four years, in Malmö, and I have come to think this document is a better piece of writing than most launch announcements. Read it with the notes. The notes are where the year actually happened.</p>
+<figure class="document annotation-body" data-document="changelog">
+<figcaption>Release notes, ferry scheduling system, January–November 2026. Reproduced with the operator's permission; vessel and island names withheld at their request.</figcaption>
+<p class="anno-entry"><span class="anno"><span class="anno-anchor"><strong class="anno-date">4 Mar</strong> Export manifest to CSV.</span><span class="anno-note">The year's headline feature. The manifest was already on screen; now it can leave. Four hundred passengers' names in a spreadsheet is a data-protection conversation the operator had twice.</span></span></p>
+<p class="anno-entry"><span class="anno"><span class="anno-anchor"><strong class="anno-date">19 Mar</strong> Fixed: berth printer drops second page when queue exceeds 9 jobs.</span><span class="anno-note">Found during the spring timetable change. The harbour master had been reprinting page two by hand for, by his estimate, two years.</span></span></p>
+<p class="anno-entry"><span class="anno"><span class="anno-anchor"><strong class="anno-date">2 Apr</strong> Clarified error message when fuel truck has not checked in.</span><span class="anno-note">The old message said ERR 41. The new one says the fuel truck has not checked in. Same information, one of them usable at 6 a.m.</span></span></p>
+<p class="anno-entry"><span class="anno"><span class="anno-anchor"><strong class="anno-date">27 May</strong> Restored: keyboard shortcut for rebooking (Ctrl+R), removed in February update.</span><span class="anno-note">Removed by accident, restored after the ticket office threatened, in writing, to go back to the paper ledger.</span></span></p>
+<p class="anno-entry"><span class="anno"><span class="anno-anchor"><strong class="anno-date">11 Jun</strong> Adjusted: default crossing time in fog from 55 to 65 minutes.</span><span class="anno-note">The timetable now admits what the crew always knew. Complaints about late arrivals fell by half, because the arrivals stopped being late.</span></span></p>
+<p class="anno-entry"><span class="anno"><span class="anno-anchor"><strong class="anno-date">8 Sep</strong> Fixed: passenger count includes crew dog.</span><span class="anno-note">The dog has travelled daily since 2019. The manifest now lists her under crew, which the crew insisted on.</span></span></p>
+<p class="anno-entry"><span class="anno"><span class="anno-anchor"><strong class="anno-date">21 Oct</strong> No changes this month.</span><span class="anno-note">My favourite entry in any changelog. Somebody wrote it, somebody approved it, and the island noticed nothing, which was the point.</span></span></p>
+<p class="anno-entry"><span class="anno"><span class="anno-anchor"><strong class="anno-date">3 Nov</strong> Adjusted: warning added where users kept entering vehicle length in feet.</span><span class="anno-note">The warning appears before the mistake now, in the place the mistake used to happen. This is the whole craft, in one line.</span></span></p>
+
+</figure>
+<p>June Okafor will tell you, elsewhere in this issue, that keeping old machines is about parts and arithmetic. She is right about machines. Software is the opposite case: the parts are free and the arithmetic is about attention. Every change to a working system is a wager, and the people who run the ferry cannot hedge. Their users are not volunteers. Their users have tickets, and a fuel truck, and a harbour master who has been reprinting page two by hand.</p>
+<p>Where June and I disagree — the editor insists we disagree in print, so here it is — is on whether boredom is a virtue or a trap. She worries that a system nobody dares to change eventually cannot change when it must. She has seen the paper ledger come back. I have seen the redesign arrive on a public holiday. Both of us have evidence. The changelog above is mine: eight entries, one of them "no changes," and an island that got where it was going.</p>
+<p>Spare a thought, next time an app begs you to admire its redesign, for the grey systems holding up the timetable. Then check whether your own software could survive a year whose proudest entry is a clarified error message. If it could not, ask why not. The answer is usually a meeting.</p>
 </div>
-</div>
-<main id="main" data-article data-folio-start="16" data-folio-end="21" data-page-start="16" data-page-end="21">
-<article>
-<header class="article-opener opener--plain" data-opener><div class="wrap">
-<h1 data-plate-headline data-vt-headline="field-guide-to-boring-software" style="view-transition-name:headline-field-guide-to-boring-software">A Field Guide to Boring Software</h1>
-<p class="dek">Boring is what reliability looks like from outside.</p>
-<p class="byline-rule"><span class="who"><span class="portrait-slot byline-portrait" data-portrait="tomas-lindqvist"><img src="../assets/portraits/tomas-lindqvist.webp" alt="" width="96" height="120" loading="lazy" decoding="async"></span><a href="../authors/tomas-lindqvist.html">Tomas Lindqvist</a></span>
-<span class="beat">Software columnist, Malmo</span>
-<span class="when">12 December 2026 · 6 min · p. 16</span></p>
-<figure class="plate-slot" data-plate-slot="field-guide-to-boring-software"><div class="plate-frame" style="view-transition-name:art-field-guide-to-boring-software" data-art="field-guide-to-boring-software" data-aspect="21/9"><img src="../assets/plates/field-guide-to-boring-software.webp" alt="An old desktop computer on a quiet office desk while someone waters a plant beside the filing cabinet" loading="lazy" decoding="async"></div><figcaption class="plate-caption">The old machine, watered like a plant. Maintenance is mostly showing up. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure>
-</div></header>
-<div class="article-body" data-article-body data-page-start="16" data-page-end="21"><div class="wrap">
-<div class="para-row"><h2>The software nobody photographs</h2></div>
-<div class="para-row"><p class="lede-para">Nobody has ever taken a screenshot of the software that schedules ferries and felt moved to share it. It is grey. Its buttons say things like Confirm Berth and Print Manifest. Its newest feature, added in March, was the ability to export a list it could already display. And yet when it stops, an island stops, which concentrates the mind of everyone who maintains it.<a class="sidenote-ref" data-sidenote-ref href="#note-field-guide-to-boring-software-1" aria-label="Sidenote 1">1</a></p><aside class="sidenote" id="note-field-guide-to-boring-software-1" data-sidenote><span class="note-no">1</span>Its newest feature, added in March, exported a list it could already display. When it stops, an island stops.</aside></div>
-<div class="para-row"><p>I spent four years working on a system like that, and I have come to think boring is the highest praise software can earn. Boring means the surprises have been found and removed, one incident at a time. Boring means a new employee can be trained in an afternoon. Boring means the documentation, written in 2016 by a person who has since retired to grow tomatoes, is still accurate, because the software had the decency not to change underneath it.<a class="sidenote-ref" data-sidenote-ref href="#note-field-guide-to-boring-software-2" aria-label="Sidenote 2">2</a></p><aside class="sidenote" id="note-field-guide-to-boring-software-2" data-sidenote><span class="note-no">2</span>Documentation written in 2016, by someone since retired to grow tomatoes, still accurate because nothing changed underneath it.</aside></div>
-<div class="para-row"><h2>Change is a cost</h2></div>
-<div class="para-row"><p>Every change to working software is a wager. The new feature might help, the refactor might pay off, and in exchange you accept a fresh set of ways for things to break at 6 a.m. on a public holiday. Consumer software can afford this wager because its users are volunteers. The ferry timetable has no volunteers. It has a harbour master, a fuel truck, and four hundred people who have already bought tickets.</p></div>
-<div class="para-row"><p>The maintainers of boring software understand something the launch-event world forgets: users do not experience your roadmap, they experience your Tuesday. A redesigned interface is, to them, a morning of hunting for the button that used to be there. The kindest thing software can do is stay where it was put.</p></div>
-<div class="para-row"><p>This is not an argument against improvement. It is an argument for improvement at the speed of trust. The ferry system did change, constantly, in the small ways that matter: a warning added where people kept making the same mistake, a default corrected, a report that used to take an hour now taking a minute. None of it would survive a keynote. All of it was the job.</p></div>
-<div class="para-row"><blockquote class="pull-quote"><p>Users do not experience your roadmap, they experience your Tuesday.</p></blockquote></div>
-<div class="para-row"><h2>How to spot it</h2></div>
-<div class="para-row"><p>You can recognise boring software by its changelog, which reads like a parish newsletter: fixed, adjusted, clarified, restored. By its error messages, which tell you what happened and what to do next, in sentences a tired person can parse. By its uptime, which nobody mentions because mentioning it feels like tempting fate.</p></div>
-<div class="para-row"><p>The next time an app begs you to admire its redesign, spare a thought for the grey systems holding up the timetable, the clinic, the water bill. They will never trend. They will simply be there tomorrow, doing the same thing they did today, which is the whole point and, done well, a kind of craft.<a class="sidenote-ref" data-sidenote-ref href="#note-field-guide-to-boring-software-3" aria-label="Sidenote 3">3</a></p><aside class="sidenote" id="note-field-guide-to-boring-software-3" data-sidenote><span class="note-no">3</span>Fixed, adjusted, clarified, restored: a changelog that reads like a parish newsletter is the tell.</aside></div>
-<div class="para-row"><h2>A defence of maintenance</h2></div>
-<div class="para-row"><p>There is a status problem underneath all this. Building a new thing is celebrated; keeping a thing working is treated as the absence of ambition. Yet maintenance is where most of the value in software actually sits. The ferry system did not need a visionary. It needed someone to notice that the same three mistakes happened every bank holiday and quietly design them out, then write it down so the next person would know why.</p></div>
-<div class="para-row"><p>If you manage software, the boring parts are your budget of trust. Spend it slowly. If you use software, notice which tools have stayed put for years and thank the people responsible, because staying put, in this industry, is a decision somebody defends in a meeting every quarter. Boring is not the default. Boring is an achievement with a rota.</p></div>
-<div class="para-row"><p>That is the field guide, such as it is: grey screens, careful changelogs, error messages written for tired people, and maintainers who treat staying put as a feature. If the software in your life has all four, you are luckier than you know, and somebody is working quietly to keep it that way.<span class="endmark" aria-hidden="true"></span></p></div>
-<div class="author-note"><span class="portrait-slot note-portrait" data-portrait="tomas-lindqvist"><img src="../assets/portraits/tomas-lindqvist.webp" alt="" width="96" height="120" loading="lazy" decoding="async"></span><div><p class="signature">Tomas Lindqvist</p><p>Tomas Lindqvist is software columnist at Slow Circuit, based in Malmo. Believes a changelog is a literary form and reads them for pleasure.</p></div></div><p class="end-folio">— p. 21 · end of A Field Guide to Boring Software · <a href="../index.html#contents">Contents, p. 2</a></p>
-</div></div>
-</article>
-<nav class="next-article wrap" aria-label="Next in issue 14"><a class="leader-row" href="night-shift-data-centre.html" data-vt-link><span class="portrait-slot next-portrait" data-portrait="ruth-calder"><img src="../assets/portraits/ruth-calder.webp" alt="" width="96" height="120" loading="lazy" decoding="async"></span><span class="row-main"><span class="row-line"><span class="t">The Night Shift at the Data Centre</span><span class="leader" aria-hidden="true"></span><span class="meta">p. 22 · Ruth Calder</span></span><span class="d">The cloud has a night shift, and it drinks tea.</span></span></a><p class="contents-return"><a href="../index.html#contents">Back to contents, p. 2</a></p></nav>
+<p class="next-piece">Next in the issue: <a href="typefaces-are-interfaces.html">Typefaces Are Interfaces Too</a>, Ellis Vane.</p>
 </main>
-<footer class="site-foot"><div class="wrap">
-<div class="foot-grid">
-<a class="wordmark" href="../index.html">Slow Circuit</a>
-<nav aria-label="Footer">
-<a href="../archive.html">Archive</a>
-<a href="../authors.html">Contributors</a>
-<a href="../index.html#subscribe">Subscribe</a>
-<a href="../feed.xml">RSS feed</a>
-</nav></div>
-<p class="fine">A fictional quarterly, invented for a design lab. The subscription form stores nothing. No. 14, Winter 2026.</p>
-</div></footer>
-<script src="../js/main.js"></script>
+<footer class="colophon-foot">
+  <p><strong>Slow Circuit</strong> is a fictional quarterly about maintenance and repair, invented for a design lab. Nothing here is for sale and the subscription address below goes nowhere.</p>
+  <p>Subscriptions: £18 a year, four issues, write to subscriptions@slowcircuit.example. Submissions: 800–2,000 words, one attachment, no pitches about disruption.</p>
+  <p><a href="../archive.html">Archive</a> · <a href="../authors.html">Contributors and colophon</a> · <a href="../feed.xml">RSS</a></p>
+</footer>
+<script src="../js/editorial.js" defer></script>
 </body>
 </html>

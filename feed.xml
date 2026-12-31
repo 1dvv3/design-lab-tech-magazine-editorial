@@ -1,72 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel>
-<title>Slow Circuit</title>
-<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/</link>
-<description>Slow Circuit is a fictional quarterly about repair, maintenance, and the people who keep the machines running. Issue 14, The Keeping Issue, December 2026.</description>
-<lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0000</lastBuildDate>
-<image><url>https://1dvv3.github.io/design-lab-tech-magazine-editorial/assets/plates/cover-issue-14.webp</url><title>Slow Circuit, Issue 14</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/</link></image>
-<language>en</language>
-<atom:link href="https://1dvv3.github.io/design-lab-tech-magazine-editorial/feed.xml" rel="self" type="application/rss+xml"/>
-<item>
-<title>The Machines We Refuse to Replace</title>
-<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/machines-we-refuse-to-replace.html</link>
-<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/machines-we-refuse-to-replace.html</guid>
-<enclosure url="https://1dvv3.github.io/design-lab-tech-magazine-editorial/assets/plates/machines-we-refuse-to-replace.webp" length="266228" type="image/webp"/>
-<description>In repair shops from Leeds to Lagos, a quiet economy keeps fifteen-year-old computers at work. The reasons are not nostalgia. They are arithmetic, habit, and trust.</description>
-<category>Hardware</category>
-<dc:creator>June Okafor</dc:creator>
-<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-</item>
-<item>
-<title>A Field Guide to Boring Software</title>
-<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/field-guide-to-boring-software.html</link>
-<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/field-guide-to-boring-software.html</guid>
-<enclosure url="https://1dvv3.github.io/design-lab-tech-magazine-editorial/assets/plates/field-guide-to-boring-software.webp" length="99268" type="image/webp"/>
-<description>The software that runs the world rarely gets a launch event. It gets a maintenance window, a careful changelog, and users who would riot if it changed. That is a compliment.</description>
-<category>Software</category>
-<dc:creator>Tomas Lindqvist</dc:creator>
-<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-</item>
-<item>
-<title>The Night Shift at the Data Centre</title>
-<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/night-shift-data-centre.html</link>
-<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/night-shift-data-centre.html</guid>
-<enclosure url="https://1dvv3.github.io/design-lab-tech-magazine-editorial/assets/plates/night-shift-data-centre.webp" length="175230" type="image/webp"/>
-<description>At 3 a.m. the cloud is a building outside Glasgow, a kettle, a clipboard, and two technicians listening to ten thousand fans for the one that sounds wrong.</description>
-<category>Infrastructure</category>
-<dc:creator>Ruth Calder</dc:creator>
-<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Typefaces Are Interfaces Too</title>
-<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/typefaces-are-interfaces.html</link>
-<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/typefaces-are-interfaces.html</guid>
-<enclosure url="https://1dvv3.github.io/design-lab-tech-magazine-editorial/assets/plates/typefaces-are-interfaces.webp" length="121834" type="image/webp"/>
-<description>Before you tap anything, you read it. The letterforms on your screen decide what feels urgent, what feels safe, and what you trust. Most of that work is invisible, and all of it is design.</description>
-<category>Design</category>
-<dc:creator>Ellis Vane</dc:creator>
-<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Group Chats Ate the Forum</title>
-<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/group-chats-ate-the-forum.html</link>
-<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/group-chats-ate-the-forum.html</guid>
-<enclosure url="https://1dvv3.github.io/design-lab-tech-magazine-editorial/assets/plates/group-chats-ate-the-forum.webp" length="250552" type="image/webp"/>
-<description>The public square of the early internet was a message board with a search box. Now the conversation happens in private rooms with no archive, no strangers, and no way back in.</description>
-<category>Culture</category>
-<dc:creator>June Okafor</dc:creator>
-<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-</item>
-<item>
-<title>What the Model Cannot Taste</title>
-<link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/what-the-model-cannot-taste.html</link>
-<guid isPermaLink="true">https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/what-the-model-cannot-taste.html</guid>
-<enclosure url="https://1dvv3.github.io/design-lab-tech-magazine-editorial/assets/plates/what-the-model-cannot-taste.webp" length="170786" type="image/webp"/>
-<description>A language model can describe a soup in flawless detail. It has never been hungry. That gap is not a flaw to patch but a boundary worth understanding, especially as the descriptions get better.</description>
-<category>AI</category>
-<dc:creator>Ruth Calder</dc:creator>
-<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-</item>
-</channel>
-</rss>
+<rss version="2.0"><channel><title>Slow Circuit</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/</link><description>A fictional quarterly about maintenance and repair. No. 14, Winter 2026.</description>
+<item><title>Replacement Is a Policy</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/from-the-editors.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/from-the-editors.html</guid><description>The editors take a side.</description></item>
+<item><title>Letters</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/letters.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/letters.html</guid><description>Three readers, one correction.</description></item>
+<item><title>The Index</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/the-index.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/the-index.html</guid><description>Numbers from this issue, with sources.</description></item>
+<item><title>The Machines We Refuse to Replace</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/machines-we-refuse-to-replace.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/machines-we-refuse-to-replace.html</guid><description>Repair shops in Leeds and Lagos.</description></item>
+<item><title>The Night Shift at the Data Centre</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/night-shift-data-centre.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/night-shift-data-centre.html</guid><description>Three technicians, ten thousand fans.</description></item>
+<item><title>Group Chats Ate the Forum</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/group-chats-ate-the-forum.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/group-chats-ate-the-forum.html</guid><description>Eleven posts a month, four of them mine.</description></item>
+<item><title>A Field Guide to Boring Software</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/field-guide-to-boring-software.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/field-guide-to-boring-software.html</guid><description>An annotated ferry changelog.</description></item>
+<item><title>Typefaces Are Interfaces Too</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/typefaces-are-interfaces.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/typefaces-are-interfaces.html</guid><description>One sentence, one slider.</description></item>
+<item><title>Mentions</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/mentions.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/mentions.html</guid><description>Short reviews of things nobody sent us.</description></item>
+<item><title>What the Model Cannot Taste</title><link>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/what-the-model-cannot-taste.html</link><guid>https://1dvv3.github.io/design-lab-tech-magazine-editorial/articles/what-the-model-cannot-taste.html</guid><description>Pick up the spoon.</description></item>
+</channel></rss>

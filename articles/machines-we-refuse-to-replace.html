@@ -1,94 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Machines We Refuse to Replace | Slow Circuit</title>
-<meta name="description" content="In repair shops from Leeds to Lagos, a quiet economy keeps fifteen-year-old computers at work. The reasons are not nostalgia. They are arithmetic, habit, and trust.">
-<meta property="og:title" content="The Machines We Refuse to Replace | Slow Circuit">
-<meta property="og:description" content="In repair shops from Leeds to Lagos, a quiet economy keeps fifteen-year-old computers at work. The reasons are not nostalgia. They are arithmetic, habit, and trust.">
-<meta property="og:type" content="website">
+<title>The Machines We Refuse to Replace — Slow Circuit</title>
+<meta name="description" content="Repair shops in Leeds and Lagos, a school in Gdańsk, and the conditions under which keeping a fifteen-year-old computer is the cheaper option.">
+<meta property="og:title" content="The Machines We Refuse to Replace — Slow Circuit">
+<meta property="og:description" content="Repair shops in Leeds and Lagos, a school in Gdańsk, and the conditions under which keeping a fifteen-year-old computer is the cheaper option.">
 <meta property="og:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/machines-we-refuse-to-replace.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://1dvv3.github.io/design-lab-tech-magazine-editorial/og/machines-we-refuse-to-replace.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#10291D">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="Slow Circuit feed" href="../feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="Slow Circuit" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400..900;1,400..900&family=Vollkorn:ital,wght@0,400..800;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/editorial.css">
 <link rel="stylesheet" href="../css/style.css">
-<link rel="stylesheet" href="../css/mechanics.css">
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head" data-running-head>
-<div class="wrap bar">
-<a class="wordmark" href="../index.html">Slow Circuit</a>
-<span class="head-issue">No. 14 · Winter 2026</span>
-<span class="head-title">The Machines We Refuse to Replace</span><span class="head-folio" data-folio data-folio-now>p. 4</span>
-<a class="head-archive" href="../archive.html">Archive</a>
-<button class="contents-btn" type="button" data-contents-open aria-haspopup="dialog">Contents <span class="folio-glyph">p. 2</span></button>
-</div>
-<div class="reading-progress" data-reading-progress data-progress role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-progress-bar data-progress-fill></span></div>
+<body class="">
+<header class="topbar">
+  <a class="wordmark" href="../index.html">Slow Circuit</a>
+  <span class="issue-line">No. 14 · Winter 2026</span>
+  <nav aria-label="Site">
+    <a href="../archive.html">Archive</a>
+    <a href="../authors.html">Contributors</a>
+  </nav>
 </header>
-<div class="contents-overlay" data-contents-overlay hidden role="dialog" aria-modal="true" aria-label="Contents, issue 14">
-<div class="wrap">
-<div class="overlay-head"><h2>Contents</h2>
-<button class="contents-btn" type="button" data-contents-close>Close</button></div>
-<ol class="overlay-list">
-<li><a href="../articles/machines-we-refuse-to-replace.html"><span class="pg">p. 4</span><span class="t">The Machines We Refuse to Replace</span><span class="leader" aria-hidden="true"></span><span class="who">June Okafor</span></a></li>
-<li><a href="../articles/field-guide-to-boring-software.html"><span class="pg">p. 16</span><span class="t">A Field Guide to Boring Software</span><span class="leader" aria-hidden="true"></span><span class="who">Tomas Lindqvist</span></a></li>
-<li><a href="../articles/night-shift-data-centre.html"><span class="pg">p. 22</span><span class="t">The Night Shift at the Data Centre</span><span class="leader" aria-hidden="true"></span><span class="who">Ruth Calder</span></a></li>
-<li><a href="../articles/typefaces-are-interfaces.html"><span class="pg">p. 32</span><span class="t">Typefaces Are Interfaces Too</span><span class="leader" aria-hidden="true"></span><span class="who">Ellis Vane</span></a></li>
-<li><a href="../articles/group-chats-ate-the-forum.html"><span class="pg">p. 40</span><span class="t">Group Chats Ate the Forum</span><span class="leader" aria-hidden="true"></span><span class="who">June Okafor</span></a></li>
-<li><a href="../articles/what-the-model-cannot-taste.html"><span class="pg">p. 48</span><span class="t">What the Model Cannot Taste</span><span class="leader" aria-hidden="true"></span><span class="who">Ruth Calder</span></a></li>
-<li><a href="../archive.html"><span class="pg">No. 9–14</span><span class="t">Back issues</span><span class="leader" aria-hidden="true"></span><span class="who">Archive</span></a></li>
-<li><a href="../authors.html"><span class="pg">p. 54</span><span class="t">Contributors</span><span class="leader" aria-hidden="true"></span><span class="who">Colophon</span></a></li>
-</ol>
+<main class="article">
+<p class="dept">Features</p>
+<h1 data-turn-title>The Machines We Refuse to Replace</h1>
+<p class="standfirst">In Leeds, Lagos and Gdańsk, old computers stay at work because the parts exist and the sums work. Where the parts stop, so does everything else.</p>
+<p class="byline">June Okafor</p>
+<div class="text">
+<figure class="spot" data-riso="spot-machines"><img src="../assets/riso/spot-machines.webp" alt="Two-ink risograph spot illustration: the inside of a laptop, battery, fan and drive, one screw circled in orange" width="1200" height="900"><figcaption>Inside a machine built to be opened. Ordinary screws, circled.</figcaption></figure><p class="dropcap">The laptop on the counter at Adebayo Repairs in Leeds is older than the apprentice fixing it. The machine is a ThinkPad from 2011, bought second-hand by a driving instructor who uses it to log lessons and print invoices. The apprentice, whose name is Yusuf and who is nineteen, has the bottom cover off in under a minute. He has done this exact job, he says, perhaps two hundred times. The fan is the usual failure. The replacement is in a drawer labelled, in marker pen, FANS — DO NOT THROW AWAY.</p>
+<p>Fifteen years is a long life for a laptop, and the reasons this one has managed it are unglamorous. The parts exist. The screws are ordinary. The manual is a PDF anyone can download, with torque settings. When the driving instructor was quoted for a new machine last year, the quote came with a subscription for the invoicing software she already owned outright. She did the sums on the back of an envelope, in the shop, and paid for the fan.</p>
+<h2>The arithmetic, done in public</h2>
+<p>Every repairer I spoke to for this piece keeps the same informal ledger, and none of them described it as nostalgia. A repair that costs a third of a replacement and buys two more years wins. A repair that costs two-thirds and buys six months loses, and honest shops say so at the counter. "I talk people out of repairs every week," says Mrs Adebayo, who founded the shop in 2009 and still does the Saturday shift. "If the board is gone, the board is gone. I am not selling hope. I am selling Tuesdays." By Tuesdays she means ordinary working days, the unit her customers actually buy.</p>
+<p>In Lagos, the same ledger runs at a different scale. At a market stall in Ikeja, a technician named Chidi rebuilds laptops from three dead ones, testing each board on a bench power supply older than Yusuf. Machines arrive from offices in Europe, stripped of their drives, and leave as somebody's first computer. The work is skilled and the margins are thin. What keeps it viable is volume, and what threatens it, Chidi says, is the sealed machine: "When the battery is glued, the machine is a parcel. You cannot open a parcel. You can only send it away."</p>
+<h2>Where the parts stop</h2>
+<p>The repair economy has a hard edge, and it sits exactly where manufacturers decide it sits. Serialised components, where a replacement screen must be blessed by the manufacturer's software before it will work at full brightness, turn a forty-minute job into a negotiation. Firmware updates that reject third-party consumables do the same work more quietly; our own office printer fell to one in October, and the editor has views, printed at the front of this issue.</p>
+<p>It would be tidy to report that repairers are winning. They are not, quite. Yusuf's drawer of fans exists because one model line was built to be opened, and that model line ended years ago. The machines arriving on the counter now are thinner, glued, and increasingly honest about their intended lifespan, which is the warranty period plus a margin of embarrassment. Mrs Adebayo has started refusing certain models outright. "I tell them: this one was designed to be replaced. Take it back to the people who designed it that way, and ask them why."</p>
+<h2>A school in Gdańsk</h2>
+<p>The counter-example I keep returning to is a secondary school in Gdańsk where the IT technician, a former shipyard electrician named Piotr, keeps a classroom of 2014 desktops running for a budget that would not cover the licensing on their replacements. His secret is boring: identical machines, a shelf of spares, and an image he can restore in eleven minutes. When a machine dies, he swaps it and repairs the corpse at leisure. The students, he reports, have stopped asking why the computers are old. They ask why the ones at home are slow, which Piotr considers the correct question.</p>
+<p>None of this scales into a slogan, and the repairers would distrust it if it did. What they describe is a set of conditions — parts, manuals, ordinary screws, software that stays bought — under which keeping a machine is simply the cheaper, calmer option. Those conditions were once the default. They are now a design choice, made or unmade in rooms none of us will see. The driving instructor's ThinkPad left the shop on a Thursday, fan quiet, invoices printing. It will be back, Yusuf says, in about two years, for the keyboard. He has one in a drawer.</p>
 </div>
-</div>
-<main id="main" data-article data-folio-start="4" data-folio-end="15" data-page-start="4" data-page-end="15">
-<article>
-<header class="article-opener opener--lead" data-opener><div class="wrap">
-<h1 data-plate-headline data-vt-headline="machines-we-refuse-to-replace" style="view-transition-name:headline-machines-we-refuse-to-replace">The Machines We Refuse to Replace</h1>
-<p class="dek">A new laptop is a promise. A repaired one is a record.</p>
-<p class="byline-rule"><span class="who"><span class="portrait-slot byline-portrait" data-portrait="june-okafor"><img src="../assets/portraits/june-okafor.webp" alt="" width="96" height="120" loading="lazy" decoding="async"></span><a href="../authors/june-okafor.html">June Okafor</a></span>
-<span class="beat">Senior writer, hardware and repair, Leeds</span>
-<span class="when">12 December 2026 · 11 min · p. 4</span></p>
-<figure class="plate-slot" data-plate-slot="machines-we-refuse-to-replace"><div class="plate-frame" style="view-transition-name:art-machines-we-refuse-to-replace" data-art="machines-we-refuse-to-replace" data-aspect="21/9"><img src="../assets/plates/machines-we-refuse-to-replace.webp" alt="A repair shop counter: a technician opening a laptop, parts drawers behind, a customer waiting" loading="lazy" decoding="async"></div><figcaption class="plate-caption">The bench at the back of Dot's shop in Leeds, where the queue is three weeks long. <span class="credit">Illustration for Slow Circuit.</span></figcaption></figure>
-</div></header>
-<div class="article-body" data-article-body data-page-start="4" data-page-end="15"><div class="wrap">
-<div class="para-row"><h2>The bench at the back</h2></div>
-<div class="para-row"><p class="lede-para">The most honest room in any computer shop is the bench at the back. Out front there are posters and price cards and a display of machines so thin they look like they were designed by someone who had only heard computers described. At the back there is a mat, a screwdriver set with two bits missing, a tub of screws sorted by hope, and a queue of machines that their owners have refused, sometimes for the third time, to replace.<a class="sidenote-ref" data-sidenote-ref href="#note-machines-we-refuse-to-replace-1" aria-label="Sidenote 1">1</a></p><aside class="sidenote" id="note-machines-we-refuse-to-replace-1" data-sidenote><span class="note-no">1</span>A tub of screws sorted by hope: the bench's whole filing system, and it works because Dot knows what is in it.</aside></div>
-<div class="para-row"><p>On a Tuesday morning in Leeds I watched a repairer named Dot open a laptop from 2011 with the ease of a person shelling peas. The hinge had gone, the fan sounded like a spoon in a disposal, and the battery had swollen just enough to lift the trackpad. The owner, a bookkeeper named Sandra, stood at the counter with her arms folded in the posture of someone defending a relative. She did not want a new machine. She wanted this one, working, by Thursday, because her invoicing software lived on it and the software company had folded in 2019.</p></div>
-<div class="para-row"><p>Dot quoted ninety pounds. Sandra paid without blinking. A new laptop would have cost six hundred and arrived with a migration problem, a subscription prompt, and a keyboard she would spend a month resenting. The arithmetic was not close.<a class="sidenote-ref" data-sidenote-ref href="#note-machines-we-refuse-to-replace-2" aria-label="Sidenote 2">2</a></p><aside class="sidenote" id="note-machines-we-refuse-to-replace-2" data-sidenote><span class="note-no">2</span>Ninety pounds against six hundred, plus a migration problem and a keyboard to resent. The arithmetic was not close.</aside></div>
-<div class="para-row"><h2>Arithmetic, not nostalgia</h2></div>
-<div class="para-row"><p>It is tempting to file repair culture under nostalgia, alongside vinyl and film cameras, but the numbers refuse to cooperate. A mid-range laptop bought in 2015 still opens documents, runs a browser, and handles video calls without complaint. Its screen is worse than a new one and its battery is a rumour, yet for the work most people actually do, the gap between old and new has narrowed to the width of a marketing claim. Processors got fast enough, then kept going, and the surplus speed now sits unused while the machine around it ages.</p></div>
-<div class="para-row"><p>What fails first is rarely the clever part. Hinges crack. Fans clog. Batteries swell. Keyboards lose the letter E. These are mechanical deaths, and mechanical deaths can be reversed by anyone with parts, patience, and a heat gun. The repair economy runs on this gap between what breaks and what matters. A two-pound fan bearing can retire a machine whose processor would happily work another decade, and a shop that stocks the bearing sells the decade back to you.</p></div>
-<div class="para-row"><p>Parts are the whole game. Dot keeps a wall of labelled drawers, each one a small bet that a particular model sold well enough, and failed predictably enough, to justify shelf space. The drawers for machines with glued batteries and soldered memory are empty, and she points at them the way farmers point at a dry field. Manufacturers call those designs sleek. Repairers call them terminal, in the medical sense.<a class="sidenote-ref" data-sidenote-ref href="#note-machines-we-refuse-to-replace-3" aria-label="Sidenote 3">3</a></p><aside class="sidenote" id="note-machines-we-refuse-to-replace-3" data-sidenote><span class="note-no">3</span>Glued batteries and soldered memory make for empty drawers. Repairers call those designs terminal, in the medical sense.</aside></div>
-<div class="para-row"><h2>Trust is a feature</h2></div>
-<div class="para-row"><p>Sandra's reason for keeping her laptop was not only the software. It was that she knew where everything was. Fifteen years of folders, named in a system only she understands, arranged by a logic that has never once failed her. A new machine offers to import all of it, and the import would probably work, and the word probably is doing heavy lifting. People do not distrust new computers. They distrust the afternoon of small surprises that comes with them, the password that lived in the old browser, the printer that needs a driver from a website that no longer exists.</p></div>
-<div class="para-row"><p>Repair shops sell continuity. That is the product. The fan and the hinge are how it is delivered, but what Sandra bought for ninety pounds was Thursday arriving with nothing changed except the noise stopping. In an industry that sells change as a virtue in itself, continuity is a strange and stubborn market, and it is growing. Dot's queue was three weeks long. She has hired a second repairer, a nineteen-year-old who learned by taking apart games consoles on video calls with strangers.</p></div>
-<div class="para-row"><blockquote class="pull-quote"><p>What Sandra bought for ninety pounds was Thursday arriving with nothing changed except the noise stopping.</p></blockquote></div>
-<div class="para-row"><p>There is a policy argument here, about waste and carbon and the right to repair, and it matters. But standing at the bench, the argument that lands is simpler. The machine works. The person knows it. The parts exist. Throwing it away would be the strange decision, and more people, doing the sums on a counter in Leeds, are deciding not to.<span class="endmark" aria-hidden="true"></span></p></div>
-<div class="author-note"><span class="portrait-slot note-portrait" data-portrait="june-okafor"><img src="../assets/portraits/june-okafor.webp" alt="" width="96" height="120" loading="lazy" decoding="async"></span><div><p class="signature">June Okafor</p><p>June Okafor is senior writer, hardware and repair at Slow Circuit, based in Leeds. Currently restoring a 2009 ThinkPad with a cracked hinge and strong opinions.</p></div></div><p class="end-folio">— p. 15 · end of The Machines We Refuse to Replace · <a href="../index.html#contents">Contents, p. 2</a></p>
-</div></div>
-</article>
-<nav class="next-article wrap" aria-label="Next in issue 14"><a class="leader-row" href="field-guide-to-boring-software.html" data-vt-link><span class="portrait-slot next-portrait" data-portrait="tomas-lindqvist"><img src="../assets/portraits/tomas-lindqvist.webp" alt="" width="96" height="120" loading="lazy" decoding="async"></span><span class="row-main"><span class="row-line"><span class="t">A Field Guide to Boring Software</span><span class="leader" aria-hidden="true"></span><span class="meta">p. 16 · Tomas Lindqvist</span></span><span class="d">Boring is what reliability looks like from outside.</span></span></a><p class="contents-return"><a href="../index.html#contents">Back to contents, p. 2</a></p></nav>
+<p class="next-piece">Next in the issue: <a href="night-shift-data-centre.html">The Night Shift at the Data Centre</a>, Ruth Calder.</p>
 </main>
-<footer class="site-foot"><div class="wrap">
-<div class="foot-grid">
-<a class="wordmark" href="../index.html">Slow Circuit</a>
-<nav aria-label="Footer">
-<a href="../archive.html">Archive</a>
-<a href="../authors.html">Contributors</a>
-<a href="../index.html#subscribe">Subscribe</a>
-<a href="../feed.xml">RSS feed</a>
-</nav></div>
-<p class="fine">A fictional quarterly, invented for a design lab. The subscription form stores nothing. No. 14, Winter 2026.</p>
-</div></footer>
-<script src="../js/main.js"></script>
+<footer class="colophon-foot">
+  <p><strong>Slow Circuit</strong> is a fictional quarterly about maintenance and repair, invented for a design lab. Nothing here is for sale and the subscription address below goes nowhere.</p>
+  <p>Subscriptions: £18 a year, four issues, write to subscriptions@slowcircuit.example. Submissions: 800–2,000 words, one attachment, no pitches about disruption.</p>
+  <p><a href="../archive.html">Archive</a> · <a href="../authors.html">Contributors and colophon</a> · <a href="../feed.xml">RSS</a></p>
+</footer>
+<script src="../js/editorial.js" defer></script>
 </body>
 </html>

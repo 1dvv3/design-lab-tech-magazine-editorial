@@ -1,57 +1,48 @@
----
-name: Slow Circuit
-description: A fictional independent literary quarterly. Issue 14 as an unbound printed quarterly — one-screen cover, leader-dot contents spread, six sticky plates at poster scale, quiet article pages with folios and sidenotes.
-colors:
-  paper: "#FAF8F2"
-  paper-dim: "#F1EEE2"
-  ink: "#1B201C"
-  muted: "#4E564F"
-  forest: "#1A4430"
-  forest-deep: "#10291D"
-  on-forest: "#F4F1E6"
-typography:
-  display: "Fraunces variable (opsz 9–144, wght 300–900, SOFT, WONK) — masthead, plate/article headlines, drop caps, pull quotes, specimen, spine titles"
-  serif: "Newsreader (opsz auto, 400–700 + italic) — deks, body, captions, contents"
-  apparatus: "Archivo 500/700 — nav, buttons, form controls only"
-  mono: "IBM Plex Mono 400/500 — folios, page numbers, dates, reading times only"
----
+# Slow Circuit — design rules (v4, No. 14)
 
-# Slow Circuit — design rules (v3)
+An edited issue, not a landing page in a costume. Diagnosis and plan:
+`~/workspace/design-lab/v4-plans/magazine-diagnosis.md`.
 
-One style: independent literary quarterly. Evolved, not re-skinned.
-No switcher, no alternate skins.
+## Structure
+- Home is front matter + contents, once. No cover lines, no contents overlay,
+  no article-preview plates, no subscribe/back-issues sections on home.
+- Departments of unlike forms: From the editors (signed, takes a side),
+  Letters (with corrections), The Index (numbers with sources), Features
+  (unequal lengths), Annotation (a document deciphered in the margin),
+  Specimen (type tool inside the piece), Mentions (~80-word reviews),
+  Polemic (short on purpose), Contributors & colophon (staff masthead, prose
+  notes, no portraits).
+- Article pages: department, headline, byline (name only), text. A standfirst
+  only where it adds information. Drop cap on the lead feature only.
+  End: next piece in the issue, one line.
+- Archive is a plain list of issues with their contents. No spine shelf,
+  no filters. Subscribe is one line in the footer/colophon.
 
-## The format
-One-screen cover (poster masthead ~92% of wrap, ranked cover lines, bleed
-art) → contents spread p. 2 (leader dots, margin pull line, portrait
-contributors) → six sticky plates at different scales (lead / plain /
-dark / specimen / offset / centred) catching flush under the running
-head (`--head-h`) → back issues + one bound-in subscription card +
-three-column colophon. Archive: full-wrap spine shelf that pulls out,
-then the one filter index (no duplicated issue rows).
+## Type and ink
+- Two families total. Libre Franklin (grotesque) for masthead, headlines and
+  apparatus; Vollkorn at text sizes for body, deks and captions.
+  Fraunces, Newsreader and IBM Plex Mono are deleted — cream + Fraunces +
+  forest green is the generated-editorial default this issue exists to break.
+- Newsprint ground `#f2f0e9`, near-black ink, two riso inks only:
+  hunter green `#17452f` and fluorescent orange `#ff4d00`, used sparingly
+  (rules that matter, Index numerals, department labels, cover).
+  No forest-field sections, no dark plates.
 
-Pagination is coherent and load-bearing: contents p. 2, Machines p. 4,
-Boring Software p. 16, Night Shift p. 22, Typefaces p. 32, Group Chats
-p. 40, Model p. 48, contributors/colophon p. 54.
+## Imagery
+- One cover image, two-ink riso logic (flat spot inks, halftone, grain,
+  misregistration). Inside: documents and spot art, evidence over scenes.
+  No fake-people portraits, no literal AI illustration, no metaphor captions.
+- Hard-stuff builder owns the riso pipeline (`tools/riso_pipeline.py`) and
+  final art; slots are marked `data-riso`. OG cards regenerate in this system.
 
-## Rules
-- Fraunces carries display at poster scale (masthead to ~12.8rem, lead
-  plate headline to 7rem); weight contrast lives inside one family.
-  Headlines fully visible, balanced, never clipped for effect.
-- No eyebrow labels, tags or chips. Small caps is rationed furniture
-  (section heads, credits, colophon heads); beats are italic.
-- Spot forest ink's job: cover field, folios, rules that matter, drop
-  cap, endmark, links, focus ring. One dark plate only.
-- Mono means a number or a date. Archivo means something is operable.
-- Chrome is discreet: one Contents trigger (no duplicate), running head
-  inverts over dark surfaces and shrinks on scroll, issue folio advances.
-- Article pages: drop cap + small-caps first line, anchor sidenotes with
-  a forest tick, pull quote breaks the measure into the margin, roman
-  section numerals in the margin, author portrait + signature, next
-  article as a leader-dot contents row, end folio line.
-- Imagery: generated risograph plates bleed or float as cut-outs; no
-  double frames; portraits for all four contributors; mini covers on
-  spines/back-issue rows. OG cards are per-page PNGs.
-- Motion is page physics: spring settle, soft edge shadow, catch
-  overshoot, lagged variable-type response. Reduced-motion and no-JS
-  are complete states, not degraded ones.
+## Copy rules
+- No aphorism deks. No "not X but Y". No CSS-truncated text anywhere;
+  contents entries are title + author, first line revealed on hover/focus.
+- Specific nouns, numbers, named places. Contributors disagree in print.
+  Letters and corrections exist. Lengths vary by department by design.
+
+## Interaction
+- Editorial only: contents first-line reveal, specimen scrub (lagged),
+  annotation note lighting, Index numerals settling, view-transition page
+  turn. Native scroll, no sticky apparatus, reduced-motion and no-JS complete.
+- Hooks: `[data-riso]`, `[data-specimen]`, `[data-note-ref]`, `[data-count]`.
